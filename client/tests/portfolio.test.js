@@ -89,7 +89,7 @@ test("section navigation normalizes case and contact form fields have explicit l
   }
   assert.match(contact, /aria-live="polite"/);
   assert.match(contact, /JSON\.stringify\(\{name:form\.name,email:form\.email,msg:form\.subject\+': '\+form\.msg\}\)/, "Preserve the existing contact submission payload");
-  assert.match(contact, /32 public projects/);
+  assert.match(contact, /50 public projects/);
 });
 
 test("keyboard navigation, mobile admin separation and project discovery stay accessible", async () => {
@@ -153,7 +153,7 @@ test("project gallery covers inline-generated slides, remote previews and image 
   const remoteAssets = [...new Set(source.match(/https:\/\/raw\.githubusercontent\.com\/[^"'\s]+/g) || [])];
   assert.equal(remoteAssets.length, 12, "Keep all twelve BuildSphere gallery screenshots");
   for (const url of remoteAssets) {
-    assert.match(url, /^https:\/\/raw\.githubusercontent\.com\/matiur25580\/BuildSphere-Enterprise-Construction-Intelligence-Platform\/main\/docs\/screenshots\/\d{2}-[a-z-]+\.svg$/);
+    assert.match(url, /^https:\/\/raw\.githubusercontent\.com\/matiur25580\/BuildSphere\/main\/docs\/screenshots\/\d{2}-[a-z-]+\.svg$/);
   }
 
   // A failed image must retain an accessible, visible project-card fallback.
