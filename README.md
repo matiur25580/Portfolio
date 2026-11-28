@@ -398,7 +398,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/SignalForge"><strong>View repository</strong></a>
 
-<a href="https://raw.githubusercontent.com/matiur25580/SignalForge-Enterprise-Product-Intelligence-Experimentation-Platform/main/docs/images/dashboard-01-executive-overview.png"><img src="https://raw.githubusercontent.com/matiur25580/SignalForge-Enterprise-Product-Intelligence-Experimentation-Platform/main/docs/images/dashboard-01-executive-overview.png" alt="SignalForge — Product Intelligence — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/SignalForge/main/docs/images/dashboard-01-executive-overview.png"><img src="https://raw.githubusercontent.com/matiur25580/SignalForge/main/docs/images/dashboard-01-executive-overview.png" alt="SignalForge — Product Intelligence — project-specific dashboard preview" width="900"></a>
 
 <p>Product · Experimentation · Product analytics, experimentation and decision intelligence workflows. This is project cover artwork, not a dashboard screenshot.</p>
 
@@ -482,7 +482,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/Supply-Chain"><strong>View repository</strong></a>
 
-<a href="https://raw.githubusercontent.com/matiur25580/Enterprise-Software-Supply-Chain-Security-Trust-Intelligence-Platform/main/docs/assets/dashboard/01-software-supply-chain-command-center.svg"><img src="https://raw.githubusercontent.com/matiur25580/Enterprise-Software-Supply-Chain-Security-Trust-Intelligence-Platform/main/docs/assets/dashboard/01-software-supply-chain-command-center.svg" alt="ChainProof — Software Supply Chain Trust — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Supply-Chain/main/docs/assets/dashboard/01-software-supply-chain-command-center.svg"><img src="https://raw.githubusercontent.com/matiur25580/Supply-Chain/main/docs/assets/dashboard/01-software-supply-chain-command-center.svg" alt="ChainProof — Software Supply Chain Trust — project-specific dashboard preview" width="900"></a>
 
 <p>Software supply-chain security foundation for SBOM inventory, vulnerability intelligence, build provenance, release trust passports and policy-as-code.</p>
 
