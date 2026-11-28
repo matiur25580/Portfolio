@@ -62,11 +62,11 @@ The portfolio website is the front door to this collection and is featured first
 | Priority | Project | Why it is useful in an interview | Repository |
 |---:|---|---|---|
 | 01 | **Developer Portfolio — this website** | Demonstrates React UI composition, responsive design, searchable project discovery, category filters, project detail views and clear navigation to engineering work. | [Portfolio source](https://github.com/matiur25580/Portfolio) |
-| 02 | **FleetCommand — Logistics & Supply Chain** | Strong MERN case study: role-based workflows, fleet/trip/warehouse domains, API design, real-time updates and operational data. | [Source](https://github.com/matiur25580/Enterprise-AI-Powered-Logistics-Fleet-Supply-Chain-Command-Center) |
+| 02 | **FleetCommand — Logistics & Supply Chain** | Strong MERN case study: role-based workflows, fleet/trip/warehouse domains, API design, real-time updates and operational data. | [Source](https://github.com/matiur25580/Logistics-Fleet) |
 | 03 | **CityCare — Hospital Management** | Another substantial MERN case study: multiple user roles, patient and appointment workflows, domain modelling and secure access. | [Source](https://github.com/matiur25580/hospital-management-system) |
-| 04 | **HireFlow — ATS Recruitment System** | AI-assisted resume-to-job analysis alongside candidate, recruiter and hiring-pipeline workflows. | [Source](https://github.com/matiur25580/ats-recruitment-system) |
+| 04 | **HireFlow — ATS Recruitment System** | AI-assisted resume-to-job analysis alongside candidate, recruiter and hiring-pipeline workflows. | [Source](https://github.com/matiur25580/ats-recruitment) |
 | 05 | **Draftline — AI Writing Studio** | Gemini-powered content generation with verified accounts, generation history and credit-ledger concepts. | [Source](https://github.com/matiur25580/ai-saas-generator) |
-| 06 | **BuildSphere — Construction Intelligence** | Enterprise architecture across tenant isolation, project controls, document security, BIM coordination, testing and explainable decision support. | [Source](https://github.com/matiur25580/BuildSphere-Enterprise-Construction-Intelligence-Platform) |
+| 06 | **BuildSphere — Construction Intelligence** | Enterprise architecture across tenant isolation, project controls, document security, BIM coordination, testing and explainable decision support. | [Source](https://github.com/matiur25580/BuildSphere) |
 
 For interviews, lead with the first three and be ready to explain one complete user journey, the data model, API authorization, error handling, testing strategy and one engineering trade-off in each repository. Describe AI and enterprise capabilities according to the implementation boundaries documented in each project's README.
 
@@ -76,17 +76,17 @@ A quick look at selected projects across the portfolio. The complete, numbered d
 
 | Project | Area | Technology / focus |
 |---|---|---|
-| [HireFlow — ATS Recruitment System](https://github.com/matiur25580/ats-recruitment-system) | Recruitment · AI | React, TypeScript, Node.js, Express, MongoDB, Gemini |
-| [TrustShield — Banking Fraud Detection](https://github.com/matiur25580/Enterprise-AI-Powered-Digital-Banking-Fraud-Detection-DevOps-Command-Center) | FinTech · Security | MERN, JWT, OTP, real-time workflows |
-| [FleetCommand — Logistics & Supply Chain](https://github.com/matiur25580/Enterprise-AI-Powered-Logistics-Fleet-Supply-Chain-Command-Center) | Enterprise · Logistics | React, Node.js, Express, MongoDB, Socket.IO |
+| [HireFlow — ATS Recruitment System](https://github.com/matiur25580/ats-recruitment) | Recruitment · AI | React, TypeScript, Node.js, Express, MongoDB, Gemini |
+| [TrustShield — Banking Fraud Detection](https://github.com/matiur25580/Banking-Fraud-Detection) | FinTech · Security | MERN, JWT, OTP, real-time workflows |
+| [FleetCommand — Logistics & Supply Chain](https://github.com/matiur25580/Logistics-Fleet) | Enterprise · Logistics | React, Node.js, Express, MongoDB, Socket.IO |
 | [CityCare Hospital Management](https://github.com/matiur25580/hospital-management-system) | Healthcare | MERN, JWT, OTP, hospital workflows |
-| [Smart HR & Payroll](https://github.com/matiur25580/enterprise-hr-payroll-system) | HR · Enterprise | TypeScript, Preact, Express, MongoDB |
-| [Multi-Vendor Marketplace](https://github.com/matiur25580/Enterprise-AI-Powered-Multi-Vendor-Marketplace-Seller-Ecosystem-Command-Center) | E-commerce | MERN, MongoDB, Brevo OTP |
-| [SmartGadget Lifestyle MegaStore](https://github.com/matiur25580/Enterprise-AI-Powered-SmartGadget-Lifestyle-MegaStore-Command-Center) | E-commerce | MERN, JWT, OTP |
+| [Smart HR & Payroll](https://github.com/matiur25580/payroll-system) | HR · Enterprise | TypeScript, Preact, Express, MongoDB |
+| [Multi-Vendor Marketplace](https://github.com/matiur25580/Multi-Vendor-Marketplace) | E-commerce | MERN, MongoDB, Brevo OTP |
+| [SmartGadget Lifestyle MegaStore](https://github.com/matiur25580/MegaStore) | E-commerce | MERN, JWT, OTP |
 | [Draftline AI Writing Studio](https://github.com/matiur25580/ai-saas-generator) | AI · SaaS | React, Vite, Express, MongoDB, Gemini |
-| [FinTech Smart Invoice & Expense](https://github.com/matiur25580/FinTech-Smart-Invoice-Expense-Supplier-Payment-System) | FinTech | React, TypeScript, Node.js, Express, MongoDB |
-| [Cyber Security Operations Command Center](https://github.com/matiur25580/Enterprise-AI-Powered-Cyber-Security-Operations-Command-Center) | Cybersecurity | React, Vite, TypeScript, Node.js, Express, MongoDB |
-| [PulseOps — Enterprise Developer Platform](https://github.com/matiur25580/PulseOps-Enterprise-Developer-Platform) | DevOps · SRE · FinOps | Next.js, React, TypeScript, NestJS, PostgreSQL, Prisma, Docker |
+| [FinTech Smart Invoice & Expense](https://github.com/matiur25580/FinTech) | FinTech | React, TypeScript, Node.js, Express, MongoDB |
+| [Cyber Security Operations Command Center](https://github.com/matiur25580/Cyber-Security) | Cybersecurity | React, Vite, TypeScript, Node.js, Express, MongoDB |
+| [PulseOps — Enterprise Developer Platform](https://github.com/matiur25580/PulseOps) | DevOps · SRE · FinOps | Next.js, React, TypeScript, NestJS, PostgreSQL, Prisma, Docker |
 
 ## All 50 Projects
 
@@ -96,53 +96,53 @@ All public projects in this GitHub account are listed below. This personal portf
 
 | # | Project | Overview | Repository |
 |---:|---|---|---|
-| 01 | **ContractSphere — Contract Lifecycle Intelligence** | Contract lifecycle, approvals, obligations and legal operations. | [Source](https://github.com/matiur25580/ContractSphere-Enterprise-Contract-Lifecycle-Intelligence-Platform) |
-| 02 | **FinSight — Cloud FinOps Intelligence** | Cloud cost visibility, resource insights and optimization workflows. | [Source](https://github.com/matiur25580/enterprise-cloud-finsight-platform) |
-| 03 | **PrivaOps — Privacy & Data Lifecycle** | Privacy request operations, verification and data lifecycle controls. | [Source](https://github.com/matiur25580/PrivaOps-Enterprise-Privacy-Data-Lifecycle-Platform) |
-| 04 | **GridPulse — Energy Intelligence** | Energy telemetry, grid flexibility and operational intelligence. | [Source](https://github.com/matiur25580/GridPulse-Enterprise-Energy-Intelligence-Grid-Flexibility-Platform) |
-| 05 | **ForgeOps — Asset Lifecycle & Maintenance** | Asset lifecycle, maintenance planning and procurement workflows. | [Source](https://github.com/matiur25580/ForgeOps-Enterprise-Asset-Lifecycle-Predictive-Maintenance-Platform) |
-| 06 | **FleetCommand — Logistics & Supply Chain** | Fleet, trips, warehouse and supply-chain operations. | [Source](https://github.com/matiur25580/Enterprise-AI-Powered-Logistics-Fleet-Supply-Chain-Command-Center) |
-| 07 | **PulseOps — Enterprise Developer Platform** | Service ownership, observability, incident response, SRE and FinOps. | [Source](https://github.com/matiur25580/PulseOps-Enterprise-Developer-Platform) |
-| 08 | **CarbonLedger — ESG & Carbon Accounting** | Carbon accounting, emissions reporting and sustainability operations. | [Source](https://github.com/matiur25580/CarbonLedger-Enterprise-ESG-Carbon-Accounting-Platform) |
-| 09 | **SentinelAI — AI Governance & Risk** | AI governance, risk intelligence and model oversight workflows. | [Source](https://github.com/matiur25580/SentinelAI-Enterprise-AI-Governance-Risk-Intelligence-Platform) |
-| 10 | **SignalForge — Product Intelligence** | Product analytics, experimentation and decision intelligence. | [Source](https://github.com/matiur25580/SignalForge-Enterprise-Product-Intelligence-Experimentation-Platform) |
-| 11 | **NexusID — Identity Security Governance** | Identity lifecycle, access governance and enterprise security. | [Source](https://github.com/matiur25580/NexusID-Enterprise-Identity-Security-Governance-Platform) |
-| 12 | **Cyber Security Operations Command Center** | Defensive security operations and monitoring workflows. | [Source](https://github.com/matiur25580/Enterprise-AI-Powered-Cyber-Security-Operations-Command-Center) |
+| 01 | **ContractSphere — Contract Lifecycle Intelligence** | Contract lifecycle, approvals, obligations and legal operations. | [Source](https://github.com/matiur25580/ContractSphere) |
+| 02 | **FinSight — Cloud FinOps Intelligence** | Cloud cost visibility, resource insights and optimization workflows. | [Source](https://github.com/matiur25580/finsight) |
+| 03 | **PrivaOps — Privacy & Data Lifecycle** | Privacy request operations, verification and data lifecycle controls. | [Source](https://github.com/matiur25580/PrivaOps) |
+| 04 | **GridPulse — Energy Intelligence** | Energy telemetry, grid flexibility and operational intelligence. | [Source](https://github.com/matiur25580/GridPulse) |
+| 05 | **ForgeOps — Asset Lifecycle & Maintenance** | Asset lifecycle, maintenance planning and procurement workflows. | [Source](https://github.com/matiur25580/ForgeOps) |
+| 06 | **FleetCommand — Logistics & Supply Chain** | Fleet, trips, warehouse and supply-chain operations. | [Source](https://github.com/matiur25580/Logistics-Fleet) |
+| 07 | **PulseOps — Enterprise Developer Platform** | Service ownership, observability, incident response, SRE and FinOps. | [Source](https://github.com/matiur25580/PulseOps) |
+| 08 | **CarbonLedger — ESG & Carbon Accounting** | Carbon accounting, emissions reporting and sustainability operations. | [Source](https://github.com/matiur25580/CarbonLedger) |
+| 09 | **SentinelAI — AI Governance & Risk** | AI governance, risk intelligence and model oversight workflows. | [Source](https://github.com/matiur25580/SentinelAI) |
+| 10 | **SignalForge — Product Intelligence** | Product analytics, experimentation and decision intelligence. | [Source](https://github.com/matiur25580/SignalForge) |
+| 11 | **NexusID — Identity Security Governance** | Identity lifecycle, access governance and enterprise security. | [Source](https://github.com/matiur25580/NexusID) |
+| 12 | **Cyber Security Operations Command Center** | Defensive security operations and monitoring workflows. | [Source](https://github.com/matiur25580/Cyber-Security) |
 
 ### Finance, commerce & business applications
 
 | # | Project | Overview | Repository |
 |---:|---|---|---|
-| 13 | **TrustShield — Digital Banking & Fraud Detection** | Banking-style workflows, OTP, KYC and fraud-monitoring concepts. | [Source](https://github.com/matiur25580/Enterprise-AI-Powered-Digital-Banking-Fraud-Detection-DevOps-Command-Center) |
-| 14 | **FinTech Smart Invoice & Expense System** | Invoice, expense and supplier-payment management. | [Source](https://github.com/matiur25580/FinTech-Smart-Invoice-Expense-Supplier-Payment-System) |
-| 15 | **Multi-Vendor Marketplace Seller Ecosystem** | Buyer, seller, logistics and finance-oriented marketplace workflows. | [Source](https://github.com/matiur25580/Enterprise-AI-Powered-Multi-Vendor-Marketplace-Seller-Ecosystem-Command-Center) |
-| 16 | **SmartGadget Lifestyle MegaStore** | E-commerce catalogue, seller workflows and ordering. | [Source](https://github.com/matiur25580/Enterprise-AI-Powered-SmartGadget-Lifestyle-MegaStore-Command-Center) |
+| 13 | **TrustShield — Digital Banking & Fraud Detection** | Banking-style workflows, OTP, KYC and fraud-monitoring concepts. | [Source](https://github.com/matiur25580/Banking-Fraud-Detection) |
+| 14 | **FinTech Smart Invoice & Expense System** | Invoice, expense and supplier-payment management. | [Source](https://github.com/matiur25580/FinTech) |
+| 15 | **Multi-Vendor Marketplace Seller Ecosystem** | Buyer, seller, logistics and finance-oriented marketplace workflows. | [Source](https://github.com/matiur25580/Multi-Vendor-Marketplace) |
+| 16 | **SmartGadget Lifestyle MegaStore** | E-commerce catalogue, seller workflows and ordering. | [Source](https://github.com/matiur25580/MegaStore) |
 | 17 | **Real Estate Management System** | Property, rental and real-estate management workflows. | [Source](https://github.com/matiur25580/realestate-management-system) |
-| 18 | **Smart HR & Payroll Management** | Employee, attendance, leave and payroll workflows. | [Source](https://github.com/matiur25580/enterprise-hr-payroll-system) |
+| 18 | **Smart HR & Payroll Management** | Employee, attendance, leave and payroll workflows. | [Source](https://github.com/matiur25580/payroll-system) |
 | 19 | **CityCare Hospital Management** | Patient registration, appointments and hospital operations. | [Source](https://github.com/matiur25580/hospital-management-system) |
 
 ### AI, recruitment & collaboration
 
 | # | Project | Overview | Repository |
 |---:|---|---|---|
-| 20 | **HireFlow — ATS Recruitment System** | Candidate/recruiter workflows and AI-assisted resume analysis. | [Source](https://github.com/matiur25580/ats-recruitment-system) |
+| 20 | **HireFlow — ATS Recruitment System** | Candidate/recruiter workflows and AI-assisted resume analysis. | [Source](https://github.com/matiur25580/ats-recruitment) |
 | 21 | **Draftline AI Writing Studio** | AI-assisted content generation and writing workflows. | [Source](https://github.com/matiur25580/ai-saas-generator) |
-| 22 | **Real-Time Chat & Collaboration Hub** | Authenticated chat, online presence and realtime messaging. | [Source](https://github.com/matiur25580/Enterprise-Real-Time-Chat-Collaboration-Hub) |
+| 22 | **Real-Time Chat & Collaboration Hub** | Authenticated chat, online presence and realtime messaging. | [Source](https://github.com/matiur25580/Chat-Collaboration) |
 | 23 | **Trello Clone** | Kanban-inspired boards and task organization. | [Source](https://github.com/matiur25580/Trello-Clone) |
 | 24 | **Online Food Ordering System** | Restaurant, menu and food-ordering academic team project. | [Source](https://github.com/matiur25580/Online-Food-Ordering-System-main) |
-| 25 | **VerityGrid — Data Trust & Reliability** | Multi-tenant data catalog, profiling, quality validation, lineage, freshness objectives, incidents and governance approvals. | [Source](https://github.com/matiur25580/VerityGrid-Enterprise-Data-Trust-Intelligence-Platform) |
-| 26 | **ResilioX — Operational Resilience** | Service-centric business impact analysis, dependency mapping, operational risk, control assurance, continuity plans and incident response. | [Source](https://github.com/matiur25580/ResilioX-Enterprise-Operational-Resilience-Platform) |
-| 27 | **AegisFlow — AI AgentOps Orchestration** | Agent and workflow lifecycle, evaluation quality gates, promotion evidence, cost intelligence, approvals and audit workspaces. | [Source](https://github.com/matiur25580/AegisFlow-Enterprise-AI-AgentOps-Orchestration-Platform) |
-| 28 | **ChainProof — Software Supply Chain Trust** | SBOM inventory, vulnerability intelligence, build provenance, release trust passports, policy-as-code and supplier risk. | [Source](https://github.com/matiur25580/Enterprise-Software-Supply-Chain-Security-Trust-Intelligence-Platform) |
-| 29 | **CircuTrace — Digital Product Passport** | Digital product passports, bills of materials, supplier declarations, lifecycle traceability, evidence management and circularity workflows. | [Source](https://github.com/matiur25580/CircuTrace-Enterprise-Digital-Product-Passport-Circular-Lifecycle-Intelligence-Platform) |
-| 30 | **CivicNexus — Smart City Intelligence** | Geospatial urban incident management, incident timelines, hotspot intelligence and explainable prioritization. | [Source](https://github.com/matiur25580/CivicNexus-Enterprise-Smart-City-Urban-Intelligence-Platform) |
-| 31 | **CareMesh — Healthcare Interoperability** | Healthcare identity, consent, FHIR-oriented exchange contracts, referrals, audit and provenance for care coordination. | [Source](https://github.com/matiur25580/CareMesh-Enterprise-Healthcare-Interoperability-Care-Coordination-Platform) |
+| 25 | **VerityGrid — Data Trust & Reliability** | Multi-tenant data catalog, profiling, quality validation, lineage, freshness objectives, incidents and governance approvals. | [Source](https://github.com/matiur25580/VerityGrid) |
+| 26 | **ResilioX — Operational Resilience** | Service-centric business impact analysis, dependency mapping, operational risk, control assurance, continuity plans and incident response. | [Source](https://github.com/matiur25580/ResilioX) |
+| 27 | **AegisFlow — AI AgentOps Orchestration** | Agent and workflow lifecycle, evaluation quality gates, promotion evidence, cost intelligence, approvals and audit workspaces. | [Source](https://github.com/matiur25580/AegisFlow) |
+| 28 | **ChainProof — Software Supply Chain Trust** | SBOM inventory, vulnerability intelligence, build provenance, release trust passports, policy-as-code and supplier risk. | [Source](https://github.com/matiur25580/Supply-Chain) |
+| 29 | **CircuTrace — Digital Product Passport** | Digital product passports, bills of materials, supplier declarations, lifecycle traceability, evidence management and circularity workflows. | [Source](https://github.com/matiur25580/CircuTrace) |
+| 30 | **CivicNexus — Smart City Intelligence** | Geospatial urban incident management, incident timelines, hotspot intelligence and explainable prioritization. | [Source](https://github.com/matiur25580/CivicNexus) |
+| 31 | **CareMesh — Healthcare Interoperability** | Healthcare identity, consent, FHIR-oriented exchange contracts, referrals, audit and provenance for care coordination. | [Source](https://github.com/matiur25580/CareMesh) |
 
 ### Construction & built environment
 
 | # | Project | Overview | Repository |
 |---:|---|---|---|
-| 32 | **BuildSphere — Enterprise Construction Intelligence** | Multi-tenant construction delivery workspace covering project controls, commercial records, field operations, quality, safety, secure documents, BIM coordination and explainable project intelligence. Active engineering project; documented implementation boundaries are retained in its README. | [Source](https://github.com/matiur25580/BuildSphere-Enterprise-Construction-Intelligence-Platform) |
+| 32 | **BuildSphere — Enterprise Construction Intelligence** | Multi-tenant construction delivery workspace covering project controls, commercial records, field operations, quality, safety, secure documents, BIM coordination and explainable project intelligence. Active engineering project; documented implementation boundaries are retained in its README. | [Source](https://github.com/matiur25580/BuildSphere) |
 
 > **Transparency note:** These repositories represent projects at different stages of implementation. The descriptions above summarize their focus; they do not imply that every planned feature or integration is complete or production-deployed. Please refer to each repository's README and source code for its current status. The Online Food Ordering System was an academic team project; my documented contribution was frontend UI work. The Cyber Security Command Center is an evolving project, so its broader SOC/SIEM/SOAR/GRC direction should not be mistaken for a fully implemented feature set.
 
@@ -189,7 +189,7 @@ These repositories complete the current 50-project directory. Status wording bel
 
 <h3>02 · FleetCommand — Logistics & Supply Chain</h3>
 
-<a href="https://github.com/matiur25580/Enterprise-AI-Powered-Logistics-Fleet-Supply-Chain-Command-Center"><strong>View repository</strong></a>
+<a href="https://github.com/matiur25580/Logistics-Fleet"><strong>View repository</strong></a>
 
 <a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/p4.png"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/p4.png" alt="Project 03 — FleetCommand — Logistics & Supply Chain — Application Screenshot" width="900"></a>
 
@@ -215,7 +215,7 @@ These repositories complete the current 50-project directory. Status wording bel
 
 <h3>04 · HireFlow — ATS Recruitment System</h3>
 
-<a href="https://github.com/matiur25580/ats-recruitment-system"><strong>View repository</strong></a>
+<a href="https://github.com/matiur25580/ats-recruitment"><strong>View repository</strong></a>
 
 <a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-hireflow.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-hireflow.svg" alt="Project 01 — HireFlow — ATS Recruitment System — Overview" width="900"></a>
 
@@ -228,7 +228,7 @@ These repositories complete the current 50-project directory. Status wording bel
 
 <h3>05 · TrustShield — Banking Fraud Detection</h3>
 
-<a href="https://github.com/matiur25580/Enterprise-AI-Powered-Digital-Banking-Fraud-Detection-DevOps-Command-Center"><strong>View repository</strong></a>
+<a href="https://github.com/matiur25580/Banking-Fraud-Detection"><strong>View repository</strong></a>
 
 <a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/p5.png"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/p5.png" alt="Project 02 — TrustShield — Banking Fraud Detection — Application Screenshot" width="900"></a>
 
@@ -241,7 +241,7 @@ These repositories complete the current 50-project directory. Status wording bel
 
 <h3>06 · SmartGadget Lifestyle MegaStore</h3>
 
-<a href="https://github.com/matiur25580/Enterprise-AI-Powered-SmartGadget-Lifestyle-MegaStore-Command-Center"><strong>View repository</strong></a>
+<a href="https://github.com/matiur25580/MegaStore"><strong>View repository</strong></a>
 
 <a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-smartgadget.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-smartgadget.svg" alt="Project 04 — SmartGadget Lifestyle MegaStore — Overview" width="900"></a>
 
@@ -280,7 +280,7 @@ These repositories complete the current 50-project directory. Status wording bel
 
 <h3>09 · Real-Time Chat & Collaboration Hub</h3>
 
-<a href="https://github.com/matiur25580/Enterprise-Real-Time-Chat-Collaboration-Hub"><strong>View repository</strong></a>
+<a href="https://github.com/matiur25580/Chat-Collaboration"><strong>View repository</strong></a>
 
 <a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-chat.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-chat.svg" alt="Project 08 — Real-Time Chat & Collaboration Hub — Overview" width="900"></a>
 
@@ -319,7 +319,7 @@ These repositories complete the current 50-project directory. Status wording bel
 
 <h3>12 · Smart HR & Payroll Management</h3>
 
-<a href="https://github.com/matiur25580/enterprise-hr-payroll-system"><strong>View repository</strong></a>
+<a href="https://github.com/matiur25580/payroll-system"><strong>View repository</strong></a>
 
 <a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/p1.webp"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/p1.webp" alt="Project 11 — Smart HR & Payroll Management — Application Screenshot" width="900"></a>
 
@@ -332,7 +332,7 @@ These repositories complete the current 50-project directory. Status wording bel
 
 <h3>13 · Multi-Vendor Marketplace Seller Ecosystem</h3>
 
-<a href="https://github.com/matiur25580/Enterprise-AI-Powered-Multi-Vendor-Marketplace-Seller-Ecosystem-Command-Center"><strong>View repository</strong></a>
+<a href="https://github.com/matiur25580/Multi-Vendor-Marketplace"><strong>View repository</strong></a>
 
 <a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/p6.png"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/p6.png" alt="Project 12 — Multi-Vendor Marketplace Seller Ecosystem — Application Screenshot" width="900"></a>
 
@@ -345,7 +345,7 @@ These repositories complete the current 50-project directory. Status wording bel
 
 <h3>14 · FinTech Smart Invoice & Expense System</h3>
 
-<a href="https://github.com/matiur25580/FinTech-Smart-Invoice-Expense-Supplier-Payment-System"><strong>View repository</strong></a>
+<a href="https://github.com/matiur25580/FinTech"><strong>View repository</strong></a>
 
 <a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-fintech.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-fintech.svg" alt="Project 13 — FinTech Smart Invoice & Expense System — Overview" width="900"></a>
 
@@ -358,7 +358,7 @@ These repositories complete the current 50-project directory. Status wording bel
 
 <h3>15 · Cyber Security Operations Command Center</h3>
 
-<a href="https://github.com/matiur25580/Enterprise-AI-Powered-Cyber-Security-Operations-Command-Center"><strong>View repository</strong></a>
+<a href="https://github.com/matiur25580/Cyber-Security"><strong>View repository</strong></a>
 
 <a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-cyber.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-cyber.svg" alt="Project 14 — Cyber Security Operations Command Center — Overview" width="900"></a>
 
@@ -371,7 +371,7 @@ These repositories complete the current 50-project directory. Status wording bel
 
 <h3>16 · PulseOps — Enterprise Developer Platform</h3>
 
-<a href="https://github.com/matiur25580/PulseOps-Enterprise-Developer-Platform"><strong>View repository</strong></a>
+<a href="https://github.com/matiur25580/PulseOps"><strong>View repository</strong></a>
 
 <a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/pulseops-overview.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/pulseops-overview.svg" alt="Project 15 — PulseOps — Enterprise Developer Platform — Platform Overview UI concept" width="900"></a>
 
@@ -383,7 +383,7 @@ These repositories complete the current 50-project directory. Status wording bel
 
 <h3>17 · ContractSphere — Contract Lifecycle Intelligence</h3>
 
-<a href="https://github.com/matiur25580/ContractSphere-Enterprise-Contract-Lifecycle-Intelligence-Platform"><strong>View repository</strong></a>
+<a href="https://github.com/matiur25580/ContractSphere"><strong>View repository</strong></a>
 
 <a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-contractsphere.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-contractsphere.svg" alt="Project 16 — ContractSphere — Contract Lifecycle Intelligence — project cover illustration" width="900"></a>
 
@@ -395,7 +395,7 @@ These repositories complete the current 50-project directory. Status wording bel
 
 <h3>18 · FinSight — Cloud FinOps Intelligence</h3>
 
-<a href="https://github.com/matiur25580/enterprise-cloud-finsight-platform"><strong>View repository</strong></a>
+<a href="https://github.com/matiur25580/finsight"><strong>View repository</strong></a>
 
 <a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-finsight.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-finsight.svg" alt="Project 17 — FinSight — Cloud FinOps Intelligence — project cover illustration" width="900"></a>
 
@@ -407,7 +407,7 @@ These repositories complete the current 50-project directory. Status wording bel
 
 <h3>19 · PrivaOps — Privacy & Data Lifecycle</h3>
 
-<a href="https://github.com/matiur25580/PrivaOps-Enterprise-Privacy-Data-Lifecycle-Platform"><strong>View repository</strong></a>
+<a href="https://github.com/matiur25580/PrivaOps"><strong>View repository</strong></a>
 
 <a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-privaops.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-privaops.svg" alt="Project 18 — PrivaOps — Privacy & Data Lifecycle — project cover illustration" width="900"></a>
 
@@ -419,7 +419,7 @@ These repositories complete the current 50-project directory. Status wording bel
 
 <h3>20 · GridPulse — Energy Intelligence</h3>
 
-<a href="https://github.com/matiur25580/GridPulse-Enterprise-Energy-Intelligence-Grid-Flexibility-Platform"><strong>View repository</strong></a>
+<a href="https://github.com/matiur25580/GridPulse"><strong>View repository</strong></a>
 
 <a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-gridpulse.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-gridpulse.svg" alt="Project 19 — GridPulse — Energy Intelligence — project cover illustration" width="900"></a>
 
@@ -431,7 +431,7 @@ These repositories complete the current 50-project directory. Status wording bel
 
 <h3>21 · ForgeOps — Asset Lifecycle & Maintenance</h3>
 
-<a href="https://github.com/matiur25580/ForgeOps-Enterprise-Asset-Lifecycle-Predictive-Maintenance-Platform"><strong>View repository</strong></a>
+<a href="https://github.com/matiur25580/ForgeOps"><strong>View repository</strong></a>
 
 <a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-forgeops.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-forgeops.svg" alt="Project 20 — ForgeOps — Asset Lifecycle & Maintenance — project cover illustration" width="900"></a>
 
@@ -443,7 +443,7 @@ These repositories complete the current 50-project directory. Status wording bel
 
 <h3>22 · SignalForge — Product Intelligence</h3>
 
-<a href="https://github.com/matiur25580/SignalForge-Enterprise-Product-Intelligence-Experimentation-Platform"><strong>View repository</strong></a>
+<a href="https://github.com/matiur25580/SignalForge"><strong>View repository</strong></a>
 
 <a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-signalforge.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-signalforge.svg" alt="Project 21 — SignalForge — Product Intelligence — project cover illustration" width="900"></a>
 
@@ -455,7 +455,7 @@ These repositories complete the current 50-project directory. Status wording bel
 
 <h3>23 · CarbonLedger — ESG & Carbon Accounting</h3>
 
-<a href="https://github.com/matiur25580/CarbonLedger-Enterprise-ESG-Carbon-Accounting-Platform"><strong>View repository</strong></a>
+<a href="https://github.com/matiur25580/CarbonLedger"><strong>View repository</strong></a>
 
 <a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-carbonledger.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-carbonledger.svg" alt="Project 22 — CarbonLedger — ESG & Carbon Accounting — project cover illustration" width="900"></a>
 
@@ -467,7 +467,7 @@ These repositories complete the current 50-project directory. Status wording bel
 
 <h3>24 · NexusID — Identity Security Governance</h3>
 
-<a href="https://github.com/matiur25580/NexusID-Enterprise-Identity-Security-Governance-Platform"><strong>View repository</strong></a>
+<a href="https://github.com/matiur25580/NexusID"><strong>View repository</strong></a>
 
 <a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-nexusid.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-nexusid.svg" alt="Project 23 — NexusID — Identity Security Governance — project cover illustration" width="900"></a>
 
@@ -479,7 +479,7 @@ These repositories complete the current 50-project directory. Status wording bel
 
 <h3>25 · SentinelAI — AI Governance & Risk</h3>
 
-<a href="https://github.com/matiur25580/SentinelAI-Enterprise-AI-Governance-Risk-Intelligence-Platform"><strong>View repository</strong></a>
+<a href="https://github.com/matiur25580/SentinelAI"><strong>View repository</strong></a>
 
 <a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-sentinelai.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-sentinelai.svg" alt="Project 24 — SentinelAI — AI Governance & Risk — project cover illustration" width="900"></a>
 
@@ -487,7 +487,7 @@ These repositories complete the current 50-project directory. Status wording bel
 <p>AI · Governance · AI governance, risk intelligence and model oversight workflows. This is project cover artwork, not a dashboard screenshot.</p>
 
 <h3>26 · VerityGrid — Data Trust & Reliability</h3>
-<a href="https://github.com/matiur25580/VerityGrid-Enterprise-Data-Trust-Intelligence-Platform"><strong>View repository</strong></a>
+<a href="https://github.com/matiur25580/VerityGrid"><strong>View repository</strong></a>
 
 <img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/veritygrid-dashboard.svg" alt="Project 25 — VerityGrid — Data Trust & Reliability — illustrative dashboard preview" width="900">
 
@@ -497,7 +497,7 @@ These repositories complete the current 50-project directory. Status wording bel
 ---
 
 <h3>27 · ResilioX — Operational Resilience</h3>
-<a href="https://github.com/matiur25580/ResilioX-Enterprise-Operational-Resilience-Platform"><strong>View repository</strong></a>
+<a href="https://github.com/matiur25580/ResilioX"><strong>View repository</strong></a>
 
 <img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/resiliox-dashboard.svg" alt="Project 26 — ResilioX — Operational Resilience — illustrative dashboard preview" width="900">
 
@@ -507,7 +507,7 @@ These repositories complete the current 50-project directory. Status wording bel
 ---
 
 <h3>28 · AegisFlow — AI AgentOps Orchestration</h3>
-<a href="https://github.com/matiur25580/AegisFlow-Enterprise-AI-AgentOps-Orchestration-Platform"><strong>View repository</strong></a>
+<a href="https://github.com/matiur25580/AegisFlow"><strong>View repository</strong></a>
 
 <img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/aegisflow-dashboard.svg" alt="Project 27 — AegisFlow — AI AgentOps Orchestration — illustrative dashboard preview" width="900">
 
@@ -517,7 +517,7 @@ These repositories complete the current 50-project directory. Status wording bel
 ---
 
 <h3>29 · ChainProof — Software Supply Chain Trust</h3>
-<a href="https://github.com/matiur25580/Enterprise-Software-Supply-Chain-Security-Trust-Intelligence-Platform"><strong>View repository</strong></a>
+<a href="https://github.com/matiur25580/Supply-Chain"><strong>View repository</strong></a>
 
 <img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/chainproof-dashboard.svg" alt="Project 28 — ChainProof — Software Supply Chain Trust — illustrative dashboard preview" width="900">
 
@@ -527,7 +527,7 @@ These repositories complete the current 50-project directory. Status wording bel
 ---
 
 <h3>30 · CircuTrace — Digital Product Passport</h3>
-<a href="https://github.com/matiur25580/CircuTrace-Enterprise-Digital-Product-Passport-Circular-Lifecycle-Intelligence-Platform"><strong>View repository</strong></a>
+<a href="https://github.com/matiur25580/CircuTrace"><strong>View repository</strong></a>
 
 <img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/circutrace-dashboard.svg" alt="Project 29 — CircuTrace — Digital Product Passport — illustrative dashboard preview" width="900">
 
@@ -537,7 +537,7 @@ These repositories complete the current 50-project directory. Status wording bel
 ---
 
 <h3>31 · CivicNexus — Smart City Intelligence</h3>
-<a href="https://github.com/matiur25580/CivicNexus-Enterprise-Smart-City-Urban-Intelligence-Platform"><strong>View repository</strong></a>
+<a href="https://github.com/matiur25580/CivicNexus"><strong>View repository</strong></a>
 
 <img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/civicnexus-city-operations.svg" alt="Project 30 — CivicNexus — Smart City Intelligence — illustrative dashboard preview" width="900">
 
@@ -547,7 +547,7 @@ These repositories complete the current 50-project directory. Status wording bel
 ---
 
 <h3>32 · CareMesh — Healthcare Interoperability</h3>
-<a href="https://github.com/matiur25580/CareMesh-Enterprise-Healthcare-Interoperability-Care-Coordination-Platform"><strong>View repository</strong></a>
+<a href="https://github.com/matiur25580/CareMesh"><strong>View repository</strong></a>
 
 <img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/caremesh-dashboard.svg" alt="Project 31 — CareMesh — Healthcare Interoperability — illustrative dashboard preview" width="900">
 
@@ -557,7 +557,7 @@ These repositories complete the current 50-project directory. Status wording bel
 ---
 <h3>33 · BuildSphere — Enterprise Construction Intelligence Platform</h3>
 
-<a href="https://github.com/matiur25580/BuildSphere-Enterprise-Construction-Intelligence-Platform"><strong>View repository</strong></a>
+<a href="https://github.com/matiur25580/BuildSphere"><strong>View repository</strong></a>
 
 <a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/buildsphere-overview.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/buildsphere-overview.svg" alt="Project 32 — BuildSphere — Enterprise Construction Intelligence Platform — illustrative cover artwork" width="900"></a>
 
@@ -569,12 +569,12 @@ These repositories complete the current 50-project directory. Status wording bel
 <p>These are synthetic UI concepts from the BuildSphere repository, not live production screenshots or proof that every depicted widget is implemented.</p>
 
 <table>
-<tr><td><a href="https://raw.githubusercontent.com/matiur25580/BuildSphere-Enterprise-Construction-Intelligence-Platform/main/docs/screenshots/01-portfolio.svg"><img src="https://raw.githubusercontent.com/matiur25580/BuildSphere-Enterprise-Construction-Intelligence-Platform/main/docs/screenshots/01-portfolio.svg" alt="BuildSphere — Portfolio overview — illustrative UI concept" width="420"></a><br><sub>Portfolio overview</sub></td><td><a href="https://raw.githubusercontent.com/matiur25580/BuildSphere-Enterprise-Construction-Intelligence-Platform/main/docs/screenshots/02-projects.svg"><img src="https://raw.githubusercontent.com/matiur25580/BuildSphere-Enterprise-Construction-Intelligence-Platform/main/docs/screenshots/02-projects.svg" alt="BuildSphere — Project command centre — illustrative UI concept" width="420"></a><br><sub>Project command centre</sub></td></tr>
-<tr><td><a href="https://raw.githubusercontent.com/matiur25580/BuildSphere-Enterprise-Construction-Intelligence-Platform/main/docs/screenshots/03-schedule.svg"><img src="https://raw.githubusercontent.com/matiur25580/BuildSphere-Enterprise-Construction-Intelligence-Platform/main/docs/screenshots/03-schedule.svg" alt="BuildSphere — Schedule and lookahead — illustrative UI concept" width="420"></a><br><sub>Schedule and lookahead</sub></td><td><a href="https://raw.githubusercontent.com/matiur25580/BuildSphere-Enterprise-Construction-Intelligence-Platform/main/docs/screenshots/04-commercial.svg"><img src="https://raw.githubusercontent.com/matiur25580/BuildSphere-Enterprise-Construction-Intelligence-Platform/main/docs/screenshots/04-commercial.svg" alt="BuildSphere — Commercial controls — illustrative UI concept" width="420"></a><br><sub>Commercial controls</sub></td></tr>
-<tr><td><a href="https://raw.githubusercontent.com/matiur25580/BuildSphere-Enterprise-Construction-Intelligence-Platform/main/docs/screenshots/05-procurement.svg"><img src="https://raw.githubusercontent.com/matiur25580/BuildSphere-Enterprise-Construction-Intelligence-Platform/main/docs/screenshots/05-procurement.svg" alt="BuildSphere — Procurement and supply chain — illustrative UI concept" width="420"></a><br><sub>Procurement and supply chain</sub></td><td><a href="https://raw.githubusercontent.com/matiur25580/BuildSphere-Enterprise-Construction-Intelligence-Platform/main/docs/screenshots/06-field-ops.svg"><img src="https://raw.githubusercontent.com/matiur25580/BuildSphere-Enterprise-Construction-Intelligence-Platform/main/docs/screenshots/06-field-ops.svg" alt="BuildSphere — Field operations — illustrative UI concept" width="420"></a><br><sub>Field operations</sub></td></tr>
-<tr><td><a href="https://raw.githubusercontent.com/matiur25580/BuildSphere-Enterprise-Construction-Intelligence-Platform/main/docs/screenshots/07-quality.svg"><img src="https://raw.githubusercontent.com/matiur25580/BuildSphere-Enterprise-Construction-Intelligence-Platform/main/docs/screenshots/07-quality.svg" alt="BuildSphere — Quality assurance — illustrative UI concept" width="420"></a><br><sub>Quality assurance</sub></td><td><a href="https://raw.githubusercontent.com/matiur25580/BuildSphere-Enterprise-Construction-Intelligence-Platform/main/docs/screenshots/08-hse.svg"><img src="https://raw.githubusercontent.com/matiur25580/BuildSphere-Enterprise-Construction-Intelligence-Platform/main/docs/screenshots/08-hse.svg" alt="BuildSphere — Health, safety and environment — illustrative UI concept" width="420"></a><br><sub>Health, safety and environment</sub></td></tr>
-<tr><td><a href="https://raw.githubusercontent.com/matiur25580/BuildSphere-Enterprise-Construction-Intelligence-Platform/main/docs/screenshots/09-documents.svg"><img src="https://raw.githubusercontent.com/matiur25580/BuildSphere-Enterprise-Construction-Intelligence-Platform/main/docs/screenshots/09-documents.svg" alt="BuildSphere — Document control — illustrative UI concept" width="420"></a><br><sub>Document control</sub></td><td><a href="https://raw.githubusercontent.com/matiur25580/BuildSphere-Enterprise-Construction-Intelligence-Platform/main/docs/screenshots/10-intelligence.svg"><img src="https://raw.githubusercontent.com/matiur25580/BuildSphere-Enterprise-Construction-Intelligence-Platform/main/docs/screenshots/10-intelligence.svg" alt="BuildSphere — AI project intelligence — illustrative UI concept" width="420"></a><br><sub>AI project intelligence</sub></td></tr>
-<tr><td><a href="https://raw.githubusercontent.com/matiur25580/BuildSphere-Enterprise-Construction-Intelligence-Platform/main/docs/screenshots/11-collaboration.svg"><img src="https://raw.githubusercontent.com/matiur25580/BuildSphere-Enterprise-Construction-Intelligence-Platform/main/docs/screenshots/11-collaboration.svg" alt="BuildSphere — Team collaboration — illustrative UI concept" width="420"></a><br><sub>Team collaboration</sub></td><td><a href="https://raw.githubusercontent.com/matiur25580/BuildSphere-Enterprise-Construction-Intelligence-Platform/main/docs/screenshots/12-sustainability.svg"><img src="https://raw.githubusercontent.com/matiur25580/BuildSphere-Enterprise-Construction-Intelligence-Platform/main/docs/screenshots/12-sustainability.svg" alt="BuildSphere — ESG and carbon performance — illustrative UI concept" width="420"></a><br><sub>ESG and carbon performance</sub></td></tr>
+<tr><td><a href="https://raw.githubusercontent.com/matiur25580/BuildSphere/main/docs/screenshots/01-portfolio.svg"><img src="https://raw.githubusercontent.com/matiur25580/BuildSphere/main/docs/screenshots/01-portfolio.svg" alt="BuildSphere — Portfolio overview — illustrative UI concept" width="420"></a><br><sub>Portfolio overview</sub></td><td><a href="https://raw.githubusercontent.com/matiur25580/BuildSphere/main/docs/screenshots/02-projects.svg"><img src="https://raw.githubusercontent.com/matiur25580/BuildSphere/main/docs/screenshots/02-projects.svg" alt="BuildSphere — Project command centre — illustrative UI concept" width="420"></a><br><sub>Project command centre</sub></td></tr>
+<tr><td><a href="https://raw.githubusercontent.com/matiur25580/BuildSphere/main/docs/screenshots/03-schedule.svg"><img src="https://raw.githubusercontent.com/matiur25580/BuildSphere/main/docs/screenshots/03-schedule.svg" alt="BuildSphere — Schedule and lookahead — illustrative UI concept" width="420"></a><br><sub>Schedule and lookahead</sub></td><td><a href="https://raw.githubusercontent.com/matiur25580/BuildSphere/main/docs/screenshots/04-commercial.svg"><img src="https://raw.githubusercontent.com/matiur25580/BuildSphere/main/docs/screenshots/04-commercial.svg" alt="BuildSphere — Commercial controls — illustrative UI concept" width="420"></a><br><sub>Commercial controls</sub></td></tr>
+<tr><td><a href="https://raw.githubusercontent.com/matiur25580/BuildSphere/main/docs/screenshots/05-procurement.svg"><img src="https://raw.githubusercontent.com/matiur25580/BuildSphere/main/docs/screenshots/05-procurement.svg" alt="BuildSphere — Procurement and supply chain — illustrative UI concept" width="420"></a><br><sub>Procurement and supply chain</sub></td><td><a href="https://raw.githubusercontent.com/matiur25580/BuildSphere/main/docs/screenshots/06-field-ops.svg"><img src="https://raw.githubusercontent.com/matiur25580/BuildSphere/main/docs/screenshots/06-field-ops.svg" alt="BuildSphere — Field operations — illustrative UI concept" width="420"></a><br><sub>Field operations</sub></td></tr>
+<tr><td><a href="https://raw.githubusercontent.com/matiur25580/BuildSphere/main/docs/screenshots/07-quality.svg"><img src="https://raw.githubusercontent.com/matiur25580/BuildSphere/main/docs/screenshots/07-quality.svg" alt="BuildSphere — Quality assurance — illustrative UI concept" width="420"></a><br><sub>Quality assurance</sub></td><td><a href="https://raw.githubusercontent.com/matiur25580/BuildSphere/main/docs/screenshots/08-hse.svg"><img src="https://raw.githubusercontent.com/matiur25580/BuildSphere/main/docs/screenshots/08-hse.svg" alt="BuildSphere — Health, safety and environment — illustrative UI concept" width="420"></a><br><sub>Health, safety and environment</sub></td></tr>
+<tr><td><a href="https://raw.githubusercontent.com/matiur25580/BuildSphere/main/docs/screenshots/09-documents.svg"><img src="https://raw.githubusercontent.com/matiur25580/BuildSphere/main/docs/screenshots/09-documents.svg" alt="BuildSphere — Document control — illustrative UI concept" width="420"></a><br><sub>Document control</sub></td><td><a href="https://raw.githubusercontent.com/matiur25580/BuildSphere/main/docs/screenshots/10-intelligence.svg"><img src="https://raw.githubusercontent.com/matiur25580/BuildSphere/main/docs/screenshots/10-intelligence.svg" alt="BuildSphere — AI project intelligence — illustrative UI concept" width="420"></a><br><sub>AI project intelligence</sub></td></tr>
+<tr><td><a href="https://raw.githubusercontent.com/matiur25580/BuildSphere/main/docs/screenshots/11-collaboration.svg"><img src="https://raw.githubusercontent.com/matiur25580/BuildSphere/main/docs/screenshots/11-collaboration.svg" alt="BuildSphere — Team collaboration — illustrative UI concept" width="420"></a><br><sub>Team collaboration</sub></td><td><a href="https://raw.githubusercontent.com/matiur25580/BuildSphere/main/docs/screenshots/12-sustainability.svg"><img src="https://raw.githubusercontent.com/matiur25580/BuildSphere/main/docs/screenshots/12-sustainability.svg" alt="BuildSphere — ESG and carbon performance — illustrative UI concept" width="420"></a><br><sub>ESG and carbon performance</sub></td></tr>
 </table>
 </details>
 
