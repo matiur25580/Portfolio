@@ -73,7 +73,7 @@ export function AboutPage(){
     ["AI + MERN","Project Areas"],
   ];
   const points=[
-    ["Full-stack product development","Built and portfolio of 50 project repositories spanning web applications, enterprise-style workflows and product concepts using a range of frontend, backend and database technologies."],
+    ["Full-stack product development","Curated a portfolio of 50 project repositories spanning web applications, enterprise-style workflows and product concepts using a range of frontend, backend and database technologies."],
     ["Real authentication","6-digit OTP (Brevo/Gmail), JWT, bcrypt hashing, role-based dashboards. No demo logins."],
     ["Live deployments","Vercel (frontend) + Render (backend) CI/CD with 【entity-GitHub¦canonical_name=GitHub】 workflow and Postman-tested APIs."],
     ["Enterprise UI/UX","Tailwind CSS, dark/light themes, fully responsive dashboards for Admin, HR, Doctor, Driver and more."],
@@ -265,7 +265,7 @@ export function ExperiencePage(){
 }
 export function ServicesPage(){
   const s=[
-    ["R","bg-green-500","🚀 MERN Full-Stack Development","Complete enterprise web apps from scratch. React + Vite frontend, Node + Express backend. 32 documented projects across multiple domains, with implementation status varying by repository.",["React","Node.js","Express","MongoDB"]],
+    ["R","bg-green-500","🚀 MERN Full-Stack Development","Complete enterprise web apps from scratch. React + Vite frontend, Node + Express backend. 50 project repositories across multiple domains, with implementation status varying by repository.",["React","Node.js","Express","MongoDB"]],
     ["A","bg-blue-500","🔌 REST API Development","Secure scalable APIs. JWT + 6-digit OTP auth, role-based access, Postman tested.",["Express","JWT","OTP","Postman"]],
     ["S","bg-purple-500","🛡️ Authentication & Security","Real auth systems, no demo logins. Brevo/Gmail OTP, bcrypt hashing, protected routes.",["JWT","Bcrypt","Brevo"]],
     ["D","bg-orange-500","🗄️ Database Design","Efficient NoSQL modeling. Atlas + Mongoose, schema design, audit logging.",["MongoDB","Mongoose","Atlas"]],
