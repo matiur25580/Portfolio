@@ -20,7 +20,7 @@
 - [Featured Project Snapshot](#featured-project-snapshot)
 - [Interview-ready project order](#interview-ready-project-order)
 - [Complete List — All 50 Projects](#all-50-projects)
-- [Selected Project Visual Gallery](#selected-project-visual-gallery)
+- [Complete Project Visual Gallery](#complete-project-visual-gallery)
 - [Technology Stack](#technology-stack)
 - [Education](#education)
 - [Run Locally](#run-this-portfolio-locally)
