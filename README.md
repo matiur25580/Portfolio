@@ -21,7 +21,7 @@
 - [Interview-ready project order](#interview-ready-project-order)
 - [Complete List — All 50 Projects](#all-50-projects)
 - [Latest 18 Projects](#latest-18-projects)
-- [Complete Project Visual Gallery](#complete-project-visual-gallery)
+- [Selected Project Visual Gallery](#selected-project-visual-gallery)
 - [Technology Stack](#technology-stack)
 - [Education](#education)
 - [Run Locally](#run-this-portfolio-locally)
@@ -37,7 +37,7 @@ Capture the actual deployed portfolio after the latest production deployment. Th
 
 I'm **Matiur Rahaman**, a full-stack developer based in West Bengal, India. I enjoy designing and building web applications that bring together clean interfaces, reliable APIs, data-driven workflows, and practical integrations.
 
-This repository contains my personal portfolio website and a curated overview of **32 GitHub project repositories** across recruitment, AI tools, fintech, logistics, healthcare, e-commerce, collaboration, and business operations.
+This repository contains my personal portfolio website and a curated overview of **50 GitHub project repositories** across recruitment, AI tools, fintech, logistics, healthcare, e-commerce, collaboration, and business operations.
 
 - **Portfolio source:** [Developer-Portfolio](https://github.com/matiur25580/Portfolio)
 - **GitHub:** [github.com/matiur25580](https://github.com/matiur25580)
