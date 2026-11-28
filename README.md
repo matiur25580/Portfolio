@@ -148,7 +148,9 @@ All **50 public project repositories** are presented together in one continuous 
 
 ---
 
-ject repositories · 33 visuals including the portfolio website.** The gallery leads with the portfolio itself, followed by the two strongest MERN interview projects and then the complete 50-repository collection. Project visuals are concept cover artworks or illustrative dashboard previews, not claims about a live production deployment.
+## Selected Project Visual Gallery
+
+**Selected project visuals from the 50-repository collection.** The gallery leads with the portfolio website and highlights a selection of projects. Project visuals are concept cover artworks or illustrative dashboard previews, not claims about a live production deployment.
 
 <h3>01 · Developer Portfolio — Personal Website</h3>
 
