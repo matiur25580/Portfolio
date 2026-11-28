@@ -6,10 +6,10 @@ const read = (path) => readFile(new URL(path, import.meta.url), "utf8");
 
 test("portfolio keeps all 50 project repositories plus its own featured entry", async () => {
   const source = await read("../src/components/ProjectsShowcase.jsx");
-  const projects = [...source.matchAll(/\{ slug:"([^"]+)", title:"([^"]+)"[\s\S]*?repo:"([^"]+)"/g)]
+  const projects = [...source.matchAll(/\{\s*"?slug"?:"([^"]+)",\s*"?title"?:"([^"]+)"[\s\S]*?"?repo"?:"([^"]+)"/g)]
     .map(([, slug, title, repo]) => ({ slug, title, repo }));
 
-  assert.equal(projects.length, 51, "Keep the portfolio entry and all 32 project repositories visible");
+  assert.equal(projects.length, 51, "Keep the portfolio entry and all 50 project repositories visible");
   assert.equal(new Set(projects.map((project) => project.slug)).size, 51, "Project slugs must be unique");
 
   const portfolioEntries = projects.filter((project) => project.slug === "portfolio");
@@ -23,7 +23,7 @@ test("portfolio keeps all 50 project repositories plus its own featured entry", 
   }
 
   const profile = await read("../src/data/profile.js");
-  assert.match(profile, /projectsCount:\s*32/, "Keep the profile project count in sync");
+  assert.match(profile, /projectsCount:\s*50/, "Keep the profile project count in sync");
 });
 
 test("portfolio document includes canonical and social metadata", async () => {
