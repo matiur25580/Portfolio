@@ -157,8 +157,9 @@ function ProjectCard({ project, number, onExplore }) {
   // Local state is isolated per project card.
   const [imageIndex, setImageIndex] = useState(0);
   const [imageFailed, setImageFailed] = useState(false);
+  const [imageLoaded, setImageLoaded] = useState(false);
   const touchStartX = useRef(null);
-  useEffect(() => { setImageFailed(false); }, [project.slug, imageIndex]);
+  useEffect(() => { setImageFailed(false); setImageLoaded(false); }, [project.slug, imageIndex]);
   const total = Math.max(project.gallery.length, 1);
   const next = () => setImageIndex(index => (index + 1) % total);
   const previous = () => setImageIndex(index => (index - 1 + total) % total);
@@ -170,10 +171,23 @@ function ProjectCard({ project, number, onExplore }) {
   };
   return (
     <article className="group flex min-w-0 flex-col overflow-hidden rounded-2xl border border-white/10 bg-[#101625] transition duration-300 hover:-translate-y-1 hover:border-cyan-300/50 hover:shadow-[0_18px_55px_rgba(34,211,238,.08)]">
-      <div className="relative aspect-[16/9] w-full overflow-hidden border-b border-white/10 bg-[#0b1220]"
+      <div
+        role="region"
+        aria-roledescription="carousel"
+        aria-label={`${project.title} image gallery`}
+        tabIndex={0}
+        onKeyDown={event => {
+          if (event.key === "ArrowRight") { event.preventDefault(); next(); }
+          if (event.key === "ArrowLeft") { event.preventDefault(); previous(); }
+        }}
+        className="relative aspect-[16/9] w-full touch-pan-y overflow-hidden border-b border-white/10 bg-[#0b1220] outline-offset-[-3px]"
         onTouchStart={event => { touchStartX.current = event.touches[0].clientX; }}
-        onTouchEnd={handleTouchEnd}>
-        {project.gallery[imageIndex] && !imageFailed ? <ResponsiveProjectImage key={project.gallery[imageIndex]} src={project.gallery[imageIndex]} alt={`${project.title} preview ${imageIndex + 1} of ${total}`} className="h-full w-full select-none object-contain p-2" draggable="false" loading="lazy" decoding="async" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 32vw" onError={() => setImageFailed(true)} /> : <div role="img" aria-label={`${project.title} preview unavailable`} className="flex h-full flex-col items-center justify-center gap-3 bg-gradient-to-br from-[#101b2d] via-[#111827] to-[#1d1640] p-6 text-center sm:p-8"><span className="grid h-16 w-16 place-items-center rounded-3xl border border-cyan-300/30 bg-cyan-300/10 text-4xl text-cyan-200 sm:h-20 sm:w-20">{project.icon}</span><p className="max-w-full break-words text-sm font-bold text-slate-200">{project.title}</p><p className="text-xs text-slate-400">{imageFailed ? "Preview could not load · View repository for the current implementation" : "Project preview not yet added · View repository for current implementation"}</p></div>}
+        onTouchEnd={handleTouchEnd}
+        onTouchCancel={() => { touchStartX.current = null; }}>
+        {project.gallery[imageIndex] && !imageFailed ? <>
+          {!imageLoaded && <div aria-hidden="true" className="absolute inset-0 z-[1] grid place-items-center bg-[#0b1220]"><span className="h-8 w-8 animate-spin rounded-full border-2 border-cyan-300/20 border-t-cyan-300" /></div>}
+          <ResponsiveProjectImage key={project.gallery[imageIndex]} src={project.gallery[imageIndex]} alt={`${project.title} preview ${imageIndex + 1} of ${total}`} className={`h-full w-full select-none object-contain p-2 transition-opacity duration-300 ${imageLoaded ? "opacity-100" : "opacity-0"}`} draggable="false" loading="lazy" decoding="async" sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 32vw" onLoad={() => setImageLoaded(true)} onError={() => setImageFailed(true)} />
+        </> : <div role="img" aria-label={`${project.title} preview unavailable`} className="flex h-full flex-col items-center justify-center gap-3 bg-gradient-to-br from-[#101b2d] via-[#111827] to-[#1d1640] p-6 text-center sm:p-8"><span className="grid h-16 w-16 place-items-center rounded-3xl border border-cyan-300/30 bg-cyan-300/10 text-4xl text-cyan-200 sm:h-20 sm:w-20">{project.icon}</span><p className="max-w-full break-words text-sm font-bold text-slate-200">{project.title}</p><p className="text-xs text-slate-400">{imageFailed ? "Preview could not load · View repository for the current implementation" : "Project preview not yet added · View repository for current implementation"}</p></div>}
         <span className="absolute left-3 top-3 rounded-full border border-white/15 bg-black/70 px-3 py-1 text-[10px] font-semibold uppercase tracking-wider text-cyan-100">{project.category}</span>
         <span className="absolute bottom-3 left-3 rounded-full border border-white/15 bg-black/75 px-2 py-1 text-[10px] font-bold text-white">{imageIndex + 1} / {total}</span>
         <span className="pointer-events-none absolute right-3 top-3 text-[10px] font-bold tracking-widest text-white/70">{project.isPortfolio ? "PORTFOLIO" : String(number).padStart(2, "0")} / {projects.filter(item => !item.isPortfolio).length}</span>
@@ -181,9 +195,7 @@ function ProjectCard({ project, number, onExplore }) {
           <button type="button" onClick={previous} aria-label={`Previous image for ${project.title}`} className="grid h-10 w-10 place-items-center rounded-full border border-white/30 bg-black/75 text-xl text-white shadow-lg transition hover:bg-cyan-300 hover:text-slate-950">←</button>
           <button type="button" onClick={next} aria-label={`Next image for ${project.title}`} title="Next project image" className="grid h-10 w-10 place-items-center rounded-full border border-white/30 bg-black/75 text-xl text-white shadow-lg transition hover:scale-105 hover:bg-cyan-300 hover:text-slate-950">→</button>
         </div>
-        <div className="absolute bottom-4 left-1/2 flex -translate-x-1/2 items-center gap-1.5">
-          {project.gallery.map((_, index) => <button key={index} type="button" aria-label={`Show image ${index + 1} of ${project.title}`} aria-current={imageIndex === index ? "true" : undefined} onClick={() => setImageIndex(index)} className={`h-1.5 rounded-full transition-all ${imageIndex === index ? "w-5 bg-cyan-300" : "w-1.5 bg-white/45 hover:bg-white"}`} />)}
-        </div></>}
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1 bg-white/15" aria-hidden="true"><div className="h-full bg-cyan-300 transition-[width] duration-300" style={{ width: `${((imageIndex + 1) / total) * 100}%` }} /></div></>}
       </div>
       <div className="flex flex-1 flex-col p-5">
         <div className="flex items-start justify-between gap-3"><h2 className="min-w-0 break-words text-lg font-bold leading-snug group-hover:text-cyan-200">{project.title}</h2><span className="shrink-0 rounded-lg border border-cyan-300/20 bg-cyan-300/5 px-2 py-1 text-[10px] font-semibold text-cyan-200">{project.category}</span></div>
@@ -202,8 +214,33 @@ export default function ProjectsShowcase(){
   const [active,setActive]=useState("All");
   const [query,setQuery]=useState("");
   const [selected,setSelected]=useState(null);
+  const modalRef=useRef(null);
+  const modalCloseRef=useRef(null);
   const [focusedRepo,setFocusedRepo]=useState(()=>{ const match=window.location.hash.match(/^#project-([^?]+)/); return match ? decodeURIComponent(match[1]) : ""; });
   useEffect(()=>{ const syncFocus=()=>{ const match=window.location.hash.match(/^#project-([^?]+)/); setFocusedRepo(match ? decodeURIComponent(match[1]) : ""); }; window.addEventListener("hashchange",syncFocus); return ()=>window.removeEventListener("hashchange",syncFocus); },[]);
+  useEffect(()=>{
+    if(!selected) return;
+    const previousOverflow=document.body.style.overflow;
+    const previouslyFocused=document.activeElement;
+    document.body.style.overflow="hidden";
+    const focusTimer=window.requestAnimationFrame(()=>modalCloseRef.current?.focus());
+    const handleModalKeys=event=>{
+      if(event.key==="Escape"){ event.preventDefault(); setSelected(null); return; }
+      if(event.key!=="Tab" || !modalRef.current) return;
+      const focusable=Array.from(modalRef.current.querySelectorAll('a[href],button:not([disabled]),input:not([disabled]),[tabindex]:not([tabindex="-1"])')).filter(node=>node.getClientRects().length>0);
+      if(!focusable.length) return;
+      const first=focusable[0], last=focusable[focusable.length-1];
+      if(event.shiftKey && document.activeElement===first){ event.preventDefault(); last.focus(); }
+      else if(!event.shiftKey && document.activeElement===last){ event.preventDefault(); first.focus(); }
+    };
+    document.addEventListener("keydown",handleModalKeys);
+    return ()=>{
+      window.cancelAnimationFrame(focusTimer);
+      document.removeEventListener("keydown",handleModalKeys);
+      document.body.style.overflow=previousOverflow;
+      if(previouslyFocused instanceof HTMLElement) previouslyFocused.focus();
+    };
+  },[selected]);
   // README deep links should open the matching project details, not only filter the grid.
   useEffect(()=>{
     if(!focusedRepo){ setSelected(null); return; }
@@ -245,15 +282,15 @@ export default function ProjectsShowcase(){
         {visible.map(project => <ProjectCard key={project.repo} project={project} number={project.isPortfolio ? "PORTFOLIO" : projects.filter(item => !item.isPortfolio).indexOf(project) + 1} onExplore={setSelected} />)}
       </div>}
     </div>
-    {selected && <div role="dialog" aria-modal="true" aria-label={selected.title} tabIndex="-1" onKeyDown={event=>{if(event.key==="Escape")setSelected(null);}} className="fixed inset-0 z-[100] flex items-center justify-center bg-black/80 p-4 backdrop-blur-sm" onClick={()=>setSelected(null)}>
-      <div className="max-h-[88vh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-white/10 bg-[#101625] p-6 shadow-2xl sm:p-8" onClick={e=>e.stopPropagation()}>
-        <div className="flex items-start justify-between gap-4"><div><p className="text-[10px] font-bold tracking-[.3em] text-cyan-300">{selected.category.toUpperCase()}</p><h2 className="mt-2 text-2xl font-black">{selected.title}</h2></div><button onClick={()=>setSelected(null)} aria-label="Close project details" className="rounded-full border border-white/10 px-3 py-1 text-xl text-slate-400 hover:text-white">×</button></div>
-        <p className="mt-5 text-sm leading-7 text-slate-300">{selected.summary}</p>
+    {selected && <div role="presentation" className="fixed inset-0 z-[100] flex items-center justify-center bg-black/80 p-3 backdrop-blur-sm sm:p-4" onMouseDown={event=>{if(event.target===event.currentTarget)setSelected(null);}}>
+      <section ref={modalRef} role="dialog" aria-modal="true" aria-labelledby="project-detail-title" aria-describedby="project-detail-summary" tabIndex="-1" className="max-h-[min(88dvh,820px)] w-full max-w-2xl overflow-y-auto overscroll-contain rounded-2xl border border-white/10 bg-[#101625] p-5 shadow-2xl sm:p-8">
+        <div className="flex items-start justify-between gap-4"><div className="min-w-0"><p className="text-[10px] font-bold tracking-[.3em] text-cyan-300">{selected.category.toUpperCase()}</p><h2 id="project-detail-title" className="mt-2 break-words text-xl font-black sm:text-2xl">{selected.title}</h2></div><button ref={modalCloseRef} type="button" onClick={()=>setSelected(null)} aria-label="Close project details" className="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-white/10 text-xl text-slate-400 hover:text-white">×</button></div>
+        <p id="project-detail-summary" className="mt-5 text-sm leading-7 text-slate-300">{selected.summary}</p>
         {selected.features?.length > 0 && <><h3 className="mt-7 text-xs font-bold tracking-[.2em] text-cyan-300">PROJECT HIGHLIGHTS</h3><ul className="mt-3 space-y-2">{selected.features.map(item=><li key={item} className="flex gap-2 text-sm leading-6 text-slate-300"><span className="text-cyan-300">✓</span><span>{item}</span></li>)}</ul></>}
         <h3 className="mt-7 text-xs font-bold tracking-[.2em] text-cyan-300">TECHNOLOGY / FOCUS</h3>
         <div className="mt-3 flex flex-wrap gap-2">{selected.stack.map(t=><span key={t} className="rounded-lg border border-cyan-300/20 bg-cyan-300/5 px-3 py-2 text-xs text-cyan-100">{t}</span>)}</div>
-        <div className="mt-8 flex flex-wrap gap-3"><button onClick={()=>setSelected(null)} className="rounded-full border border-white/15 px-5 py-3 text-xs font-bold text-slate-300 hover:text-white">Close</button></div>
-      </div>
+        <div className="mt-8 flex flex-wrap gap-3"><a href={`https://github.com/matiur25580/${selected.repo}`} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center rounded-full bg-cyan-300 px-5 py-3 text-xs font-black text-slate-950 hover:bg-cyan-200">Explore source repository ↗</a><button type="button" onClick={()=>setSelected(null)} className="min-h-11 rounded-full border border-white/15 px-5 py-3 text-xs font-bold text-slate-300 hover:text-white">Close details</button></div>
+      </section>
     </div>}
   </main>;
 }
