@@ -106,7 +106,7 @@ export function AboutPage(){
       </div>
       <div className="mx-auto mt-6 grid max-w-6xl grid-cols-2 gap-2 sm:gap-3 md:grid-cols-4">
         {stats.map((s,i)=>(
-          <div key={i} className="bg-[#111] border border-gray-800 rounded-xl p-5 text-center">
+          <div key={i} className="min-w-0 rounded-xl border border-gray-800 bg-[#111] p-3 text-center sm:p-5">
             <p className="text-2xl font-extrabold text-green-400">{s[0]}</p>
             <p className="text-[11px] text-gray-500 mt-1">{s[1]}</p>
           </div>
@@ -120,7 +120,7 @@ export function AboutPage(){
     ["2023 - 2025","Self-driven development","Built and iterated on full-stack applications, strengthening skills across frontend, backend, databases and deployment workflows."],
     ["2026","Expanded full-stack portfolio","Continued developing and documenting projects across recruitment, AI writing, fintech, logistics, healthcare, e-commerce and business operations."],
   ].map((j,i,arr)=>(
-    <div key={i} className="flex gap-4">
+    <div key={i} className="flex min-w-0 gap-3 sm:gap-4">
       <div className="flex flex-col items-center">
         <div className="w-3 h-3 rounded-full bg-green-400 mt-2 shrink-0"></div>
         {i < arr.length-1 && <div className="w-[2px] flex-1 bg-gray-800"></div>}
@@ -147,15 +147,15 @@ export function AboutPage(){
         <div className="flex flex-col items-start gap-3 border-b border-gray-800 p-4 sm:flex-row sm:items-center sm:gap-4 sm:p-6">
           <img src="/bitlogo.jpg" alt="BIT logo" className="w-16 h-16 rounded-full object-cover bg-white border border-gray-700" loading="lazy" decoding="async" onError={(e)=>{e.target.style.display="none"}}/>
           <div>
-            <h4 className="font-extrabold text-lg">Bengal Institute of Technology</h4>
+            <h4 className="break-words text-base font-extrabold leading-snug sm:text-lg">Bengal Institute of Technology</h4>
             <p className="text-green-400 text-[13px] font-bold">B.Tech in Computer Science and Engineering (2019 - 2023)</p>
             <p className="text-gray-500 text-[12px]">Affiliated to MAKAUT, West Bengal</p>
           </div>
         </div>
         <div className="grid grid-cols-1 gap-2 p-4 sm:grid-cols-3">
           <img src="/bit1.jpg" alt="BIT main gate" className="h-44 w-full rounded-xl object-cover sm:h-32 md:h-48" loading="lazy" decoding="async" onError={(e)=>{e.target.style.display="none"}}/>
-          <img src="/bit2.jpg" alt="BIT campus building" className="rounded-xl h-32 md:h-48 w-full object-cover" loading="lazy" decoding="async" onError={(e)=>{e.target.style.display="none"}}/>
-          <img src="/bit3.jpg" alt="BIT entrance" className="rounded-xl h-32 md:h-48 w-full object-cover" loading="lazy" decoding="async" onError={(e)=>{e.target.style.display="none"}}/>
+          <img src="/bit2.jpg" alt="BIT campus building" className="h-44 w-full rounded-xl object-cover sm:h-32 md:h-48" loading="lazy" decoding="async" onError={(e)=>{e.target.style.display="none"}}/>
+          <img src="/bit3.jpg" alt="BIT entrance" className="h-44 w-full rounded-xl object-cover sm:h-32 md:h-48" loading="lazy" decoding="async" onError={(e)=>{e.target.style.display="none"}}/>
         </div>
         <div className="grid gap-4 p-4 pt-2 sm:p-6 sm:pt-2 md:grid-cols-2">
           <div className="text-[13px] text-gray-300">
@@ -169,15 +169,15 @@ export function AboutPage(){
       </div>
       <h3 className="text-center font-bold mt-12 mb-4 text-sm tracking-[0.2em] text-gray-400">MY UNIVERSITY</h3>
 <div className="max-w-6xl mx-auto bg-[#111] border border-gray-800 rounded-2xl overflow-hidden">
-  <div className="p-6 flex items-center gap-4 border-b border-gray-800">
+  <div className="flex min-w-0 flex-col items-start gap-3 border-b border-gray-800 p-4 sm:flex-row sm:items-center sm:gap-4 sm:p-6">
     <img src="/unilogo.svg" alt="MAKAUT logo" className="w-16 h-16 rounded-full object-cover bg-white border border-gray-700" loading="lazy" decoding="async" onError={(e)=>{e.target.style.display="none"}}/>
     <div>
-      <h4 className="font-extrabold text-lg">Maulana Abul Kalam Azad University of Technology</h4>
+      <h4 className="break-words text-base font-extrabold leading-snug sm:text-lg">Maulana Abul Kalam Azad University of Technology</h4>
       <p className="text-green-400 text-[13px] font-bold">Affiliating University of my B.Tech (2019 - 2023)</p>
       <p className="text-gray-500 text-[12px]">State Technological University, West Bengal</p>
     </div>
   </div>
-  <div className="grid grid-cols-1 gap-2 p-4 sm:grid-cols-3"><img src="/uni1.jpg" alt="MAKAUT campus" className="rounded-xl h-32 md:h-48 w-full object-cover" loading="lazy" decoding="async" onError={(e)=>{e.target.style.display="none"}}/><img src="/uni2.jpg" alt="MAKAUT building" className="rounded-xl h-32 md:h-48 w-full object-cover" loading="lazy" decoding="async" onError={(e)=>{e.target.style.display="none"}}/><img src="/uni3.jpg" alt="MAKAUT campus view" className="rounded-xl h-32 md:h-48 w-full object-cover" loading="lazy" decoding="async" onError={(e)=>{e.target.style.display="none"}}/></div>
+  <div className="grid grid-cols-1 gap-2 p-4 sm:grid-cols-3"><img src="/uni1.jpg" alt="MAKAUT campus" className="h-44 w-full rounded-xl object-cover sm:h-32 md:h-48" loading="lazy" decoding="async" onError={(e)=>{e.target.style.display="none"}}/><img src="/uni2.jpg" alt="MAKAUT building" className="h-44 w-full rounded-xl object-cover sm:h-32 md:h-48" loading="lazy" decoding="async" onError={(e)=>{e.target.style.display="none"}}/><img src="/uni3.jpg" alt="MAKAUT campus view" className="h-44 w-full rounded-xl object-cover sm:h-32 md:h-48" loading="lazy" decoding="async" onError={(e)=>{e.target.style.display="none"}}/></div>
   <div className="grid gap-4 p-4 pt-2 sm:p-6 sm:pt-2 md:grid-cols-2">
     <div className="text-[13px] text-gray-300">
       <p className="mb-2"><span className="text-green-400 font-bold">▸ </span><b className="text-white">Established:</b> 2001 (formerly WBUT)</p>
