@@ -1,9 +1,21 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { toggleTheme } from '../utils/theme';
 
 export default function Navbar({ active, setActive }) {
   const menu = ['Home', 'About', 'Skills', 'Experience', 'Services', 'Projects', 'Contact', 'Resume'];
   const [open, setOpen] = useState(false);
+  const navRef = useRef(null);
+  useEffect(() => {
+    if (!open) return;
+    const closeOnEscape = (event) => { if (event.key === 'Escape') setOpen(false); };
+    const closeOnOutside = (event) => { if (navRef.current && !navRef.current.contains(event.target)) setOpen(false); };
+    document.addEventListener('keydown', closeOnEscape);
+    document.addEventListener('pointerdown', closeOnOutside);
+    return () => {
+      document.removeEventListener('keydown', closeOnEscape);
+      document.removeEventListener('pointerdown', closeOnOutside);
+    };
+  }, [open]);
   const [dark, setDark] = useState(() => !document.documentElement.classList.contains('light-mode'));
 
   const handleThemeToggle = () => {
@@ -16,7 +28,7 @@ export default function Navbar({ active, setActive }) {
   };
 
   return (
-    <nav aria-label="Main navigation" className="sticky top-0 z-50 flex items-center border-b border-green-500/20 bg-black/90 px-4 py-3 text-white shadow-lg shadow-black/10 backdrop-blur-xl md:px-6">
+    <nav ref={navRef} aria-label="Main navigation" className="sticky top-0 z-50 flex min-h-16 items-center border-b border-green-500/20 bg-black/90 px-3 py-3 text-white shadow-lg shadow-black/10 backdrop-blur-xl sm:px-4 md:px-6">
       <div className="relative mr-3 lg:hidden">
         <button
           type="button"
@@ -29,7 +41,7 @@ export default function Navbar({ active, setActive }) {
           {open ? '×' : '☰'}
         </button>
         {open && (
-          <div id="mobile-navigation" onKeyDown={(event) => { if (event.key === 'Escape') setOpen(false); }} className="absolute left-0 top-12 z-50 flex min-w-52 flex-col gap-1 rounded-2xl border border-gray-700 bg-gray-950 p-3 shadow-2xl shadow-black/40">
+          <div id="mobile-navigation" onKeyDown={(event) => { if (event.key === 'Escape') setOpen(false); }} className="absolute left-0 top-12 z-50 flex max-h-[min(70svh,32rem)] w-[min(17rem,calc(100vw-1.5rem))] flex-col gap-1 overflow-y-auto overscroll-contain rounded-2xl border border-gray-700 bg-gray-950 p-3 shadow-2xl shadow-black/40">
             {menu.map((item) => (
               <button
                 key={item}
@@ -45,7 +57,7 @@ export default function Navbar({ active, setActive }) {
         )}
       </div>
 
-      <a href="#section-home" onClick={(event) => { event.preventDefault(); navigate('Home'); }} className="min-w-0 flex-1 text-lg font-extrabold tracking-tight sm:text-xl md:flex-none">
+      <a href="#section-home" onClick={(event) => { event.preventDefault(); navigate('Home'); }} className="min-w-0 flex-1 whitespace-nowrap text-[15px] font-extrabold tracking-tight sm:text-xl md:flex-none">
         MATIUR <span className="text-green-400">RAHAMAN</span>
       </a>
 
@@ -69,7 +81,7 @@ export default function Navbar({ active, setActive }) {
         aria-label={dark ? 'Switch to light theme' : 'Switch to dark theme'}
         aria-pressed={!dark}
         title={dark ? 'Switch to light theme' : 'Switch to dark theme'}
-        className="ml-3 grid h-10 w-10 shrink-0 place-items-center rounded-full border border-gray-700 bg-gray-900 text-lg transition hover:border-green-400"
+        className="ml-2 grid h-10 w-10 shrink-0 sm:ml-3 place-items-center rounded-full border border-gray-700 bg-gray-900 text-lg transition hover:border-green-400"
       >
         <span aria-hidden="true">{dark ? '🌙' : '☀️'}</span>
       </button>
