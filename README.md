@@ -20,7 +20,6 @@
 - [Featured Project Snapshot](#featured-project-snapshot)
 - [Interview-ready project order](#interview-ready-project-order)
 - [Complete List — All 50 Projects](#all-50-projects)
-- [Latest 18 Projects](#latest-18-projects)
 - [Selected Project Visual Gallery](#selected-project-visual-gallery)
 - [Technology Stack](#technology-stack)
 - [Education](#education)
@@ -72,7 +71,7 @@ For interviews, lead with the first three and be ready to explain one complete u
 
 ## Featured Project Snapshot
 
-A quick look at selected projects across the portfolio. The complete, numbered directory of all 50 project repositories follows below, and every project remains represented in the visual gallery.
+A quick look at selected projects across the portfolio. The complete, unified directory of all 50 project repositories follows below; the visual gallery highlights selected projects.
 
 | Project | Area | Technology / focus |
 |---|---|---|
@@ -90,9 +89,7 @@ A quick look at selected projects across the portfolio. The complete, numbered d
 
 ## All 50 Projects
 
-All public projects in this GitHub account are listed below. This personal portfolio repository is intentionally excluded.
-
-### Enterprise platforms & operations
+All **50 public project repositories** are presented together in one continuous directory. The numbering runs from **01 to 50**—there are no separate “original” and “latest” project lists. This portfolio website is the showcase for the collection and is not counted among the 50 repositories.
 
 | # | Project | Overview | Repository |
 |---:|---|---|---|
@@ -108,11 +105,6 @@ All public projects in this GitHub account are listed below. This personal portf
 | 10 | **SignalForge — Product Intelligence** | Product analytics, experimentation and decision intelligence. | [Source](https://github.com/matiur25580/SignalForge) |
 | 11 | **NexusID — Identity Security Governance** | Identity lifecycle, access governance and enterprise security. | [Source](https://github.com/matiur25580/NexusID) |
 | 12 | **Cyber Security Operations Command Center** | Defensive security operations and monitoring workflows. | [Source](https://github.com/matiur25580/Cyber-Security) |
-
-### Finance, commerce & business applications
-
-| # | Project | Overview | Repository |
-|---:|---|---|---|
 | 13 | **TrustShield — Digital Banking & Fraud Detection** | Banking-style workflows, OTP, KYC and fraud-monitoring concepts. | [Source](https://github.com/matiur25580/Banking-Fraud-Detection) |
 | 14 | **FinTech Smart Invoice & Expense System** | Invoice, expense and supplier-payment management. | [Source](https://github.com/matiur25580/FinTech) |
 | 15 | **Multi-Vendor Marketplace Seller Ecosystem** | Buyer, seller, logistics and finance-oriented marketplace workflows. | [Source](https://github.com/matiur25580/Multi-Vendor-Marketplace) |
@@ -120,11 +112,6 @@ All public projects in this GitHub account are listed below. This personal portf
 | 17 | **Real Estate Management System** | Property, rental and real-estate management workflows. | [Source](https://github.com/matiur25580/realestate-management-system) |
 | 18 | **Smart HR & Payroll Management** | Employee, attendance, leave and payroll workflows. | [Source](https://github.com/matiur25580/payroll-system) |
 | 19 | **CityCare Hospital Management** | Patient registration, appointments and hospital operations. | [Source](https://github.com/matiur25580/hospital-management-system) |
-
-### AI, recruitment & collaboration
-
-| # | Project | Overview | Repository |
-|---:|---|---|---|
 | 20 | **HireFlow — ATS Recruitment System** | Candidate/recruiter workflows and AI-assisted resume analysis. | [Source](https://github.com/matiur25580/ats-recruitment) |
 | 21 | **Draftline AI Writing Studio** | AI-assisted content generation and writing workflows. | [Source](https://github.com/matiur25580/ai-saas-generator) |
 | 22 | **Real-Time Chat & Collaboration Hub** | Authenticated chat, online presence and realtime messaging. | [Source](https://github.com/matiur25580/Chat-Collaboration) |
@@ -137,21 +124,7 @@ All public projects in this GitHub account are listed below. This personal portf
 | 29 | **CircuTrace — Digital Product Passport** | Digital product passports, bills of materials, supplier declarations, lifecycle traceability, evidence management and circularity workflows. | [Source](https://github.com/matiur25580/CircuTrace) |
 | 30 | **CivicNexus — Smart City Intelligence** | Geospatial urban incident management, incident timelines, hotspot intelligence and explainable prioritization. | [Source](https://github.com/matiur25580/CivicNexus) |
 | 31 | **CareMesh — Healthcare Interoperability** | Healthcare identity, consent, FHIR-oriented exchange contracts, referrals, audit and provenance for care coordination. | [Source](https://github.com/matiur25580/CareMesh) |
-
-### Construction & built environment
-
-| # | Project | Overview | Repository |
-|---:|---|---|---|
 | 32 | **BuildSphere — Enterprise Construction Intelligence** | Multi-tenant construction delivery workspace covering project controls, commercial records, field operations, quality, safety, secure documents, BIM coordination and explainable project intelligence. Active engineering project; documented implementation boundaries are retained in its README. | [Source](https://github.com/matiur25580/BuildSphere) |
-
-> **Transparency note:** These repositories represent projects at different stages of implementation. The descriptions above summarize their focus; they do not imply that every planned feature or integration is complete or production-deployed. Please refer to each repository's README and source code for its current status. The Online Food Ordering System was an academic team project; my documented contribution was frontend UI work. The Cyber Security Command Center is an evolving project, so its broader SOC/SIEM/SOAR/GRC direction should not be mistaken for a fully implemented feature set.
-
-### Latest 18 Projects
-
-These repositories complete the current 50-project directory. Status wording below follows each repository's own README: implemented milestones are distinguished from planned work, early foundations, simulated data and pending production hardening.
-
-| # | Project | Overview | Repository |
-|---:|---|---|---|
 | 33 | **TrustSphere — Vendor Risk & Compliance** | Vendor security assessments, findings, remediation, compliance evidence and incident-response foundations; integration and hardening remain in progress. | [Source](https://github.com/matiur25580/TrustSphere) |
 | 34 | **ProcuraOS — Procurement & Supplier Collaboration** | Requisitions, approvals, sourcing, purchase orders, goods receipts, invoice matching, payments and reconciliation. | [Source](https://github.com/matiur25580/ProcuraOS) |
 | 35 | **Voltwise — Energy Intelligence** | Facility and asset registries with validated device telemetry and real-time event streaming; demo metrics are synthetic. | [Source](https://github.com/matiur25580/Voltwise) |
@@ -171,11 +144,11 @@ These repositories complete the current 50-project directory. Status wording bel
 | 49 | **ReLoop Nexus — Product Lifecycle & Circular Economy** | Initial MERN foundation for product provenance, digital passports, traceability, repair, reuse and recycling workflows. | [Source](https://github.com/matiur25580/ReLoop-Nexus) |
 | 50 | **ReliefGrid — Emergency Response** | Multi-organization foundation with authentication and access management; demo only, not connected to live emergency services. | [Source](https://github.com/matiur25580/ReliefGrid) |
 
+> **Project status & transparency:** The repositories represent different stages of development, from established applications to early foundations and active milestones. Descriptions summarize each project's intended focus and documented work; they do not imply that every planned feature, integration, or production deployment is complete. Check each repository's README and source code for its current implementation status. The Online Food Ordering System was an academic team project, where my documented contribution was frontend UI work. The Cyber Security Operations Command Center is evolving; its broader SOC/SIEM/SOAR/GRC direction should not be read as a claim that every capability is implemented.
+
 ---
 
-## Selected Project Visual Gallery
-
-**50 project repositories · 33 visuals including the portfolio website.** The gallery leads with the portfolio itself, followed by the two strongest MERN interview projects and then the complete 50-repository collection. Project visuals are concept cover artworks or illustrative dashboard previews, not claims about a live production deployment.
+ject repositories · 33 visuals including the portfolio website.** The gallery leads with the portfolio itself, followed by the two strongest MERN interview projects and then the complete 50-repository collection. Project visuals are concept cover artworks or illustrative dashboard previews, not claims about a live production deployment.
 
 <h3>01 · Developer Portfolio — Personal Website</h3>
 
