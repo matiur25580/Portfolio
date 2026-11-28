@@ -197,13 +197,13 @@ function ProjectCard({ project, number, onExplore }) {
         </div>
         <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1 bg-white/15" aria-hidden="true"><div className="h-full bg-cyan-300 transition-[width] duration-300" style={{ width: `${((imageIndex + 1) / total) * 100}%` }} /></div></>}
       </div>
-      <div className="flex flex-1 flex-col p-5">
-        <div className="flex items-start justify-between gap-3"><h2 className="min-w-0 break-words text-lg font-bold leading-snug group-hover:text-cyan-200">{project.title}</h2><span className="shrink-0 rounded-lg border border-cyan-300/20 bg-cyan-300/5 px-2 py-1 text-[10px] font-semibold text-cyan-200">{project.category}</span></div>
+      <div className="flex min-w-0 flex-1 flex-col p-4 sm:p-5">
+        <div className="flex flex-wrap items-start justify-between gap-2"><h2 className="min-w-0 break-words text-lg font-bold leading-snug group-hover:text-cyan-200">{project.title}</h2><span className="shrink-0 rounded-lg border border-cyan-300/20 bg-cyan-300/5 px-2 py-1 text-[10px] font-semibold text-cyan-200">{project.category}</span></div>
         <p className="mt-3 min-w-0 flex-1 break-words text-sm leading-6 text-slate-400">{project.summary}</p>
         <div className="mt-4 flex flex-wrap gap-2">{project.stack.map(technology => <span key={technology} className="rounded-md border border-white/10 bg-white/[.04] px-2 py-1 text-[10px] text-slate-300">{technology}</span>)}</div>
-        <div className="mt-5 flex items-center gap-3 border-t border-white/10 pt-4">
-          <button onClick={() => onExplore(project)} className="text-xs font-bold text-cyan-300 transition hover:text-white">Project details ↗</button>
-          <a className="ml-auto text-xs font-bold text-slate-300 transition hover:text-white" href={`https://github.com/matiur25580/${project.repo}`} target="_blank" rel="noopener noreferrer">View repository ↗</a>
+        <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-3 border-t border-white/10 pt-4">
+          <button onClick={() => onExplore(project)} className="inline-flex min-h-11 items-center text-xs font-bold text-cyan-300 transition hover:text-white">Project details ↗</button>
+          <a className="ml-auto inline-flex min-h-11 items-center text-xs font-bold text-slate-300 transition hover:text-white" href={`https://github.com/matiur25580/${project.repo}`} target="_blank" rel="noopener noreferrer">View repository ↗</a>
         </div>
       </div>
     </article>
