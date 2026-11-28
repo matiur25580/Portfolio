@@ -36,7 +36,7 @@ export function HomePage(props){
   <a href="mailto:rahamanmatiur397@gmail.com" target="_blank" rel="noreferrer" title="Email" className="w-11 h-11 rounded-full bg-[#111] border border-gray-800 hover:border-green-500 hover:scale-110 flex items-center justify-center transition"><img src="/social-gmail.svg" alt="Email" className="w-5 h-5"/></a>
 </div>
         <div className="flex gap-8 mt-10">
-          {[["32","Projects"],["15+","Technologies"],["Full Stack","Focus"]].map((s,k)=>(
+          {[["50","Projects"],["15+","Technologies"],["Full Stack","Focus"]].map((s,k)=>(
             <div key={k} className="text-center">
               <p className="text-2xl font-extrabold text-green-400">{s[0]}</p>
               <p className="text-[11px] text-gray-500">{s[1]}</p>
@@ -67,13 +67,13 @@ export function AboutPage(){
     ["Languages","Bangla, Hindi, English"],
   ];
   const stats=[
-    ["32","Projects"],
+    ["50","Projects"],
     ["15+","Tech Skills"],
     ["Full Stack","Development Focus"],
     ["AI + MERN","Project Areas"],
   ];
   const points=[
-    ["Full-stack product development","Built and documented 32 projects spanning web applications, enterprise-style workflows and product concepts using a range of frontend, backend and database technologies."],
+    ["Full-stack product development","Built and portfolio of 50 project repositories spanning web applications, enterprise-style workflows and product concepts using a range of frontend, backend and database technologies."],
     ["Real authentication","6-digit OTP (Brevo/Gmail), JWT, bcrypt hashing, role-based dashboards. No demo logins."],
     ["Live deployments","Vercel (frontend) + Render (backend) CI/CD with 【entity-GitHub¦canonical_name=GitHub】 workflow and Postman-tested APIs."],
     ["Enterprise UI/UX","Tailwind CSS, dark/light themes, fully responsive dashboards for Admin, HR, Doctor, Driver and more."],
