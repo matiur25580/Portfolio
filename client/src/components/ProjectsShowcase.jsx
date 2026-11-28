@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import ResponsiveProjectImage from "./ResponsiveProjectImage";
 
-const makeGallery = (slug, cover) => [cover, ...Array.from({ length: 5 }, (_, index) => `/projects/${slug}-0${index + 2}.svg`)];
+const makeGallery = (_slug, cover) => [cover];
 
 const projects = [
   { slug:"portfolio", title:"Developer Portfolio — Matiur Rahaman", category:"Developer Tools", summary:"The portfolio website itself: a responsive React experience presenting selected work, technical skills, background and contact paths, with searchable project discovery.", stack:["React 19","Vite","Tailwind CSS","React Router"], repo:"Portfolio", icon:"⌘", image:"/projects/preview-portfolio.svg", gallery:["/projects/preview-portfolio.svg"], features:["Responsive portfolio experience with dedicated project discovery","Searchable project catalogue with category filters and project detail views","About, skills, experience, services, resume and contact sections","Accessible project links and direct GitHub repository navigation"], featured:true, isPortfolio:true },
@@ -57,52 +57,55 @@ const projects = [
   {"slug":"reliefgrid","title":"ReliefGrid — Emergency Response & Disaster Intelligence","category":"Enterprise","summary":"Multi-organization emergency-response platform foundation with authentication, tenant membership, access management and a command-center demo interface. It is not connected to emergency services or live hazard feeds and must not be used for real emergency coordination.","stack":["React","TypeScript","Node.js","Express","MongoDB","Mongoose","Zod"],"repo":"ReliefGrid","icon":"✚","gallery":[]}
 ];
 
-// Fill each project gallery to 12 screens. Existing repository screenshots stay first;
-// the additional screens are locally-rendered dashboard concept previews.
+// Build 12-screen carousels from a real project cover plus domain-specific concept views.
+// Generated views use synthetic data and are never presented as live application captures.
 const escapeSvgText = value => String(value).replace(/[&<>"']/g, char => ({
   "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&apos;"
 }[char]));
 
-const dashboardPages = [
-  "Overview", "Analytics", "Operations", "Activity", "Reports", "Workspace",
-  "Performance", "Team", "Workflow", "Insights", "Management", "Details"
-];
+const dashboardProfiles = {
+  "Healthcare": { pages:["Care overview","Admissions","Bed capacity","Appointments","Clinical queue","Pharmacy","Lab orders","Billing","Care teams","Discharge flow","Quality review"], metrics:[["Registered patients","1,284"],["Beds in use","76%"],["Appointments","48"],["Open tasks","19"]], nav:["Overview","Patients","Appointments","Beds","Clinical work","Reports"], rows:["New admission · Ward 03","Consultation · OPD 2","Lab result · Awaiting review","Discharge · In progress"], chart:"Patient activity", accent:"#34d399" },
+  "FinTech": { pages:["Finance overview","Transactions","Invoices","Expenses","Reconciliation","Risk review","Disputes","Cash position","Approvals","Statements","Audit trail"], metrics:[["Processed volume","₹8.42L"],["Pending invoices","28"],["Reconciliation","96.4%"],["Flagged items","07"]], nav:["Overview","Transactions","Invoices","Expenses","Risk","Reports"], rows:["Invoice INV-2048 · Due today","Transfer TX-812 · Settled","Expense claim · Review","Reconciliation batch · Matched"], chart:"Cash-flow movement", accent:"#60a5fa" },
+  "E-commerce": { pages:["Store overview","Product catalogue","Orders","Inventory","Seller activity","Fulfilment","Returns","Customers","Promotions","Payments","Store reports"], metrics:[["Gross sales","₹4.82L"],["Active orders","126"],["Products","2,408"],["Fulfilment","92%"]], nav:["Overview","Products","Orders","Inventory","Customers","Reports"], rows:["Order #ORD-2048 · Packed","Wireless headset · Low stock","Return request · Review","Seller payout · Processing"], chart:"Orders & sales", accent:"#f59e0b" },
+  "AI & Automation": { pages:["AI workspace","Generation runs","Model usage","Prompt library","Evaluations","Agent workflows","Quality review","Credit ledger","Approvals","Run history","Usage reports"], metrics:[["Generation runs","3,842"],["Success rate","98.2%"],["Credits used","12.4K"],["Review queue","14"]], nav:["Workspace","Runs","Prompts","Evaluations","Agents","Usage"], rows:["Content run · Completed","Evaluation set · 94.1%","Prompt revision · Draft","Agent workflow · Awaiting approval"], chart:"Run volume & quality", accent:"#c084fc" },
+  "Cybersecurity": { pages:["Security posture","Asset inventory","Threat queue","Incidents","Vulnerability review","Access activity","Policy controls","Risk register","Evidence","Response timeline","Security reports"], metrics:[["Monitored assets","842"],["Open findings","23"],["Critical alerts","04"],["Control coverage","91%"]], nav:["Overview","Assets","Threats","Incidents","Controls","Reports"], rows:["Suspicious sign-in · Investigate","CVE review · High priority","Endpoint policy · Compliant","Evidence request · Open"], chart:"Security event trend", accent:"#fb7185" },
+  "Developer Tools": { pages:["Workspace overview","Repositories","Boards","Tasks","Team activity","Messages","Deployments","Build history","Reviews","Sprint progress","Workspace settings"], metrics:[["Open work items","38"],["Active members","16"],["Completed this sprint","72"],["Build health","98%"]], nav:["Workspace","Repositories","Boards","Activity","Deployments","Reports"], rows:["Pull request · Review requested","Sprint task · In progress","Build #482 · Passed","Workspace message · New"], chart:"Delivery throughput", accent:"#22d3ee" },
+  "default": { pages:["Operations overview","Resource registry","Work queue","Lifecycle","Team activity","Approvals","Exceptions","Performance","Audit history","Planning","Reports"], metrics:[["Managed records","2,480"],["Active workflows","184"],["Needs attention","12"],["Completion","94.6%"]], nav:["Overview","Registry","Workflows","Teams","Approvals","Reports"], rows:["New record · Awaiting review","Workflow · In progress","Assignment · Updated today","Evidence item · Verified"], chart:"Operational activity", accent:"#2dd4bf" }
+};
+
+function hashColor(value) {
+  let hash = 0;
+  for (let i=0;i<value.length;i+=1) hash=(hash*31+value.charCodeAt(i))>>>0;
+  const colors=["#22d3ee","#34d399","#818cf8","#f59e0b","#fb7185","#60a5fa","#c084fc","#2dd4bf"];
+  return colors[hash%colors.length];
+}
 
 function createDashboardPreview(project, screenIndex) {
-  const page = dashboardPages[screenIndex % dashboardPages.length];
-  const title = escapeSvgText(project.title.replace(/ — .*/, ""));
-  const pageLabel = escapeSvgText(page);
-  const category = escapeSvgText(project.category);
-  const bars = [38, 64, 48, 78, 56, 88, 69].map((height, i) =>
-    `<rect x="${190 + i * 31}" y="${330 - height}" width="17" height="${height}" rx="4" fill="${i === 5 ? "#67e8f9" : "#64748b"}" opacity="${i === 5 ? 1 : .65}"/>`
-  ).join("");
-  const rows = ["Primary workspace", "Recent activity", "Pending review", "Completed workflow"].map((label, i) =>
-    `<g transform="translate(0 ${i * 34})"><rect x="455" y="${185 + i * 34}" width="245" height="25" rx="6" fill="#182235"/><circle cx="469" cy="${197 + i * 34}" r="4" fill="${i === 2 ? "#fbbf24" : "#67e8f9"}"/><text x="481" y="${201 + i * 34}" fill="#cbd5e1" font-size="9">${label}</text><rect x="650" y="${193 + i * 34}" width="34" height="7" rx="3" fill="#475569"/></g>`
-  ).join("");
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="506" viewBox="0 0 900 506">
-    <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1425"/><stop offset="1" stop-color="#151b35"/></linearGradient><linearGradient id="accent"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#818cf8"/></linearGradient></defs>
-    <rect width="900" height="506" rx="18" fill="url(#bg)"/><rect x="0" y="0" width="900" height="54" fill="#111c30"/><circle cx="28" cy="27" r="9" fill="url(#accent)"/>
-    <text x="48" y="31" fill="#f8fafc" font-size="15" font-weight="700">${title}</text><rect x="690" y="16" width="112" height="22" rx="11" fill="#1e3448"/><text x="746" y="31" text-anchor="middle" fill="#a5f3fc" font-size="9">${category}</text><circle cx="840" cy="27" r="11" fill="#334155"/><text x="840" y="31" text-anchor="middle" fill="#e2e8f0" font-size="9">MR</text>
-    <rect x="0" y="54" width="150" height="452" fill="#0c1526"/><text x="22" y="91" fill="#64748b" font-size="9" letter-spacing="2">WORKSPACE</text>
-    ${["Dashboard", "Projects", "Tasks", "Analytics", "Reports", "Settings"].map((label,i)=>`<rect x="13" y="${108+i*39}" width="124" height="29" rx="7" fill="${(i === screenIndex % 6) ? "#18344a" : "transparent"}"/><circle cx="28" cy="${122+i*39}" r="4" fill="${(i === screenIndex % 6) ? "#67e8f9" : "#475569"}"/><text x="41" y="${126+i*39}" fill="${(i === screenIndex % 6) ? "#cffafe" : "#94a3b8"}" font-size="10">${label}</text>`).join("")}
-    <text x="178" y="91" fill="#f8fafc" font-size="20" font-weight="700">${pageLabel}</text><text x="178" y="111" fill="#64748b" font-size="10">A focused view of your ${category.toLowerCase()} workspace</text>
-    ${[["Total records","2,480","+12.8%"],["Active items","184","+8.2%"],["In progress","36","Live"],["Completion","94.6%","+4.1%"]].map((m,i)=>`<rect x="${178+i*137}" y="132" width="124" height="70" rx="9" fill="#121f32" stroke="#26364b"/><text x="${190+i*137}" y="153" fill="#94a3b8" font-size="9">${m[0]}</text><text x="${190+i*137}" y="177" fill="#f8fafc" font-size="17" font-weight="700">${m[1]}</text><text x="${190+i*137}" y="191" fill="#67e8f9" font-size="8">${m[2]}</text>`).join("")}
-    <rect x="178" y="218" width="260" height="170" rx="10" fill="#111e30" stroke="#26364b"/><text x="194" y="242" fill="#e2e8f0" font-size="11" font-weight="700">Performance trend</text><path d="M190 330H423" stroke="#334155"/><path d="M190 290H423M190 250H423" stroke="#253449" stroke-dasharray="3 5"/>${bars}
-    <rect x="455" y="218" width="245" height="170" rx="10" fill="#111e30" stroke="#26364b"/><text x="471" y="242" fill="#e2e8f0" font-size="11" font-weight="700">Recent workspace updates</text>${rows}
-    <rect x="718" y="218" width="160" height="170" rx="10" fill="#111e30" stroke="#26364b"/><text x="734" y="242" fill="#e2e8f0" font-size="11" font-weight="700">Quick insights</text><circle cx="798" cy="302" r="38" fill="none" stroke="#334155" stroke-width="9"/><path d="M798 264 A38 38 0 1 1 765 321" fill="none" stroke="url(#accent)" stroke-width="9" stroke-linecap="round"/><text x="798" y="307" text-anchor="middle" fill="#f8fafc" font-size="16" font-weight="700">94%</text><text x="798" y="358" text-anchor="middle" fill="#94a3b8" font-size="9">Health score</text>
-    <rect x="178" y="405" width="700" height="76" rx="10" fill="#111e30" stroke="#26364b"/><text x="194" y="429" fill="#e2e8f0" font-size="11" font-weight="700">Dashboard snapshot · ${pageLabel}</text><text x="194" y="450" fill="#94a3b8" font-size="9">Illustrative interface preview · Explore the repository for implementation details</text><rect x="740" y="435" width="118" height="24" rx="12" fill="#123548"/><text x="799" y="451" text-anchor="middle" fill="#a5f3fc" font-size="9">SCREEN ${screenIndex + 1} / 12</text>
-  </svg>`;
-  return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`;
+  const profile=dashboardProfiles[project.category]||dashboardProfiles.default;
+  const page=profile.pages[screenIndex]||"Workspace detail";
+  const title=escapeSvgText(project.title.replace(/ — .*/,""));
+  const category=escapeSvgText(project.category);
+  const accent=hashColor(project.slug);
+  const nav=profile.nav.map((label,i)=>'<rect x="14" y="'+(105+i*43)+'" width="132" height="31" rx="7" fill="'+(i===screenIndex%profile.nav.length?"#18344a":"transparent")+'"/><circle cx="29" cy="'+(120+i*43)+'" r="4" fill="'+(i===screenIndex%profile.nav.length?accent:"#475569")+'"/><text x="42" y="'+(124+i*43)+'" fill="#dbe4ee" font-size="10">'+escapeSvgText(label)+'</text>').join("");
+  const metrics=profile.metrics.map((m,i)=>'<rect x="'+(178+i*171)+'" y="126" width="157" height="72" rx="10" fill="#121f32" stroke="#29384b"/><text x="'+(192+i*171)+'" y="148" fill="#94a3b8" font-size="9">'+escapeSvgText(m[0])+'</text><text x="'+(192+i*171)+'" y="178" fill="#f8fafc" font-size="19" font-weight="700">'+escapeSvgText(m[1])+'</text><rect x="'+(192+i*171)+'" y="186" width="'+(i===2?38:54)+'" height="3" rx="2" fill="'+accent+'"/>').join("");
+  const rows=profile.rows.map((row,i)=>'<g><circle cx="500" cy="'+(282+i*36)+'" r="5" fill="'+(i===2?"#fbbf24":accent)+'"/><text x="515" y="'+(286+i*36)+'" fill="#dbe4ee" font-size="10">'+escapeSvgText(row)+'</text><rect x="775" y="'+(274+i*36)+'" width="72" height="17" rx="8" fill="#173448"/><text x="811" y="'+(286+i*36)+'" fill="#a5f3fc" font-size="8" text-anchor="middle">'+["OPEN","ACTIVE","REVIEW","UPDATED"][i]+'</text></g>').join("");
+  const bars=[38,62,47,75,55,88,68,96,73].map((h,i)=>'<rect x="'+(198+i*25)+'" y="'+(367-h)+'" width="13" height="'+h+'" rx="4" fill="'+accent+'" opacity="'+(i===screenIndex%9?1:.42)+'"/>').join("");
+  const variant=screenIndex%4;
+  let panel="";
+  if(variant===0) panel='<rect x="178" y="218" width="300" height="210" rx="11" fill="#111e30" stroke="#29384b"/><text x="196" y="244" fill="#e2e8f0" font-size="12" font-weight="700">'+escapeSvgText(profile.chart)+'</text><path d="M196 378H459M196 333H459M196 288H459" stroke="#26364b" stroke-dasharray="3 5"/>'+bars+'<rect x="494" y="218" width="384" height="210" rx="11" fill="#111e30" stroke="#29384b"/><text x="514" y="244" fill="#e2e8f0" font-size="12" font-weight="700">Priority work queue</text>'+rows;
+  else if(variant===1) panel='<rect x="178" y="218" width="700" height="210" rx="11" fill="#111e30" stroke="#29384b"/><text x="198" y="245" fill="#e2e8f0" font-size="12" font-weight="700">'+escapeSvgText(page)+' · live records</text>'+rows+'<path d="M198 277H858M198 313H858M198 349H858M198 385H858" stroke="#26364b"/>';
+  else if(variant===2) panel='<rect x="178" y="218" width="420" height="210" rx="11" fill="#111e30" stroke="#29384b"/><text x="198" y="245" fill="#e2e8f0" font-size="12" font-weight="700">Workflow stages</text>'+["Intake","Validation","In progress","Completed"].map((label,i)=>'<rect x="'+(198+i*96)+'" y="276" width="84" height="104" rx="8" fill="#17263a" stroke="#334155"/><circle cx="'+(240+i*96)+'" cy="305" r="12" fill="'+accent+'" opacity="'+(.95-i*.12)+'"/><text x="'+(240+i*96)+'" y="341" fill="#e2e8f0" font-size="9" text-anchor="middle">'+label+'</text><text x="'+(240+i*96)+'" y="362" fill="#94a3b8" font-size="10" text-anchor="middle">'+[48,32,19,76][i]+'</text>').join("")+'<rect x="615" y="218" width="263" height="210" rx="11" fill="#111e30" stroke="#29384b"/><text x="635" y="245" fill="#e2e8f0" font-size="12" font-weight="700">Recent changes</text>'+rows;
+  else panel='<rect x="178" y="218" width="700" height="210" rx="11" fill="#111e30" stroke="#29384b"/><text x="198" y="245" fill="#e2e8f0" font-size="12" font-weight="700">Workspace records</text>'+profile.rows.map((row,i)=>'<rect x="'+(198+(i%2)*330)+'" y="'+(264+Math.floor(i/2)*70)+'" width="310" height="55" rx="8" fill="#17263a" stroke="#29384b"/><circle cx="'+(218+(i%2)*330)+'" cy="'+(291+Math.floor(i/2)*70)+'" r="6" fill="'+accent+'"/><text x="'+(235+(i%2)*330)+'" y="'+(295+Math.floor(i/2)*70)+'" fill="#dbe4ee" font-size="10">'+escapeSvgText(row)+'</text>').join("");
+  const svg='<svg xmlns="http://www.w3.org/2000/svg" width="900" height="506" viewBox="0 0 900 506"><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0a1424"/><stop offset="1" stop-color="#171b34"/></linearGradient></defs><rect width="900" height="506" rx="18" fill="url(#bg)"/><rect width="900" height="57" fill="#101c2e"/><rect x="19" y="17" width="20" height="20" rx="6" fill="'+accent+'"/><text x="51" y="32" fill="#f8fafc" font-size="15" font-weight="700">'+title+'</text><rect x="695" y="17" width="122" height="23" rx="11" fill="#1c3447"/><text x="756" y="32" text-anchor="middle" fill="#cbd5e1" font-size="9">'+category+'</text><circle cx="852" cy="29" r="12" fill="#334155"/><text x="852" y="33" text-anchor="middle" fill="#f8fafc" font-size="9">MR</text><rect x="0" y="57" width="160" height="449" fill="#0c1526"/><text x="22" y="88" fill="#64748b" font-size="9" letter-spacing="2">MODULES</text>'+nav+'<text x="180" y="91" fill="#f8fafc" font-size="21" font-weight="700">'+escapeSvgText(page)+'</text><text x="180" y="109" fill="#8494a9" font-size="9">'+category+' workspace · concept preview with synthetic sample data</text>'+metrics+panel+'<text x="180" y="464" fill="#64748b" font-size="9">ILLUSTRATIVE DASHBOARD · SYNTHETIC DATA · NOT A LIVE PRODUCT SCREENSHOT</text><text x="870" y="464" fill="#94a3b8" font-size="9" text-anchor="end">'+(screenIndex+2)+' / 12</text></svg>';
+  return "data:image/svg+xml;charset=UTF-8,"+encodeURIComponent(svg);
 }
 
 projects.forEach(project => {
-  const existing = [...project.gallery];
-  while (existing.length < 12) {
-    existing.push(createDashboardPreview(project, existing.length));
-  }
-  project.gallery = existing.slice(0, 12);
+  const cover=project.image||project.gallery?.[0];
+  const gallery=cover?[cover]:[];
+  while(gallery.length<12) gallery.push(createDashboardPreview(project,gallery.length));
+  project.gallery=gallery;
 });
-
 const filters = ["All","Featured","AI & Automation","Enterprise","FinTech","E-commerce","Healthcare","Developer Tools","Cybersecurity"];
 
 function ProjectCard({ project, number, onExplore }) {
