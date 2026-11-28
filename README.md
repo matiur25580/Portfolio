@@ -39,7 +39,7 @@ I'm **Matiur Rahaman**, a full-stack developer based in West Bengal, India. I en
 
 This repository contains my personal portfolio website and a curated overview of **50 GitHub project repositories** across recruitment, AI tools, fintech, logistics, healthcare, e-commerce, collaboration, and business operations.
 
-- **Portfolio source:** [Developer-Portfolio](https://github.com/matiur25580/Portfolio)
+- **Portfolio source:** [Portfolio](https://github.com/matiur25580/Portfolio)
 - **GitHub:** [github.com/matiur25580](https://github.com/matiur25580)
 - **Email:** [rahamanmatiur397@gmail.com](mailto:rahamanmatiur397@gmail.com)
 - **Location:** West Bengal, India
@@ -620,7 +620,7 @@ Check the `client/package.json` and project configuration for the exact scripts 
 
 - **Email:** [rahamanmatiur397@gmail.com](mailto:rahamanmatiur397@gmail.com)
 - **GitHub:** [matiur25580](https://github.com/matiur25580)
-- **Portfolio source:** [Developer-Portfolio](https://github.com/matiur25580/Portfolio)
+- **Portfolio source:** [Portfolio](https://github.com/matiur25580/Portfolio)
 
 ---
 
