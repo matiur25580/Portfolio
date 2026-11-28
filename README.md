@@ -1,7 +1,7 @@
 # Matiur Rahaman | Full-Stack Developer
 
 <p align="center">
-  <a href="https://github.com/matiur25580/Developer-Portfolio"><img src="https://img.shields.io/badge/Portfolio-View%20Source%20Code-06b6d4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio website"></a>
+  <a href="https://github.com/matiur25580/Portfolio"><img src="https://img.shields.io/badge/Portfolio-View%20Source%20Code-06b6d4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio website"></a>
   <a href="https://github.com/matiur25580"><img src="https://img.shields.io/badge/GitHub-matiur25580-181717?style=for-the-badge&logo=github" alt="GitHub profile"></a>
   <a href="mailto:rahamanmatiur397@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
@@ -19,14 +19,15 @@
 - [Portfolio at a Glance](#portfolio-at-a-glance)
 - [Featured Project Snapshot](#featured-project-snapshot)
 - [Interview-ready project order](#interview-ready-project-order)
-- [Complete List — All 32 Projects](#all-32-projects)
+- [Complete List — All 50 Projects](#all-50-projects)
+- [Latest 18 Projects](#latest-18-projects)
 - [Complete Project Visual Gallery](#complete-project-visual-gallery)
 - [Technology Stack](#technology-stack)
 - [Education](#education)
 - [Run Locally](#run-this-portfolio-locally)
 - [Connect](#connect)
 
-> **Portfolio focus:** full-stack engineering, secure application workflows, responsive product interfaces, API development and AI-assisted features. The project directory intentionally preserves all **32 project repositories**; each repository remains the source of truth for its implementation status.
+> **Portfolio focus:** full-stack engineering, secure application workflows, responsive product interfaces, API development and AI-assisted features. The project directory intentionally preserves all **50 project repositories**; each repository remains the source of truth for its implementation status.
 
 ## Screenshots
 
@@ -38,7 +39,7 @@ I'm **Matiur Rahaman**, a full-stack developer based in West Bengal, India. I en
 
 This repository contains my personal portfolio website and a curated overview of **32 GitHub project repositories** across recruitment, AI tools, fintech, logistics, healthcare, e-commerce, collaboration, and business operations.
 
-- **Portfolio source:** [Developer-Portfolio](https://github.com/matiur25580/Developer-Portfolio)
+- **Portfolio source:** [Developer-Portfolio](https://github.com/matiur25580/Portfolio)
 - **GitHub:** [github.com/matiur25580](https://github.com/matiur25580)
 - **Email:** [rahamanmatiur397@gmail.com](mailto:rahamanmatiur397@gmail.com)
 - **Location:** West Bengal, India
@@ -47,7 +48,7 @@ This repository contains my personal portfolio website and a curated overview of
 
 | | |
 |---|---|
-| **Projects showcased** | 32 public repositories (excluding this portfolio) |
+| **Projects showcased** | 50 public repositories (excluding this portfolio) |
 | **Core focus** | Full-stack web development |
 | **Frontend** | React, TypeScript, JavaScript, Preact, Vite |
 | **Backend** | Node.js, Express.js, REST APIs, PHP |
@@ -56,11 +57,11 @@ This repository contains my personal portfolio website and a curated overview of
 
 ## Interview-ready project order
 
-The portfolio website is the front door to this collection and is featured first in the visual showcase. The **32-project count covers the 32 project repositories**; this portfolio repository is the presentation site itself and is not double-counted.
+The portfolio website is the front door to this collection and is featured first in the visual showcase. The **50-project count covers the 50 project repositories**; this portfolio repository is the presentation site itself and is not double-counted.
 
 | Priority | Project | Why it is useful in an interview | Repository |
 |---:|---|---|---|
-| 01 | **Developer Portfolio — this website** | Demonstrates React UI composition, responsive design, searchable project discovery, category filters, project detail views and clear navigation to engineering work. | [Portfolio source](https://github.com/matiur25580/Developer-Portfolio) |
+| 01 | **Developer Portfolio — this website** | Demonstrates React UI composition, responsive design, searchable project discovery, category filters, project detail views and clear navigation to engineering work. | [Portfolio source](https://github.com/matiur25580/Portfolio) |
 | 02 | **FleetCommand — Logistics & Supply Chain** | Strong MERN case study: role-based workflows, fleet/trip/warehouse domains, API design, real-time updates and operational data. | [Source](https://github.com/matiur25580/Enterprise-AI-Powered-Logistics-Fleet-Supply-Chain-Command-Center) |
 | 03 | **CityCare — Hospital Management** | Another substantial MERN case study: multiple user roles, patient and appointment workflows, domain modelling and secure access. | [Source](https://github.com/matiur25580/hospital-management-system) |
 | 04 | **HireFlow — ATS Recruitment System** | AI-assisted resume-to-job analysis alongside candidate, recruiter and hiring-pipeline workflows. | [Source](https://github.com/matiur25580/ats-recruitment-system) |
@@ -71,7 +72,7 @@ For interviews, lead with the first three and be ready to explain one complete u
 
 ## Featured Project Snapshot
 
-A quick look at selected projects across the portfolio. The complete, numbered directory of all 32 project repositories follows below, and every project remains represented in the visual gallery.
+A quick look at selected projects across the portfolio. The complete, numbered directory of all 50 project repositories follows below, and every project remains represented in the visual gallery.
 
 | Project | Area | Technology / focus |
 |---|---|---|
@@ -87,7 +88,7 @@ A quick look at selected projects across the portfolio. The complete, numbered d
 | [Cyber Security Operations Command Center](https://github.com/matiur25580/Enterprise-AI-Powered-Cyber-Security-Operations-Command-Center) | Cybersecurity | React, Vite, TypeScript, Node.js, Express, MongoDB |
 | [PulseOps — Enterprise Developer Platform](https://github.com/matiur25580/PulseOps-Enterprise-Developer-Platform) | DevOps · SRE · FinOps | Next.js, React, TypeScript, NestJS, PostgreSQL, Prisma, Docker |
 
-## All 32 Projects
+## All 50 Projects
 
 All public projects in this GitHub account are listed below. This personal portfolio repository is intentionally excluded.
 
@@ -145,13 +146,40 @@ All public projects in this GitHub account are listed below. This personal portf
 
 > **Transparency note:** These repositories represent projects at different stages of implementation. The descriptions above summarize their focus; they do not imply that every planned feature or integration is complete or production-deployed. Please refer to each repository's README and source code for its current status. The Online Food Ordering System was an academic team project; my documented contribution was frontend UI work. The Cyber Security Command Center is an evolving project, so its broader SOC/SIEM/SOAR/GRC direction should not be mistaken for a fully implemented feature set.
 
-## Complete Project Visual Gallery
+### Latest 18 Projects
 
-**32 project repositories · 33 visuals including the portfolio website.** The gallery leads with the portfolio itself, followed by the two strongest MERN interview projects and then the complete 32-repository collection. Project visuals are concept cover artworks or illustrative dashboard previews, not claims about a live production deployment.
+These repositories complete the current 50-project directory. Status wording below follows each repository's own README: implemented milestones are distinguished from planned work, early foundations, simulated data and pending production hardening.
+
+| # | Project | Overview | Repository |
+|---:|---|---|---|
+| 33 | **TrustSphere — Vendor Risk & Compliance** | Vendor security assessments, findings, remediation, compliance evidence and incident-response foundations; integration and hardening remain in progress. | [Source](https://github.com/matiur25580/TrustSphere) |
+| 34 | **ProcuraOS — Procurement & Supplier Collaboration** | Requisitions, approvals, sourcing, purchase orders, goods receipts, invoice matching, payments and reconciliation. | [Source](https://github.com/matiur25580/ProcuraOS) |
+| 35 | **Voltwise — Energy Intelligence** | Facility and asset registries with validated device telemetry and real-time event streaming; demo metrics are synthetic. | [Source](https://github.com/matiur25580/Voltwise) |
+| 36 | **UrbanGrid — Smart Infrastructure Operations** | Tenant-scoped asset registry, geospatial discovery and maintenance workflows; some later milestones remain on feature branches/PRs. | [Source](https://github.com/matiur25580/UrbanGrid) |
+| 37 | **WardPilot — Hospital Operations** | Hospital resource and bed management, patient flow, workforce shifts, critical supplies and audit governance; not a clinical EHR. | [Source](https://github.com/matiur25580/WardPilot) |
+| 38 | **AgriNexus — Agricultural Intelligence** | Farm/plot registry, crop lifecycle, field assignments, inspections and environmental observations; later supply-chain domains are evolving. | [Source](https://github.com/matiur25580/AgriNexus) |
+| 39 | **ClaimSphere — Insurance Claims Intelligence** | Secure identity, organization membership, tenant-aware RBAC and CI-backed auth foundation; claims lifecycle workflows are roadmap items. | [Source](https://github.com/matiur25580/ClaimSphere) |
+| 40 | **OriginGrid — Product Provenance** | Digital product passport and evidence-backed provenance platform; registry work is in progress beyond merged foundation milestones. | [Source](https://github.com/matiur25580/OriginGrid) |
+| 41 | **ForgeOS — Manufacturing Operations** | Production, maintenance, quality, material inventory, lot traceability and audit workflows; workforce capacity planning is in progress. | [Source](https://github.com/matiur25580/ForgeOS) |
+| 42 | **LumenTreasury — Treasury & Liquidity** | Organization, legal-entity, bank and account registries with treasury workspace foundation; demo data only and no real funds move. | [Source](https://github.com/matiur25580/LumenTreasury) |
+| 43 | **Nexora — Customer Success & Revenue** | Authentication and rotating session foundation for a planned customer lifecycle, adoption, retention and revenue workspace. | [Source](https://github.com/matiur25580/Nexora) |
+| 44 | **VoltSphere — Energy Intelligence** | Early-stage MERN energy platform; initial repository bootstrap with milestone-based development underway. | [Source](https://github.com/matiur25580/VoltSphere) |
+| 45 | **TradeWeave — Global Trade & Customs** | MERN foundation for supplier, shipment, customs, compliance and landed-cost workflows; domain modules are planned. | [Source](https://github.com/matiur25580/TradeWeave) |
+| 46 | **HangarIQ — Aviation Maintenance** | Aviation maintenance foundation with identity and tenant controls; aircraft and maintenance workflows are planned incrementally. | [Source](https://github.com/matiur25580/HangarIQ) |
+| 47 | **StagePilot — Event & Venue Operations** | Event-production and venue operations foundation; domain workflows are planned beyond the initial milestone. | [Source](https://github.com/matiur25580/StagePilot) |
+| 48 | **SkyPort Atlas — Airport & Airline Operations** | Airport/airline reference data, flight operations, booking, check-in, baggage, crew, ground operations and disruption workflows; live integrations are not assumed. | [Source](https://github.com/matiur25580/SkyPort-Atlas) |
+| 49 | **ReLoop Nexus — Product Lifecycle & Circular Economy** | Initial MERN foundation for product provenance, digital passports, traceability, repair, reuse and recycling workflows. | [Source](https://github.com/matiur25580/ReLoop-Nexus) |
+| 50 | **ReliefGrid — Emergency Response** | Multi-organization foundation with authentication and access management; demo only, not connected to live emergency services. | [Source](https://github.com/matiur25580/ReliefGrid) |
+
+---
+
+## Selected Project Visual Gallery
+
+**50 project repositories · 33 visuals including the portfolio website.** The gallery leads with the portfolio itself, followed by the two strongest MERN interview projects and then the complete 50-repository collection. Project visuals are concept cover artworks or illustrative dashboard previews, not claims about a live production deployment.
 
 <h3>01 · Developer Portfolio — Personal Website</h3>
 
-<a href="https://github.com/matiur25580/Developer-Portfolio"><strong>View portfolio repository</strong></a>
+<a href="https://github.com/matiur25580/Portfolio"><strong>View portfolio repository</strong></a>
 
 <a href="https://raw.githubusercontent.com/matiur25580/Developer-Portfolio/main/client/public/projects/preview-portfolio.svg"><img src="https://raw.githubusercontent.com/matiur25580/Developer-Portfolio/main/client/public/projects/preview-portfolio.svg" alt="Developer Portfolio — illustrative cover artwork for the portfolio website" width="900"></a>
 
@@ -592,7 +620,7 @@ Check the `client/package.json` and project configuration for the exact scripts 
 
 - **Email:** [rahamanmatiur397@gmail.com](mailto:rahamanmatiur397@gmail.com)
 - **GitHub:** [matiur25580](https://github.com/matiur25580)
-- **Portfolio source:** [Developer-Portfolio](https://github.com/matiur25580/Developer-Portfolio)
+- **Portfolio source:** [Developer-Portfolio](https://github.com/matiur25580/Portfolio)
 
 ---
 
