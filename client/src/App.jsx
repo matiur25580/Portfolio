@@ -84,7 +84,7 @@ export default function App(){
         <div id="section-contact" className="scroll-mt-20"><SafeSection name="Contact"><Contact/></SafeSection></div>
         <div id="section-resume" className="scroll-mt-20"><SafeSection name="Resume"><Suspense fallback={<SectionLoading />}><Resume/></Suspense></SafeSection></div>
       </div>
-      <footer className="bg-black text-gray-600 text-center p-4 text-xs border-t border-gray-900">© 2026 Matiur Rahaman | <a href="#/admin" className="underline">Admin</a></footer>
+      <footer className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 border-t border-gray-900 bg-black px-3 py-4 text-center text-xs text-gray-600">© 2026 Matiur Rahaman <span aria-hidden="true">|</span> <a href="#/admin" className="min-h-11 inline-flex items-center underline">Admin</a></footer>
     </div>
   );
 }
