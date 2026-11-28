@@ -266,11 +266,11 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/Online-Food-Ordering-System-main"><strong>View repository</strong></a>
 
-<a href="https://user-images.githubusercontent.com/78216965/220661697-31902983-6bcc-4804-864c-37bca11a9cb1.png"><img src="https://user-images.githubusercontent.com/78216965/220661697-31902983-6bcc-4804-864c-37bca11a9cb1.png" alt="Online Food Ordering System — project-specific dashboard preview" width="900"></a>
+<a href="https://user-images.githubusercontent.com/78216965/220664885-02d9d951-6249-4fdf-bf14-4c9c6c060725.png"><img src="https://user-images.githubusercontent.com/78216965/220664885-02d9d951-6249-4fdf-bf14-4c9c6c060725.png" alt="Online Food Ordering System — project-specific dashboard preview" width="900"></a>
 
 <p>This academic team project explores the core food-ordering journey, connecting restaurant and menu discovery with order placement. My documented contribution was frontend UI work, focused on presenting the ordering flow in a clear, usable interface.</p>
 
-<p><sub>Existing project screenshot from the team-built application. My documented contribution was the frontend home and menu UI.</sub></p>
+<p><sub>Existing administration-side screenshot from the team-built application. My documented contribution was the frontend home and menu UI.</sub></p>
 
 ---
 
@@ -398,7 +398,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/SignalForge"><strong>View repository</strong></a>
 
-<a href="https://raw.githubusercontent.com/SignalForge-Enterprise-Product-Intelligence-Experimentation-Platform/main/docs/images/dashboard-01-executive-overview.png"><img src="https://raw.githubusercontent.com/SignalForge-Enterprise-Product-Intelligence-Experimentation-Platform/main/docs/images/dashboard-01-executive-overview.png" alt="SignalForge — Product Intelligence — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/SignalForge-Enterprise-Product-Intelligence-Experimentation-Platform/main/docs/images/dashboard-01-executive-overview.png"><img src="https://raw.githubusercontent.com/matiur25580/SignalForge-Enterprise-Product-Intelligence-Experimentation-Platform/main/docs/images/dashboard-01-executive-overview.png" alt="SignalForge — Product Intelligence — project-specific dashboard preview" width="900"></a>
 
 <p>Product · Experimentation · Product analytics, experimentation and decision intelligence workflows. This is project cover artwork, not a dashboard screenshot.</p>
 
@@ -482,7 +482,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/Supply-Chain"><strong>View repository</strong></a>
 
-<a href="https://raw.githubusercontent.com/Enterprise-Software-Supply-Chain-Security-Trust-Intelligence-Platform/main/docs/assets/dashboard/01-software-supply-chain-command-center.svg"><img src="https://raw.githubusercontent.com/Enterprise-Software-Supply-Chain-Security-Trust-Intelligence-Platform/main/docs/assets/dashboard/01-software-supply-chain-command-center.svg" alt="ChainProof — Software Supply Chain Trust — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Enterprise-Software-Supply-Chain-Security-Trust-Intelligence-Platform/main/docs/assets/dashboard/01-software-supply-chain-command-center.svg"><img src="https://raw.githubusercontent.com/matiur25580/Enterprise-Software-Supply-Chain-Security-Trust-Intelligence-Platform/main/docs/assets/dashboard/01-software-supply-chain-command-center.svg" alt="ChainProof — Software Supply Chain Trust — project-specific dashboard preview" width="900"></a>
 
 <p>Software supply-chain security foundation for SBOM inventory, vulnerability intelligence, build provenance, release trust passports and policy-as-code.</p>
 
