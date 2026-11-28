@@ -698,7 +698,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/HangarIQ"><strong>View repository</strong></a>
 
-<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-hangarig.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-hangarig.svg" alt="HangarIQ — Aviation Maintenance — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-hangariq.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-hangariq.svg" alt="HangarIQ — Aviation Maintenance — project-specific dashboard preview" width="900"></a>
 
 <p>Milestones 1–2 establish the MERN foundation, authentication, rotating sessions, organization membership, tenant context and role-based access. Aircraft, maintenance, defects and component workflows remain planned; this is not certified airworthiness software.</p>
 
