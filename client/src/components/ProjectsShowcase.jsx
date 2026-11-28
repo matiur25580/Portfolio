@@ -145,9 +145,11 @@ function createDashboardPreview(project, screenIndex) {
 
 projects.forEach(project => {
   const cover=project.image||project.gallery?.[0];
-  const gallery=cover?[cover]:[];
+  // BuildSphere already has a verified set of 12 project-owned screen captures.
+  // Keep those real screens; use the cover plus tailored concept views elsewhere.
+  const gallery=project.slug==="buildsphere" ? [...project.gallery] : (cover?[cover]:[]);
   while(gallery.length<12) gallery.push(createDashboardPreview(project,gallery.length));
-  project.gallery=gallery;
+  project.gallery=gallery.slice(0,12);
 });
 const filters = ["All","Featured","AI & Automation","Enterprise","FinTech","E-commerce","Healthcare","Developer Tools","Cybersecurity"];
 
