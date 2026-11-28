@@ -16,13 +16,13 @@ export function HomePage(props){
   const techs = ["React.js","Node.js","Express.js","MongoDB","JavaScript","TypeScript","Tailwind CSS","JWT Auth","Mongoose","Git & GitHub","Postman","Vercel","Render","Docker"];
   return (
     <div className="bg-[#0a0a0a] text-white min-h-screen flex flex-col">
-      <div className="flex-1 flex flex-col justify-center items-center text-center px-6 py-14">
-        <span className="flex items-center gap-2 text-[11px] font-bold bg-green-500/10 border border-green-500/30 text-green-400 px-4 py-1.5 rounded-full mb-6">
+      <div className="flex-1 flex flex-col justify-center items-center text-center px-4 py-12 sm:px-6 sm:py-14">
+        <span className="flex max-w-full items-center justify-center gap-2 text-center text-[10px] font-bold bg-green-500/10 border border-green-500/30 text-green-400 px-3 py-1.5 rounded-full mb-6 sm:px-4 sm:text-[11px]">
           <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span> AVAILABLE FOR OPPORTUNITIES
         </span>
         <p className="text-gray-400 text-sm tracking-[0.25em] mb-2">HELLO, I'M</p>
-        <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight">MATIUR <span className="text-green-400">RAHAMAN</span></h1>
-        <p aria-live="off" className="text-lg md:text-2xl mt-4 text-gray-300 h-8">I build <span className="text-green-400 font-bold">{roles[ri]}</span><span className="animate-pulse text-green-400 font-bold">|</span></p>
+        <h1 className="max-w-full text-4xl font-extrabold tracking-tight sm:text-5xl md:text-7xl">MATIUR <span className="text-green-400">RAHAMAN</span></h1>
+        <p aria-live="off" className="mt-4 min-h-8 max-w-full px-1 text-base leading-relaxed text-gray-300 sm:text-lg md:text-2xl">I build <span className="font-bold text-green-400">{roles[ri]}</span><span className="animate-pulse font-bold text-green-400">|</span></p>
         <p className="text-[13px] md:text-[14px] text-gray-500 max-w-xl mt-4 leading-relaxed">I build full-stack products with secure authentication, role-based workflows, responsive interfaces and practical integrations across AI, commerce, healthcare and business operations.</p>
         <div className="flex flex-wrap justify-center gap-3 mt-8">
           <button onClick={()=>_nav('about')} className="bg-green-500 hover:bg-green-400 text-black font-bold px-8 py-3 rounded-full text-[14px] transition">About Me</button>
@@ -35,7 +35,7 @@ export function HomePage(props){
   <a href="https://www.instagram.com/rubel87598" target="_blank" rel="noreferrer" title="Instagram" className="w-11 h-11 rounded-full bg-[#111] border border-gray-800 hover:border-green-500 hover:scale-110 flex items-center justify-center transition"><img src="/social-instagram.svg" alt="Instagram" className="w-5 h-5"/></a>
   <a href="mailto:rahamanmatiur397@gmail.com" target="_blank" rel="noreferrer" title="Email" className="w-11 h-11 rounded-full bg-[#111] border border-gray-800 hover:border-green-500 hover:scale-110 flex items-center justify-center transition"><img src="/social-gmail.svg" alt="Email" className="w-5 h-5"/></a>
 </div>
-        <div className="flex gap-8 mt-10">
+        <div className="mt-10 flex w-full flex-wrap justify-center gap-x-6 gap-y-4 sm:gap-x-8">
           {[["50","Projects"],["15+","Technologies"],["Full Stack","Focus"]].map((s,k)=>(
             <div key={k} className="text-center">
               <p className="text-2xl font-extrabold text-green-400">{s[0]}</p>
@@ -79,9 +79,9 @@ export function AboutPage(){
     ["Enterprise UI/UX","Tailwind CSS, dark/light themes, fully responsive dashboards for Admin, HR, Doctor, Driver and more."],
   ];
   return (
-    <div className="bg-[#0a0a0a] text-white p-6 md:p-10 min-h-screen">
+    <div className="min-h-screen bg-[#0a0a0a] p-4 text-white sm:p-6 md:p-10">
       <p className="text-[11px] tracking-[0.3em] text-gray-500">ABOUT</p>
-      <h2 className="text-3xl md:text-4xl font-extrabold mt-1 mb-8">LEARN MORE ABOUT ME</h2>
+      <h2 className="mb-8 mt-1 text-2xl font-extrabold leading-tight sm:text-3xl md:text-4xl">LEARN MORE ABOUT ME</h2>
       <div className="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
         <div className="bg-gradient-to-br from-green-400 to-blue-600 rounded-2xl min-h-[280px] flex flex-col items-center justify-center text-white p-6">
           <p className="text-5xl font-extrabold">RA</p>
@@ -89,7 +89,7 @@ export function AboutPage(){
           <p className="text-[11px] opacity-80 mt-1 text-center">MERN Full Stack Developer<br/>Kolkata, India</p>
           <span className="text-[10px] bg-white/20 px-3 py-1 rounded-full mt-4 font-bold">Open to Work</span>
         </div>
-        <div className="md:col-span-2 bg-[#111] border border-gray-800 rounded-2xl p-6">
+        <div className="min-w-0 rounded-2xl border border-gray-800 bg-[#111] p-4 sm:p-6 md:col-span-2">
           <h3 className="text-green-400 font-bold text-lg">MERN Full Stack Developer</h3>
           <p className="text-[13px] text-gray-300 mt-3 leading-relaxed">
             I am Matiur Rahaman, a full-stack developer from Kolkata, India. I build practical web applications and enterprise-style workflows, with a focus on secure APIs, responsive interfaces and maintainable architecture.
@@ -104,7 +104,7 @@ export function AboutPage(){
           </div>
         </div>
       </div>
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-3 max-w-6xl mx-auto mt-6">
+      <div className="mx-auto mt-6 grid max-w-6xl grid-cols-2 gap-2 sm:gap-3 md:grid-cols-4">
         {stats.map((s,i)=>(
           <div key={i} className="bg-[#111] border border-gray-800 rounded-xl p-5 text-center">
             <p className="text-2xl font-extrabold text-green-400">{s[0]}</p>
@@ -125,7 +125,7 @@ export function AboutPage(){
         <div className="w-3 h-3 rounded-full bg-green-400 mt-2 shrink-0"></div>
         {i < arr.length-1 && <div className="w-[2px] flex-1 bg-gray-800"></div>}
       </div>
-      <div className="bg-[#111] border border-gray-800 rounded-2xl p-5 mb-4 flex-1">
+      <div className="mb-4 min-w-0 flex-1 rounded-2xl border border-gray-800 bg-[#111] p-4 sm:p-5">
         <span className="text-[10px] font-bold bg-green-500/15 text-green-400 px-3 py-1 rounded-full">{j[0]}</span>
         <h4 className="font-bold text-[14px] mt-2">{j[1]}</h4>
         <p className="text-[12px] text-gray-500 mt-1 leading-relaxed">{j[2]}</p>
@@ -144,7 +144,7 @@ export function AboutPage(){
       </div>
       <h3 className="text-center font-bold mt-12 mb-4 text-sm tracking-[0.2em] text-gray-400">MY COLLEGE</h3>
       <div className="max-w-6xl mx-auto bg-[#111] border border-gray-800 rounded-2xl overflow-hidden">
-        <div className="p-6 flex items-center gap-4 border-b border-gray-800">
+        <div className="flex flex-col items-start gap-3 border-b border-gray-800 p-4 sm:flex-row sm:items-center sm:gap-4 sm:p-6">
           <img src="/bitlogo.jpg" alt="BIT logo" className="w-16 h-16 rounded-full object-cover bg-white border border-gray-700" loading="lazy" decoding="async" onError={(e)=>{e.target.style.display="none"}}/>
           <div>
             <h4 className="font-extrabold text-lg">Bengal Institute of Technology</h4>
@@ -152,12 +152,12 @@ export function AboutPage(){
             <p className="text-gray-500 text-[12px]">Affiliated to MAKAUT, West Bengal</p>
           </div>
         </div>
-        <div className="grid grid-cols-3 gap-2 p-4">
-          <img src="/bit1.jpg" alt="BIT main gate" className="rounded-xl h-32 md:h-48 w-full object-cover" loading="lazy" decoding="async" onError={(e)=>{e.target.style.display="none"}}/>
+        <div className="grid grid-cols-1 gap-2 p-4 sm:grid-cols-3">
+          <img src="/bit1.jpg" alt="BIT main gate" className="h-44 w-full rounded-xl object-cover sm:h-32 md:h-48" loading="lazy" decoding="async" onError={(e)=>{e.target.style.display="none"}}/>
           <img src="/bit2.jpg" alt="BIT campus building" className="rounded-xl h-32 md:h-48 w-full object-cover" loading="lazy" decoding="async" onError={(e)=>{e.target.style.display="none"}}/>
           <img src="/bit3.jpg" alt="BIT entrance" className="rounded-xl h-32 md:h-48 w-full object-cover" loading="lazy" decoding="async" onError={(e)=>{e.target.style.display="none"}}/>
         </div>
-        <div className="grid md:grid-cols-2 gap-4 p-6 pt-2">
+        <div className="grid gap-4 p-4 pt-2 sm:p-6 sm:pt-2 md:grid-cols-2">
           <div className="text-[13px] text-gray-300">
             <p className="mb-2"><span className="text-green-400 font-bold">▸ </span><b className="text-white">Courses:</b> CSE, IT, ECE, Biotech, MCA</p>
             <p className="mb-2"><span className="text-green-400 font-bold">▸ </span><b className="text-white">Campus:</b> Basanti Highway, Hadia, Kolkata - 700150</p>
@@ -177,8 +177,8 @@ export function AboutPage(){
       <p className="text-gray-500 text-[12px]">State Technological University, West Bengal</p>
     </div>
   </div>
-  <div className="grid grid-cols-3 gap-2 p-4"><img src="/uni1.jpg" alt="MAKAUT campus" className="rounded-xl h-32 md:h-48 w-full object-cover" loading="lazy" decoding="async" onError={(e)=>{e.target.style.display="none"}}/><img src="/uni2.jpg" alt="MAKAUT building" className="rounded-xl h-32 md:h-48 w-full object-cover" loading="lazy" decoding="async" onError={(e)=>{e.target.style.display="none"}}/><img src="/uni3.jpg" alt="MAKAUT campus view" className="rounded-xl h-32 md:h-48 w-full object-cover" loading="lazy" decoding="async" onError={(e)=>{e.target.style.display="none"}}/></div>
-  <div className="grid md:grid-cols-2 gap-4 p-6 pt-2">
+  <div className="grid grid-cols-1 gap-2 p-4 sm:grid-cols-3"><img src="/uni1.jpg" alt="MAKAUT campus" className="rounded-xl h-32 md:h-48 w-full object-cover" loading="lazy" decoding="async" onError={(e)=>{e.target.style.display="none"}}/><img src="/uni2.jpg" alt="MAKAUT building" className="rounded-xl h-32 md:h-48 w-full object-cover" loading="lazy" decoding="async" onError={(e)=>{e.target.style.display="none"}}/><img src="/uni3.jpg" alt="MAKAUT campus view" className="rounded-xl h-32 md:h-48 w-full object-cover" loading="lazy" decoding="async" onError={(e)=>{e.target.style.display="none"}}/></div>
+  <div className="grid gap-4 p-4 pt-2 sm:p-6 sm:pt-2 md:grid-cols-2">
     <div className="text-[13px] text-gray-300">
       <p className="mb-2"><span className="text-green-400 font-bold">▸ </span><b className="text-white">Established:</b> 2001 (formerly WBUT)</p>
       <p className="mb-2"><span className="text-green-400 font-bold">▸ </span><b className="text-white">Campus:</b> Salt Lake, Kolkata, West Bengal</p>
