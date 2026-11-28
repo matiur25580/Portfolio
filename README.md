@@ -148,9 +148,9 @@ All **50 public project repositories** are presented together in one continuous 
 
 ---
 
-## Selected Project Visual Gallery
+## Complete Project Visual Gallery
 
-**Selected project visuals from the 50-repository collection.** The gallery leads with the portfolio website and highlights a selection of projects. Project visuals are concept cover artworks or illustrative dashboard previews, not claims about a live production deployment.
+**All 50 project repositories are represented below**, alongside the portfolio website featured as the collection's presentation site. Each project card includes a repository link and a visual preview. Where a repository-specific screenshot was not available, the preview is clearly labelled as illustrative cover artwork rather than a live application screenshot.
 
 <h3>01 · Developer Portfolio — Personal Website</h3>
 
@@ -553,8 +553,206 @@ All **50 public project repositories** are presented together in one continuous 
 </table>
 </details>
 
+
 ---
 
+<h3>34 · TrustSphere — Vendor Risk & Compliance</h3>
+
+<a href="https://github.com/matiur25580/TrustSphere"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-trustsphere.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-trustsphere.svg" alt="TrustSphere — Vendor Risk & Compliance — illustrative project cover artwork" width="900"></a>
+
+<p>Vendor security assessments, findings, remediation and compliance evidence. This is illustrative project cover artwork, not a captured production screenshot.</p>
+
+
+---
+
+<h3>35 · ProcuraOS — Procurement & Supplier Collaboration</h3>
+
+<a href="https://github.com/matiur25580/ProcuraOS"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-procuraos.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-procuraos.svg" alt="ProcuraOS — Procurement & Supplier Collaboration — illustrative project cover artwork" width="900"></a>
+
+<p>Requisitions, approvals, sourcing, purchase orders, goods receipts and invoice matching. This is illustrative project cover artwork, not a captured production screenshot.</p>
+
+
+---
+
+<h3>36 · Voltwise — Energy Intelligence</h3>
+
+<a href="https://github.com/matiur25580/Voltwise"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-voltwise.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-voltwise.svg" alt="Voltwise — Energy Intelligence — illustrative project cover artwork" width="900"></a>
+
+<p>Facility and asset registries with validated device telemetry and real-time event streaming. This is illustrative project cover artwork, not a captured production screenshot.</p>
+
+
+---
+
+<h3>37 · UrbanGrid — Smart Infrastructure Operations</h3>
+
+<a href="https://github.com/matiur25580/UrbanGrid"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-urbangrid.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-urbangrid.svg" alt="UrbanGrid — Smart Infrastructure Operations — illustrative project cover artwork" width="900"></a>
+
+<p>Tenant-scoped asset registry, geospatial discovery and maintenance workflows. This is illustrative project cover artwork, not a captured production screenshot.</p>
+
+
+---
+
+<h3>38 · WardPilot — Hospital Operations</h3>
+
+<a href="https://github.com/matiur25580/WardPilot"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-wardpilot.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-wardpilot.svg" alt="WardPilot — Hospital Operations — illustrative project cover artwork" width="900"></a>
+
+<p>Hospital resource and bed management, patient flow, workforce shifts and audit governance. This is illustrative project cover artwork, not a captured production screenshot.</p>
+
+
+---
+
+<h3>39 · AgriNexus — Agricultural Intelligence</h3>
+
+<a href="https://github.com/matiur25580/AgriNexus"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-agrinexus.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-agrinexus.svg" alt="AgriNexus — Agricultural Intelligence — illustrative project cover artwork" width="900"></a>
+
+<p>Farm and plot registry, crop lifecycle, field assignments, inspections and environmental observations. This is illustrative project cover artwork, not a captured production screenshot.</p>
+
+
+---
+
+<h3>40 · ClaimSphere — Insurance Claims Intelligence</h3>
+
+<a href="https://github.com/matiur25580/ClaimSphere"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-claimsphere.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-claimsphere.svg" alt="ClaimSphere — Insurance Claims Intelligence — illustrative project cover artwork" width="900"></a>
+
+<p>Secure identity, organization membership and tenant-aware access foundation; claims workflows remain roadmap items. This is illustrative project cover artwork, not a captured production screenshot.</p>
+
+
+---
+
+<h3>41 · OriginGrid — Product Provenance</h3>
+
+<a href="https://github.com/matiur25580/OriginGrid"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-origingrid.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-origingrid.svg" alt="OriginGrid — Product Provenance — illustrative project cover artwork" width="900"></a>
+
+<p>Digital product passport and evidence-backed provenance platform; registry work is in progress. This is illustrative project cover artwork, not a captured production screenshot.</p>
+
+
+---
+
+<h3>42 · ForgeOS — Manufacturing Operations</h3>
+
+<a href="https://github.com/matiur25580/ForgeOS"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-forgeos.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-forgeos.svg" alt="ForgeOS — Manufacturing Operations — illustrative project cover artwork" width="900"></a>
+
+<p>Production, maintenance, quality, material inventory, lot traceability and audit workflows. This is illustrative project cover artwork, not a captured production screenshot.</p>
+
+
+---
+
+<h3>43 · LumenTreasury — Treasury & Liquidity</h3>
+
+<a href="https://github.com/matiur25580/LumenTreasury"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-lumentreasury.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-lumentreasury.svg" alt="LumenTreasury — Treasury & Liquidity — illustrative project cover artwork" width="900"></a>
+
+<p>Legal-entity, bank and account registries with treasury workspace foundation; demo data only. This is illustrative project cover artwork, not a captured production screenshot.</p>
+
+
+---
+
+<h3>44 · Nexora — Customer Success & Revenue</h3>
+
+<a href="https://github.com/matiur25580/Nexora"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-nexora.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-nexora.svg" alt="Nexora — Customer Success & Revenue — illustrative project cover artwork" width="900"></a>
+
+<p>Authentication and session foundation for customer lifecycle, adoption, retention and revenue workflows. This is illustrative project cover artwork, not a captured production screenshot.</p>
+
+
+---
+
+<h3>45 · VoltSphere — Energy Intelligence</h3>
+
+<a href="https://github.com/matiur25580/VoltSphere"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-voltsphere.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-voltsphere.svg" alt="VoltSphere — Energy Intelligence — illustrative project cover artwork" width="900"></a>
+
+<p>Early-stage MERN energy platform with milestone-based development. This is illustrative project cover artwork, not a captured production screenshot.</p>
+
+
+---
+
+<h3>46 · TradeWeave — Global Trade & Customs</h3>
+
+<a href="https://github.com/matiur25580/TradeWeave"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-tradeweave.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-tradeweave.svg" alt="TradeWeave — Global Trade & Customs — illustrative project cover artwork" width="900"></a>
+
+<p>MERN foundation for supplier, shipment, customs, compliance and landed-cost workflows. This is illustrative project cover artwork, not a captured production screenshot.</p>
+
+
+---
+
+<h3>47 · HangarIQ — Aviation Maintenance</h3>
+
+<a href="https://github.com/matiur25580/HangarIQ"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-hangariq.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-hangariq.svg" alt="HangarIQ — Aviation Maintenance — illustrative project cover artwork" width="900"></a>
+
+<p>Aviation maintenance foundation with identity and tenant controls. This is illustrative project cover artwork, not a captured production screenshot.</p>
+
+
+---
+
+<h3>48 · StagePilot — Event & Venue Operations</h3>
+
+<a href="https://github.com/matiur25580/StagePilot"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-stagepilot.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-stagepilot.svg" alt="StagePilot — Event & Venue Operations — illustrative project cover artwork" width="900"></a>
+
+<p>Event production and venue operations platform foundation. This is illustrative project cover artwork, not a captured production screenshot.</p>
+
+
+---
+
+<h3>49 · SkyPort Atlas — Airport & Airline Operations</h3>
+
+<a href="https://github.com/matiur25580/SkyPort-Atlas"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-skyport-atlas.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-skyport-atlas.svg" alt="SkyPort Atlas — Airport & Airline Operations — illustrative project cover artwork" width="900"></a>
+
+<p>Airport, airline, flight, passenger, baggage, crew and ground-operations workflows. This is illustrative project cover artwork, not a captured production screenshot.</p>
+
+
+---
+
+<h3>50 · ReLoop Nexus — Product Lifecycle & Circular Economy</h3>
+
+<a href="https://github.com/matiur25580/ReLoop-Nexus"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-reloop-nexus.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-reloop-nexus.svg" alt="ReLoop Nexus — Product Lifecycle & Circular Economy — illustrative project cover artwork" width="900"></a>
+
+<p>Product provenance, digital passports, traceability, repair, reuse and recycling workflows. This is illustrative project cover artwork, not a captured production screenshot.</p>
+
+
+---
+
+<h3>51 · ReliefGrid — Emergency Response</h3>
+
+<a href="https://github.com/matiur25580/ReliefGrid"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-reliefgrid.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-reliefgrid.svg" alt="ReliefGrid — Emergency Response — illustrative project cover artwork" width="900"></a>
+
+<p>Multi-organization emergency response foundation with authentication and access management. This is illustrative project cover artwork, not a captured production screenshot.</p>
+
+
+---
 
 ## Technology Stack
 
