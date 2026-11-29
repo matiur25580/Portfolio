@@ -74,7 +74,7 @@ router.post('/admin/reset-password', async (req, res) => {
   try {
     const resets = mongoose.connection.db.collection('adminpasswordresets');
     const tokenHash = digest(token);
-    const reset = await resets.findOne({ purpose: 'admin-password-reset', tokenHash, expiresAt: { $gt: new Date() } });
+    const reset = await resets.findOneAndDelete({ purpose: 'admin-password-reset', tokenHash, expiresAt: { $gt: new Date() } });
     if (!reset) return res.status(400).json({ success: false, error: 'Invalid or expired reset link.' });
     const salt = crypto.randomBytes(16).toString('hex');
     const passwordHash = crypto.scryptSync(password, salt, 64).toString('hex');
