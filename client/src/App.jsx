@@ -31,7 +31,7 @@ class SectionErrorBoundary extends React.Component {
 const SafeSection = ({ name, children }) => <SectionErrorBoundary name={name}>{children}</SectionErrorBoundary>;
 
 export default function App(){
-  const [isAdmin,setIsAdmin]=useState(window.location.hash==='#/admin');
+  const [isAdmin,setIsAdmin]=useState(window.location.hash.startsWith('#/admin'));
   const [active,setActive]=useState(()=>{ const hash=window.location.hash.toLowerCase(); return hash==='#projects' || hash.startsWith('#project-') ? 'Projects' : 'Home'; });
   const [projectsReady,setProjectsReady]=useState(false);
   const scrollToSection=(name)=>{
@@ -59,7 +59,7 @@ export default function App(){
   useEffect(()=>{
     const h=()=>{
       const hash=window.location.hash;
-      setIsAdmin(hash==='#/admin');
+      setIsAdmin(hash.startsWith('#/admin'));
       if(hash.toLowerCase()==='#projects' || hash.startsWith('#project-')){
         setActive('Projects');
         window.requestAnimationFrame(()=>document.getElementById('section-projects')?.scrollIntoView({behavior:'smooth',block:'start'}));
