@@ -158,7 +158,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/Logistics-Fleet"><strong>View repository</strong></a>
 
-<a href="client/public/projects/dashboard-logistics-fleet.svg"><img src="client/public/projects/dashboard-logistics-fleet.svg" alt="FleetCommand — Logistics & Supply Chain — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-logistics-fleet.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-logistics-fleet.svg" alt="FleetCommand — Logistics & Supply Chain — project-specific dashboard preview" width="900"></a>
 
 <p>FleetCommand connects fleet visibility with the operational flow behind logistics: trip coordination, vehicle activity, warehouse movement and supply-chain updates. The command-centre approach helps operators understand what is moving, where attention is needed and how work progresses.</p>
 
@@ -170,7 +170,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/hospital-management-system"><strong>View repository</strong></a>
 
-<a href="client/public/projects/citycare-02.svg"><img src="client/public/projects/citycare-02.svg" alt="CityCare Hospital Management — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/citycare-02.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/citycare-02.svg" alt="CityCare Hospital Management — project-specific dashboard preview" width="900"></a>
 
 <p>CityCare is centred on the day-to-day coordination of hospital services, including patient registration, appointments and administrative workflows. The goal is to make essential information easier for staff to access and routine care operations easier to organize.</p>
 
@@ -182,7 +182,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/ats-recruitment"><strong>View repository</strong></a>
 
-<a href="client/public/projects/preview-hireflow.svg"><img src="client/public/projects/preview-hireflow.svg" alt="HireFlow — ATS Recruitment System — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-hireflow.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-hireflow.svg" alt="HireFlow — ATS Recruitment System — project-specific dashboard preview" width="900"></a>
 
 <p>HireFlow brings the recruitment journey into one focused workspace—from candidate discovery and application tracking to recruiter review and AI-assisted resume insights. The experience is designed to make hiring pipelines easier to follow, evaluate and manage.</p>
 
@@ -194,7 +194,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/Banking-Fraud-Detection"><strong>View repository</strong></a>
 
-<a href="client/public/projects/trustshield-02.svg"><img src="client/public/projects/trustshield-02.svg" alt="TrustShield — Banking Fraud Detection — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/trustshield-02.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/trustshield-02.svg" alt="TrustShield — Banking Fraud Detection — project-specific dashboard preview" width="900"></a>
 
 <p>TrustShield explores a secure digital-banking experience that brings together customer verification, OTP-based access, KYC workflows and fraud-monitoring signals. Its focus is helping teams review suspicious activity while keeping essential banking journeys clear and controlled.</p>
 
@@ -206,7 +206,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/MegaStore"><strong>View repository</strong></a>
 
-<a href="client/public/projects/dashboard-megastore.svg"><img src="client/public/projects/dashboard-megastore.svg" alt="SmartGadget Lifestyle MegaStore — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-megastore.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-megastore.svg" alt="SmartGadget Lifestyle MegaStore — project-specific dashboard preview" width="900"></a>
 
 <p>SmartGadget presents an end-to-end commerce concept for discovering products and managing the seller-to-order journey. It brings catalogue browsing, seller workflows and order handling into a consistent shopping experience.</p>
 
@@ -218,7 +218,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/ai-saas-generator"><strong>View repository</strong></a>
 
-<a href="client/public/projects/dashboard-ai-saas-generator.svg"><img src="client/public/projects/dashboard-ai-saas-generator.svg" alt="Draftline AI Writing Studio — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-ai-saas-generator.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-ai-saas-generator.svg" alt="Draftline AI Writing Studio — project-specific dashboard preview" width="900"></a>
 
 <p>Draftline is an AI-assisted writing workspace for turning ideas into structured content. It emphasizes a streamlined creation flow—from drafting and refining text to keeping the writing experience focused and approachable.</p>
 
@@ -230,7 +230,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/realestate-management-system"><strong>View repository</strong></a>
 
-<a href="client/public/projects/realestate-02.svg"><img src="client/public/projects/realestate-02.svg" alt="Real Estate Management System — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/realestate-02.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/realestate-02.svg" alt="Real Estate Management System — project-specific dashboard preview" width="900"></a>
 
 <p>The Real Estate Management System organizes property-focused workflows around listings, rental activity and day-to-day property administration. Its dashboard-oriented experience is intended to give users a clearer view of properties and the work associated with them.</p>
 
@@ -242,7 +242,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/Chat-Collaboration"><strong>View repository</strong></a>
 
-<a href="client/public/projects/preview-chat.svg"><img src="client/public/projects/preview-chat.svg" alt="Real-Time Chat & Collaboration Hub — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-chat.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-chat.svg" alt="Real-Time Chat & Collaboration Hub — project-specific dashboard preview" width="900"></a>
 
 <p>This collaboration hub focuses on authenticated conversations, real-time messaging and online presence. It brings the signals people rely on to collaborate—who is available, what is being discussed and how conversations evolve—into one workspace.</p>
 
@@ -254,7 +254,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/Trello-Clone"><strong>View repository</strong></a>
 
-<a href="client/public/projects/preview-trello.svg"><img src="client/public/projects/preview-trello.svg" alt="Trello Clone — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-trello.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-trello.svg" alt="Trello Clone — project-specific dashboard preview" width="900"></a>
 
 <p>The Trello-style workspace turns tasks into a visual, board-based workflow. Teams can organize work by stage, track progress at a glance and keep priorities and next actions visible as tasks move forward.</p>
 
@@ -266,7 +266,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/Online-Food-Ordering-System-main"><strong>View repository</strong></a>
 
-<a href="client/public/projects/p13-food-ordering.svg"><img src="client/public/projects/p13-food-ordering.svg" alt="Online Food Ordering System — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/p13-food-ordering.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/p13-food-ordering.svg" alt="Online Food Ordering System — project-specific dashboard preview" width="900"></a>
 
 <p>This academic team project explores the core food-ordering journey, connecting restaurant and menu discovery with order placement. My documented contribution was frontend UI work, focused on presenting the ordering flow in a clear, usable interface.</p>
 
@@ -278,7 +278,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/payroll-system"><strong>View repository</strong></a>
 
-<a href="client/public/projects/dashboard-payroll-system.svg"><img src="client/public/projects/dashboard-payroll-system.svg" alt="Smart HR & Payroll Management — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-payroll-system.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-payroll-system.svg" alt="Smart HR & Payroll Management — project-specific dashboard preview" width="900"></a>
 
 <p>The HR and Payroll platform brings employee administration together with attendance, leave and payroll workflows. Its purpose is to reduce scattered HR operations by giving teams a more structured view of people-related records and routine processes.</p>
 
@@ -290,7 +290,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/Multi-Vendor-Marketplace"><strong>View repository</strong></a>
 
-<a href="client/public/projects/marketplace-02.svg"><img src="client/public/projects/marketplace-02.svg" alt="Multi-Vendor Marketplace Seller Ecosystem — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/marketplace-02.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/marketplace-02.svg" alt="Multi-Vendor Marketplace Seller Ecosystem — project-specific dashboard preview" width="900"></a>
 
 <p>The marketplace concept connects the needs of buyers, sellers and supporting operations in a multi-vendor environment. It highlights catalogue and seller activity alongside logistics and finance-oriented workflows, giving the ecosystem a more joined-up operational view.</p>
 
@@ -302,7 +302,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/FinTech"><strong>View repository</strong></a>
 
-<a href="client/public/projects/preview-fintech.svg"><img src="client/public/projects/preview-fintech.svg" alt="FinTech Smart Invoice & Expense System — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-fintech.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-fintech.svg" alt="FinTech Smart Invoice & Expense System — project-specific dashboard preview" width="900"></a>
 
 <p>This FinTech workspace focuses on the financial operations behind invoices, expenses and supplier payments. It is designed to make payable activity and expense information easier to review, organize and track across a business workflow.</p>
 
@@ -314,7 +314,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/Cyber-Security"><strong>View repository</strong></a>
 
-<a href="client/public/projects/p15-cyber-command.svg"><img src="client/public/projects/p15-cyber-command.svg" alt="Cyber Security Operations Command Center — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/p15-cyber-command.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/p15-cyber-command.svg" alt="Cyber Security Operations Command Center — project-specific dashboard preview" width="900"></a>
 
 <p>The Cyber Security Operations Command Center presents a defensive-security monitoring concept for bringing alerts, operational signals and investigation priorities into one view. The repository is an evolving project; the visual communicates its SOC direction rather than claiming a fully implemented SIEM/SOAR or GRC feature set.</p>
 
@@ -326,7 +326,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/PulseOps"><strong>View repository</strong></a>
 
-<a href="client/public/projects/pulseops-overview.svg"><img src="client/public/projects/pulseops-overview.svg" alt="PulseOps — Enterprise Developer Platform — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/pulseops-overview.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/pulseops-overview.svg" alt="PulseOps — Enterprise Developer Platform — project-specific dashboard preview" width="900"></a>
 
 <p></p>
 
@@ -338,7 +338,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/ContractSphere"><strong>View repository</strong></a>
 
-<a href="client/public/projects/gallery-contractsphere.svg"><img src="client/public/projects/gallery-contractsphere.svg" alt="ContractSphere — Contract Lifecycle Intelligence — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-contractsphere.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-contractsphere.svg" alt="ContractSphere — Contract Lifecycle Intelligence — project-specific dashboard preview" width="900"></a>
 
 <p>LegalTech · Enterprise · Contract authoring, approvals, obligations and lifecycle intelligence. This is project cover artwork, not a dashboard screenshot.</p>
 
@@ -350,7 +350,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/finsight"><strong>View repository</strong></a>
 
-<a href="client/public/projects/gallery-finsight.svg"><img src="client/public/projects/gallery-finsight.svg" alt="FinSight — Cloud FinOps Intelligence — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-finsight.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-finsight.svg" alt="FinSight — Cloud FinOps Intelligence — project-specific dashboard preview" width="900"></a>
 
 <p>Cloud · FinOps · Cloud cost visibility, resource insights and optimization workflows. This is project cover artwork, not a dashboard screenshot.</p>
 
@@ -362,7 +362,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/PrivaOps"><strong>View repository</strong></a>
 
-<a href="client/public/projects/gallery-privaops.svg"><img src="client/public/projects/gallery-privaops.svg" alt="PrivaOps — Privacy & Data Lifecycle — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-privaops.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-privaops.svg" alt="PrivaOps — Privacy & Data Lifecycle — project-specific dashboard preview" width="900"></a>
 
 <p>Privacy · Governance · Privacy request operations, identity verification and data lifecycle controls. This is project cover artwork, not a dashboard screenshot.</p>
 
@@ -374,7 +374,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/GridPulse"><strong>View repository</strong></a>
 
-<a href="client/public/projects/gallery-gridpulse.svg"><img src="client/public/projects/gallery-gridpulse.svg" alt="GridPulse — Energy Intelligence — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-gridpulse.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-gridpulse.svg" alt="GridPulse — Energy Intelligence — project-specific dashboard preview" width="900"></a>
 
 <p>Energy · Sustainability · Energy telemetry, grid flexibility and operational intelligence. This is project cover artwork, not a dashboard screenshot.</p>
 
@@ -386,7 +386,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/ForgeOps"><strong>View repository</strong></a>
 
-<a href="client/public/projects/gallery-forgeops.svg"><img src="client/public/projects/gallery-forgeops.svg" alt="ForgeOps — Asset Lifecycle & Maintenance — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-forgeops.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-forgeops.svg" alt="ForgeOps — Asset Lifecycle & Maintenance — project-specific dashboard preview" width="900"></a>
 
 <p>Industrial · Operations · Asset lifecycle management, maintenance planning and procurement workflows. This is project cover artwork, not a dashboard screenshot.</p>
 
@@ -398,7 +398,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/SignalForge"><strong>View repository</strong></a>
 
-<a href="client/public/projects/gallery-signalforge.svg"><img src="client/public/projects/gallery-signalforge.svg" alt="SignalForge — Product Intelligence — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-signalforge.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-signalforge.svg" alt="SignalForge — Product Intelligence — project-specific dashboard preview" width="900"></a>
 
 <p>Product · Experimentation · Product analytics, experimentation and decision intelligence workflows. This is project cover artwork, not a dashboard screenshot.</p>
 
@@ -410,7 +410,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/CarbonLedger"><strong>View repository</strong></a>
 
-<a href="client/public/projects/gallery-carbonledger.svg"><img src="client/public/projects/gallery-carbonledger.svg" alt="CarbonLedger — ESG & Carbon Accounting — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-carbonledger.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-carbonledger.svg" alt="CarbonLedger — ESG & Carbon Accounting — project-specific dashboard preview" width="900"></a>
 
 <p>ESG · Sustainability · Carbon accounting, emissions reporting and sustainability operations. This is project cover artwork, not a dashboard screenshot.</p>
 
@@ -422,7 +422,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/NexusID"><strong>View repository</strong></a>
 
-<a href="client/public/projects/gallery-nexusid.svg"><img src="client/public/projects/gallery-nexusid.svg" alt="NexusID — Identity Security Governance — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-nexusid.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-nexusid.svg" alt="NexusID — Identity Security Governance — project-specific dashboard preview" width="900"></a>
 
 <p>Identity · Security · Identity lifecycle, access governance and enterprise security workflows. This is project cover artwork, not a dashboard screenshot.</p>
 
@@ -434,7 +434,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/SentinelAI"><strong>View repository</strong></a>
 
-<a href="client/public/projects/gallery-sentinelai.svg"><img src="client/public/projects/gallery-sentinelai.svg" alt="SentinelAI — AI Governance & Risk — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-sentinelai.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-sentinelai.svg" alt="SentinelAI — AI Governance & Risk — project-specific dashboard preview" width="900"></a>
 
 <p>AI · Governance · AI governance, risk intelligence and model oversight workflows. This is project cover artwork, not a dashboard screenshot.</p>
 
@@ -446,7 +446,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/VerityGrid"><strong>View repository</strong></a>
 
-<a href="client/public/projects/veritygrid-dashboard.svg"><img src="client/public/projects/veritygrid-dashboard.svg" alt="VerityGrid — Data Trust & Reliability — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/veritygrid-dashboard.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/veritygrid-dashboard.svg" alt="VerityGrid — Data Trust & Reliability — project-specific dashboard preview" width="900"></a>
 
 <p>Multi-tenant data catalog, profiling, quality validation, lineage, freshness objectives, incidents, governance approvals and audit evidence.</p>
 
@@ -458,7 +458,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/ResilioX"><strong>View repository</strong></a>
 
-<a href="client/public/projects/resiliox-dashboard.svg"><img src="client/public/projects/resiliox-dashboard.svg" alt="ResilioX — Operational Resilience — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/resiliox-dashboard.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/resiliox-dashboard.svg" alt="ResilioX — Operational Resilience — project-specific dashboard preview" width="900"></a>
 
 <p>Service-centric resilience workspace for business impact analysis, dependency mapping, operational risk, control assurance, continuity plans and incident response.</p>
 
@@ -470,7 +470,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/AegisFlow"><strong>View repository</strong></a>
 
-<a href="client/public/projects/aegisflow-dashboard.svg"><img src="client/public/projects/aegisflow-dashboard.svg" alt="AegisFlow — AI AgentOps Orchestration — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/aegisflow-dashboard.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/aegisflow-dashboard.svg" alt="AegisFlow — AI AgentOps Orchestration — project-specific dashboard preview" width="900"></a>
 
 <p>Multi-tenant AgentOps control plane for agent lifecycle, evaluation quality gates, promotion evidence, cost intelligence, approvals and audit workspaces.</p>
 
@@ -482,7 +482,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/Supply-Chain"><strong>View repository</strong></a>
 
-<a href="client/public/projects/chainproof-dashboard.svg"><img src="client/public/projects/chainproof-dashboard.svg" alt="ChainProof — Software Supply Chain Trust — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/chainproof-dashboard.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/chainproof-dashboard.svg" alt="ChainProof — Software Supply Chain Trust — project-specific dashboard preview" width="900"></a>
 
 <p>Software supply-chain security foundation for SBOM inventory, vulnerability intelligence, build provenance, release trust passports and policy-as-code.</p>
 
@@ -494,7 +494,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/CircuTrace"><strong>View repository</strong></a>
 
-<a href="client/public/projects/circutrace-dashboard.svg"><img src="client/public/projects/circutrace-dashboard.svg" alt="CircuTrace — Digital Product Passport — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/circutrace-dashboard.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/circutrace-dashboard.svg" alt="CircuTrace — Digital Product Passport — project-specific dashboard preview" width="900"></a>
 
 <p>Early MERN foundation for digital product passports, bills of materials, supplier declarations, lifecycle traceability, evidence management and circularity workflows.</p>
 
@@ -506,7 +506,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/CivicNexus"><strong>View repository</strong></a>
 
-<a href="client/public/projects/civicnexus-dashboard.svg"><img src="client/public/projects/civicnexus-dashboard.svg" alt="CivicNexus — Smart City Intelligence — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/civicnexus-dashboard.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/civicnexus-dashboard.svg" alt="CivicNexus — Smart City Intelligence — project-specific dashboard preview" width="900"></a>
 
 <p>Urban operations foundation with jurisdiction-scoped geospatial incident management, GeoJSON/WGS84 handling, incident timelines, hotspot intelligence and explainable prioritization.</p>
 
@@ -518,7 +518,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/CareMesh"><strong>View repository</strong></a>
 
-<a href="client/public/projects/caremesh-dashboard.svg"><img src="client/public/projects/caremesh-dashboard.svg" alt="CareMesh — Healthcare Interoperability — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/caremesh-dashboard.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/caremesh-dashboard.svg" alt="CareMesh — Healthcare Interoperability — project-specific dashboard preview" width="900"></a>
 
 <p>Privacy-first healthcare interoperability and care-coordination foundation covering organization trust, identity and access, consent, FHIR-oriented exchange contracts, referrals, audit and provenance.</p>
 
@@ -530,7 +530,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/BuildSphere"><strong>View repository</strong></a>
 
-<a href="client/public/projects/buildsphere-overview.svg"><img src="client/public/projects/buildsphere-overview.svg" alt="BuildSphere — Enterprise Construction Intelligence Platform — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/buildsphere-overview.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/buildsphere-overview.svg" alt="BuildSphere — Enterprise Construction Intelligence Platform — project-specific dashboard preview" width="900"></a>
 
 <p>Multi-tenant construction delivery workspace spanning project controls, commercial and procurement records, field reporting, quality and safety workflows, secure document control, IFC model registration, BCF-inspired coordination and explainable rule-based project intelligence. The cover is illustrative artwork; the repository README documents implemented capabilities, active engineering status and production prerequisites.</p>
 
@@ -542,7 +542,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/TrustSphere"><strong>View repository</strong></a>
 
-<a href="client/public/projects/dashboard-trustsphere.svg"><img src="client/public/projects/dashboard-trustsphere.svg" alt="TrustSphere — Vendor Risk & Compliance — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-trustsphere.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-trustsphere.svg" alt="TrustSphere — Vendor Risk & Compliance — project-specific dashboard preview" width="900"></a>
 
 <p>Implemented scope includes tenant-scoped vendor management, security assessments with explainable scoring, findings and remediation, compliance evidence, incident workflows, audit activity and enterprise reporting. Runtime integration and production hardening remain pending; this is not a certified compliance system.</p>
 
@@ -554,7 +554,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/ProcuraOS"><strong>View repository</strong></a>
 
-<a href="client/public/projects/dashboard-procuraos.svg"><img src="client/public/projects/dashboard-procuraos.svg" alt="ProcuraOS — Procurement & Supplier Collaboration — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-procuraos.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-procuraos.svg" alt="ProcuraOS — Procurement & Supplier Collaboration — project-specific dashboard preview" width="900"></a>
 
 <p>Implemented workflows cover requisitions and budget checks, supplier onboarding and RFQs, purchase orders and goods receipts, invoice three-way matching, controlled payment allocations, bank reconciliation and contract lifecycle governance.</p>
 
@@ -566,7 +566,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/Voltwise"><strong>View repository</strong></a>
 
-<a href="client/public/projects/dashboard-voltwise.svg"><img src="client/public/projects/dashboard-voltwise.svg" alt="Voltwise — Energy Intelligence — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-voltwise.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-voltwise.svg" alt="Voltwise — Energy Intelligence — project-specific dashboard preview" width="900"></a>
 
 <p>Current implementation includes tenant-scoped facilities and energy-asset registries, validated HTTP/optional MQTT telemetry ingestion, event streaming and persisted energy analytics. Simulator readings and overview sample values are synthetic, not physical meter data.</p>
 
@@ -578,7 +578,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/UrbanGrid"><strong>View repository</strong></a>
 
-<a href="client/public/projects/dashboard-urbangrid.svg"><img src="client/public/projects/dashboard-urbangrid.svg" alt="UrbanGrid — Smart Infrastructure Operations — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-urbangrid.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-urbangrid.svg" alt="UrbanGrid — Smart Infrastructure Operations — project-specific dashboard preview" width="900"></a>
 
 <p>The main branch includes enterprise identity, organization/workforce management and the tenant-scoped infrastructure asset registry. Geospatial exploration and maintenance work orders are documented in open pull requests and are not presented here as merged main-branch capabilities.</p>
 
@@ -590,7 +590,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/WardPilot"><strong>View repository</strong></a>
 
-<a href="client/public/projects/dashboard-wardpilot.svg"><img src="client/public/projects/dashboard-wardpilot.svg" alt="WardPilot — Hospital Operations — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-wardpilot.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-wardpilot.svg" alt="WardPilot — Hospital Operations — project-specific dashboard preview" width="900"></a>
 
 <p>Implemented scope includes tenant-scoped facilities, departments, buildings, wards and beds; validated bed-state transitions; patient-flow admissions, transfers and discharge; workforce shifts; critical-supply stock ledger; and audit governance. WardPilot is not a clinical EHR.</p>
 
@@ -602,7 +602,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/AgriNexus"><strong>View repository</strong></a>
 
-<a href="client/public/projects/dashboard-agrinexus.svg"><img src="client/public/projects/dashboard-agrinexus.svg" alt="AgriNexus — Agricultural Intelligence — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-agrinexus.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-agrinexus.svg" alt="AgriNexus — Agricultural Intelligence — project-specific dashboard preview" width="900"></a>
 
 <p>The documented product domains include tenant-scoped farm, plot and crop-season records, field assignments and checklists, and actor-attributed field observations. These are operational records, not agronomic recommendations or scientifically validated predictions.</p>
 
@@ -614,7 +614,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/ClaimSphere"><strong>View repository</strong></a>
 
-<a href="client/public/projects/dashboard-claimsphere.svg"><img src="client/public/projects/dashboard-claimsphere.svg" alt="ClaimSphere — Insurance Claims Intelligence — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-claimsphere.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-claimsphere.svg" alt="ClaimSphere — Insurance Claims Intelligence — project-specific dashboard preview" width="900"></a>
 
 <p>Current scope includes enterprise identity and tenant access, a tenant-scoped policy register and FNOL claims intake, coverage validation, controlled claim transitions, adjuster assignment, evidence metadata review and finance settlement controls. It is not a licensed insurance product.</p>
 
@@ -626,7 +626,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/OriginGrid"><strong>View repository</strong></a>
 
-<a href="client/public/projects/dashboard-origingrid.svg"><img src="client/public/projects/dashboard-origingrid.svg" alt="OriginGrid — Product Provenance — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-origingrid.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-origingrid.svg" alt="OriginGrid — Product Provenance — project-specific dashboard preview" width="900"></a>
 
 <p>Milestones 1–4 establish the enterprise foundation and identity/tenant direction. The product and material registry is under implementation; provenance ledger, digital passports and lifecycle traceability are roadmap capabilities, not represented as completed here.</p>
 
@@ -638,7 +638,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/ForgeOS"><strong>View repository</strong></a>
 
-<a href="client/public/projects/dashboard-forgeos.svg"><img src="client/public/projects/dashboard-forgeos.svg" alt="ForgeOS — Manufacturing Operations — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-forgeos.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-forgeos.svg" alt="ForgeOS — Manufacturing Operations — project-specific dashboard preview" width="900"></a>
 
 <p>Implemented milestones cover tenant-scoped plant and asset registries, production execution, maintenance work orders, quality inspections, operations intelligence, material inventory and lot traceability, production scheduling and shift-window governance.</p>
 
@@ -650,7 +650,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/LumenTreasury"><strong>View repository</strong></a>
 
-<a href="client/public/projects/dashboard-lumentreasury.svg"><img src="client/public/projects/dashboard-lumentreasury.svg" alt="LumenTreasury — Treasury & Liquidity — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-lumentreasury.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-lumentreasury.svg" alt="LumenTreasury — Treasury & Liquidity — project-specific dashboard preview" width="900"></a>
 
 <p>The current foundation includes secure identity and tenancy plus organization-scoped legal-entity, bank and bank-account registries with audit events and soft deactivation. Cash positions, forecasting and payment execution remain roadmap items; demo values are synthetic.</p>
 
@@ -662,7 +662,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/Nexora"><strong>View repository</strong></a>
 
-<a href="client/public/projects/dashboard-nexora.svg"><img src="client/public/projects/dashboard-nexora.svg" alt="Nexora — Customer Success & Revenue — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-nexora.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-nexora.svg" alt="Nexora — Customer Success & Revenue — project-specific dashboard preview" width="900"></a>
 
 <p>Current capabilities are the TypeScript application foundation and authentication/session lifecycle, including registration, login, rotating refresh sessions, revocation and a protected profile endpoint. Customer 360, adoption, retention and revenue intelligence remain planned.</p>
 
@@ -674,7 +674,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/VoltSphere"><strong>View repository</strong></a>
 
-<a href="client/public/projects/dashboard-voltsphere.svg"><img src="client/public/projects/dashboard-voltsphere.svg" alt="VoltSphere — Energy Intelligence — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-voltsphere.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-voltsphere.svg" alt="VoltSphere — Energy Intelligence — project-specific dashboard preview" width="900"></a>
 
 <p>This repository is at the initial MERN foundation/bootstrap stage. Energy asset registries, telemetry, forecasting and optimization are future milestones and are not presented as implemented functionality.</p>
 
@@ -686,7 +686,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/TradeWeave"><strong>View repository</strong></a>
 
-<a href="client/public/projects/dashboard-tradeweave.svg"><img src="client/public/projects/dashboard-tradeweave.svg" alt="TradeWeave — Global Trade & Customs — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-tradeweave.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-tradeweave.svg" alt="TradeWeave — Global Trade & Customs — project-specific dashboard preview" width="900"></a>
 
 <p>The current milestone is the MERN foundation: React/TypeScript web shell, Express/TypeScript API, MongoDB configuration, health checks, validation and CI. Supplier, customs, shipment and landed-cost workflows remain planned.</p>
 
@@ -698,7 +698,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/HangarIQ"><strong>View repository</strong></a>
 
-<a href="client/public/projects/dashboard-hangariq.svg"><img src="client/public/projects/dashboard-hangariq.svg" alt="HangarIQ — Aviation Maintenance — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-hangariq.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-hangariq.svg" alt="HangarIQ — Aviation Maintenance — project-specific dashboard preview" width="900"></a>
 
 <p>Milestones 1–2 establish the MERN foundation, authentication, rotating sessions, organization membership, tenant context and role-based access. Aircraft, maintenance, defects and component workflows remain planned; this is not certified airworthiness software.</p>
 
@@ -710,7 +710,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/StagePilot"><strong>View repository</strong></a>
 
-<a href="client/public/projects/dashboard-stagepilot.svg"><img src="client/public/projects/dashboard-stagepilot.svg" alt="StagePilot — Event & Venue Operations — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-stagepilot.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-stagepilot.svg" alt="StagePilot — Event & Venue Operations — project-specific dashboard preview" width="900"></a>
 
 <p>The current milestone is the enterprise application foundation with React/TypeScript web, Express/TypeScript API, MongoDB, configuration, health checks, security baseline and CI. Venue, event, crew and incident workflows remain planned.</p>
 
@@ -722,7 +722,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/SkyPort-Atlas"><strong>View repository</strong></a>
 
-<a href="client/public/projects/gallery-skyport-atlas.svg"><img src="client/public/projects/gallery-skyport-atlas.svg" alt="SkyPort Atlas — Airport & Airline Operations — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-skyport-atlas.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-skyport-atlas.svg" alt="SkyPort Atlas — Airport & Airline Operations — project-specific dashboard preview" width="900"></a>
 
 <p>The repository documents airport and airline operations workspaces spanning flight movement and telemetry, passenger journeys, baggage, crew, ground handling, gate/resource allocation, disruption recovery, provider ingestion and audit workflows. Preview values are illustrative, not live airport operations.</p>
 
@@ -734,7 +734,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/ReLoop-Nexus"><strong>View repository</strong></a>
 
-<a href="client/public/projects/dashboard-reloop-nexus.svg"><img src="client/public/projects/dashboard-reloop-nexus.svg" alt="ReLoop Nexus — Product Lifecycle & Circular Economy — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-reloop-nexus.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-reloop-nexus.svg" alt="ReLoop Nexus — Product Lifecycle & Circular Economy — project-specific dashboard preview" width="900"></a>
 
 <p>The current milestone is the TypeScript MERN monorepo foundation and local development infrastructure. Supplier, product, material, provenance, digital passport and circularity workflows are planned milestones, not implemented capabilities.</p>
 
@@ -746,7 +746,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/ReliefGrid"><strong>View repository</strong></a>
 
-<a href="client/public/projects/dashboard-reliefgrid.svg"><img src="client/public/projects/dashboard-reliefgrid.svg" alt="ReliefGrid — Emergency Response — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-reliefgrid.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-reliefgrid.svg" alt="ReliefGrid — Emergency Response — project-specific dashboard preview" width="900"></a>
 
 <p>Implemented scope includes the foundation, authentication and multi-tenancy, tenant-scoped organization profiles, member directory, role and membership administration, and owner-only access safeguards. It is not connected to emergency services, hazard feeds, dispatch networks or live GIS.</p>
 
