@@ -116,6 +116,23 @@ export default function Admin() {
   };
 
   if (!token) {
+    if (isResetPage) return (
+      <div className="min-h-screen flex items-center justify-center bg-gray-900 text-white p-6">
+        <div className="bg-gray-800 p-8 rounded-2xl w-full max-w-sm">
+          <h2 className="text-2xl font-bold mb-4">Set a new admin password</h2>
+          <form onSubmit={(event) => { event.preventDefault(); resetPassword(); }}>
+            <input type="password" autoComplete="new-password" minLength="12" maxLength="128"
+              className="w-full p-3 rounded bg-gray-700 mb-3" placeholder="New password (12+ characters)"
+              value={newPassword} onChange={(event) => setNewPassword(event.target.value)} required />
+            <p className="text-xs text-gray-400 mb-3">Use uppercase, lowercase, a number and a symbol.</p>
+            <button disabled={busy || !resetToken} className="w-full bg-blue-600 py-3 rounded-full font-bold disabled:opacity-60">{busy ? 'Please wait…' : 'Reset password'}</button>
+          </form>
+          {notice && <p role="status" className="text-green-400 mt-3">{notice}</p>}
+          {err && <p role="alert" className="text-red-400 mt-2">{err}</p>}
+          <a href="#/admin" className="block text-center underline text-sm mt-4">Back to admin login</a>
+        </div>
+      </div>
+    );
     return (
       <div className="min-h-screen flex items-center justify-center bg-gray-900 text-white p-6">
         <div className="bg-gray-800 p-8 rounded-2xl w-full max-w-sm">
