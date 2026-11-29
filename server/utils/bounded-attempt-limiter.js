@@ -47,6 +47,10 @@ class BoundedAttemptLimiter {
     return 0;
   }
 
+  delete(key) {
+    return this.entries.delete(key);
+  }
+
   get size() {
     return this.entries.size;
   }
