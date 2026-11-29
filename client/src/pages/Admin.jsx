@@ -8,6 +8,12 @@ export default function Admin() {
   const [msgs, setMsgs] = useState([]);
   const [err, setErr] = useState('');
   const [busy, setBusy] = useState(false);
+  const [recoveryEmail, setRecoveryEmail] = useState('');
+  const [newPassword, setNewPassword] = useState('');
+  const [forgot, setForgot] = useState(false);
+  const [notice, setNotice] = useState('');
+  const resetToken = new URLSearchParams((window.location.hash.split('?')[1] || '')).get('token') || '';
+  const isResetPage = window.location.hash.startsWith('#/admin/reset');
 
   const fetchMsgs = async (adminToken) => {
     const response = await fetch(API, {
@@ -39,6 +45,38 @@ export default function Admin() {
     } finally {
       setBusy(false);
     }
+  };
+
+  const requestReset = async () => {
+    if (busy) return;
+    setBusy(true); setErr(''); setNotice('');
+    try {
+      const response = await fetch(`${API}/admin/forgot-password`, {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: recoveryEmail }),
+      });
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.error || 'Unable to request password reset.');
+      setNotice(data.message || 'If the recovery details are valid, a reset link will be sent.');
+    } catch (error) { setErr(error.message || 'Unable to request password reset.'); }
+    finally { setBusy(false); }
+  };
+
+  const resetPassword = async () => {
+    if (busy) return;
+    setBusy(true); setErr(''); setNotice('');
+    try {
+      const response = await fetch(`${API}/admin/reset-password`, {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ token: resetToken, password: newPassword }),
+      });
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.error || 'Password reset failed.');
+      setNotice(data.message || 'Password updated. Please sign in.');
+      setNewPassword('');
+      window.history.replaceState(null, '', window.location.pathname + '#/admin');
+    } catch (error) { setErr(error.message || 'Password reset failed.'); }
+    finally { setBusy(false); }
   };
 
   const logout = () => {
@@ -82,6 +120,15 @@ export default function Admin() {
       <div className="min-h-screen flex items-center justify-center bg-gray-900 text-white p-6">
         <div className="bg-gray-800 p-8 rounded-2xl w-full max-w-sm">
           <h2 className="text-2xl font-bold mb-4">🔒 Admin Login</h2>
+          {forgot ? (
+            <form onSubmit={(event) => { event.preventDefault(); requestReset(); }}>
+              <p className="text-sm text-gray-300 mb-3">Enter your configured recovery email. If it matches, we’ll send a secure reset link.</p>
+              <input type="email" autoComplete="email" className="w-full p-3 rounded bg-gray-700 mb-3"
+                placeholder="Recovery email" value={recoveryEmail} onChange={(event) => setRecoveryEmail(event.target.value)} required />
+              <button disabled={busy} className="w-full bg-blue-600 py-3 rounded-full font-bold disabled:opacity-60">{busy ? 'Please wait…' : 'Send reset link'}</button>
+              <button type="button" onClick={() => { setForgot(false); setErr(''); setNotice(''); }} className="w-full mt-3 text-sm underline">Back to login</button>
+            </form>
+          ) : (
           <form onSubmit={(event) => { event.preventDefault(); login(); }}>
             <input
               type="password"
@@ -96,6 +143,9 @@ export default function Admin() {
               {busy ? 'Please wait…' : 'Login'}
             </button>
           </form>
+          )}
+          {!forgot && <button type="button" onClick={() => { setForgot(true); setErr(''); setNotice(''); }} className="mt-4 text-sm text-blue-300 underline">Forgot password?</button>}
+          {notice && <p role="status" className="text-green-400 mt-2">{notice}</p>}
           {err && <p role="alert" className="text-red-400 mt-2">{err}</p>}
         </div>
       </div>
