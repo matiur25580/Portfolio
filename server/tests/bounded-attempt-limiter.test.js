@@ -36,6 +36,14 @@ test('fails closed for new keys when the bounded store is full of active entries
   assert.equal(limiter.size, 2);
 });
 
+test('clears an attempt counter after successful authentication', () => {
+  const limiter = new BoundedAttemptLimiter({ windowMs: 60_000, maxAttempts: 2, maxTrackedKeys: 2 });
+  assert.equal(limiter.consume('admin-ip', 1_000), 0);
+  assert.equal(limiter.delete('admin-ip'), true);
+  assert.equal(limiter.consume('admin-ip', 2_000), 0);
+  assert.equal(limiter.size, 1);
+});
+
 test('rejects invalid configuration and keys', () => {
   assert.throws(() => new BoundedAttemptLimiter({ windowMs: 0, maxAttempts: 1, maxTrackedKeys: 1 }), /windowMs/);
   const limiter = new BoundedAttemptLimiter({ windowMs: 1000, maxAttempts: 1, maxTrackedKeys: 1 });
