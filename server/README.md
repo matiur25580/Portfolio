@@ -29,3 +29,18 @@ npm test
 ```
 
 Never commit production secrets to this repository. Rotate both admin secrets if they have ever been exposed.
+
+
+## Admin password recovery
+
+The admin login supports email-based password recovery. Configure the variables in `.env.example` in the server deployment environment (Render, for example); never commit real credentials.
+
+- Set `ADMIN_RECOVERY_EMAIL` to the exact mailbox you control.
+- Configure SMTP credentials and `MAIL_FROM` with your email provider.
+- Set `FRONTEND_URL` to the deployed frontend's HTTPS origin.
+- Keep `ADMIN_SESSION_SECRET` private and at least 32 characters long.
+- Keep `ADMIN_PASS` configured as the bootstrap password. After a successful reset, the new scrypt-hashed password is stored in MongoDB and takes precedence over `ADMIN_PASS`.
+
+Reset links expire after 15 minutes, are single-use, and are stored only as SHA-256 token hashes. Passwords require at least 12 characters with uppercase, lowercase, a number and a symbol. A successful reset increments the credential version, invalidating existing admin sessions. The API returns a generic response for recovery requests to avoid revealing whether an email address is configured.
+
+Install dependencies with `npm install` in `server`, then deploy the updated server and frontend. The feature will not send email until valid SMTP settings and the recovery mailbox are configured.
