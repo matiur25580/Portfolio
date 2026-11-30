@@ -4,46 +4,16 @@ const Message = require('../models/Message');
 const router = express.Router();
 
 const TOKEN_TTL_SECONDS = 15 * 60;
-const loginAttempts = new Map();
-const LOGIN_WINDOW_MS = 15 * 60 * 1000;
-const MAX_LOGIN_ATTEMPTS = 5;
+const { BoundedAttemptLimiter } = require('../utils/bounded-attempt-limiter');
+const loginAttempts = new BoundedAttemptLimiter({ windowMs: 15 * 60 * 1000, maxAttempts: 5, maxTrackedKeys: 10000 });
+const submissionAttempts = new BoundedAttemptLimiter({ windowMs: 15 * 60 * 1000, maxAttempts: 5, maxTrackedKeys: 10000 });
 
 function loginRateLimit(ip) {
-  const now = Date.now();
-  let entry = loginAttempts.get(ip);
-  if (!entry || entry.resetAt <= now) entry = { count: 0, resetAt: now + LOGIN_WINDOW_MS };
-  if (entry.count >= MAX_LOGIN_ATTEMPTS) {
-    loginAttempts.set(ip, entry);
-    return Math.ceil((entry.resetAt - now) / 1000);
-  }
-  entry.count += 1;
-  if (loginAttempts.size > 10000) {
-    for (const [key, value] of loginAttempts) if (value.resetAt <= now) loginAttempts.delete(key);
-  }
-  loginAttempts.set(ip, entry);
-  return 0;
+  return loginAttempts.consume(ip);
 }
 
-const submissionAttempts = new Map();
-const SUBMISSION_WINDOW_MS = 15 * 60 * 1000;
-const MAX_SUBMISSIONS = 5;
-
 function submissionRateLimit(ip) {
-  const now = Date.now();
-  let entry = submissionAttempts.get(ip);
-  if (!entry || entry.resetAt <= now) entry = { count: 0, resetAt: now + SUBMISSION_WINDOW_MS };
-  if (entry.count >= MAX_SUBMISSIONS) {
-    submissionAttempts.set(ip, entry);
-    return Math.ceil((entry.resetAt - now) / 1000);
-  }
-  entry.count += 1;
-  if (submissionAttempts.size > 10000) {
-    for (const [key, value] of submissionAttempts) {
-      if (value.resetAt <= now) submissionAttempts.delete(key);
-    }
-  }
-  submissionAttempts.set(ip, entry);
-  return 0;
+  return submissionAttempts.consume(ip);
 }
 
 // Admin inbox access is enabled only when both credentials are configured securely.
