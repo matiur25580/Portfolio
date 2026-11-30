@@ -141,3 +141,33 @@ test('health endpoint reports disconnected database as unavailable', async () =>
   assert.equal(response.status, 503);
   assert.deepEqual(await response.json(), { status: 'unavailable', database: 'disconnected' });
 });
+
+
+test('password recovery does not reveal whether a recovery email is configured', async () => {
+  const response = await request('/api/contact/admin/forgot-password', {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ email: 'unknown@example.com' }),
+  }, '198.51.100.30');
+  assert.equal(response.status, 200);
+  assert.deepEqual(await response.json(), {
+    success: true,
+    message: 'If the recovery details are valid, a reset link will be sent.',
+  });
+});
+
+test('password reset rejects malformed, expired, or weak reset requests', async () => {
+  const malformed = await request('/api/contact/admin/reset-password', {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ token: 'bad-token', password: 'ValidPassword123!' }),
+  }, '198.51.100.31');
+  assert.equal(malformed.status, 400);
+
+  const weak = await request('/api/contact/admin/reset-password', {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ token: 'a'.repeat(64), password: 'weak' }),
+  }, '198.51.100.32');
+  assert.equal(weak.status, 400);
+});

@@ -27,13 +27,13 @@ function safeEqual(left, right) {
   return crypto.timingSafeEqual(a, b);
 }
 
-function issueAdminToken() {
-  const payload = Buffer.from(JSON.stringify({ exp: Math.floor(Date.now() / 1000) + TOKEN_TTL_SECONDS })).toString('base64url');
+function issueAdminToken(version = 0) {
+  const payload = Buffer.from(JSON.stringify({ exp: Math.floor(Date.now() / 1000) + TOKEN_TTL_SECONDS, credentialVersion: version })).toString('base64url');
   const signature = crypto.createHmac('sha256', process.env.ADMIN_SESSION_SECRET).update(payload).digest('base64url');
   return payload + '.' + signature;
 }
 
-function requireAdmin(req, res, next) {
+async function requireAdmin(req, res, next) {
   if (!configuredSecrets()) {
     return res.status(503).json({ success: false, error: 'Admin authentication is not configured.' });
   }
@@ -50,7 +50,8 @@ function requireAdmin(req, res, next) {
 
   try {
     const claims = JSON.parse(Buffer.from(payload, 'base64url').toString('utf8'));
-    if (!Number.isInteger(claims.exp) || claims.exp <= Math.floor(Date.now() / 1000)) {
+    const credential = await req.app.locals.getAdminCredential();
+    if (!Number.isInteger(claims.exp) || claims.exp <= Math.floor(Date.now() / 1000) || (claims.credentialVersion || 0) !== (credential?.version || 0)) {
       return res.status(401).json({ success: false, error: 'Invalid or expired admin session.' });
     }
   } catch {
@@ -60,7 +61,7 @@ function requireAdmin(req, res, next) {
   next();
 }
 
-router.post('/admin/login', (req, res) => {
+router.post('/admin/login', async (req, res) => {
   if (!configuredSecrets()) {
     return res.status(503).json({ success: false, error: 'Admin authentication is not configured.' });
   }
@@ -71,12 +72,16 @@ router.post('/admin/login', (req, res) => {
     return res.status(429).json({ success: false, error: 'Too many login attempts. Try again later.' });
   }
   const password = typeof req.body?.password === 'string' ? req.body.password : '';
-  if (!password || !safeEqual(password, process.env.ADMIN_PASS)) {
+  const credential = await req.app.locals.getAdminCredential();
+  const passwordMatches = credential
+    ? safeEqual(crypto.scryptSync(password, credential.salt, 64).toString('hex'), credential.passwordHash)
+    : safeEqual(password, process.env.ADMIN_PASS);
+  if (!password || !passwordMatches) {
     return res.status(401).json({ success: false, error: 'Invalid admin credentials.' });
   }
   loginAttempts.delete(ip);
   res.set('Cache-Control', 'no-store');
-  res.json({ success: true, token: issueAdminToken(), expiresIn: TOKEN_TTL_SECONDS });
+  res.json({ success: true, token: issueAdminToken(credential?.version || 0), expiresIn: TOKEN_TTL_SECONDS });
 });
 
 router.post('/', async (req, res) => {

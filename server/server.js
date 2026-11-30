@@ -23,6 +23,8 @@ app.use(cors({
 }));
 app.use(express.json({ limit: '10kb' }));
 
+app.locals.getAdminCredential = async () => mongoose.connection.db ? mongoose.connection.db.collection('admincredentials').findOne({ _id: 'primary' }) : null;
+app.use('/api/contact', require('./routes/adminRecovery'));
 app.use('/api/contact', require('./routes/contact'));
 
 app.get('/api/health', (_req, res) => {
