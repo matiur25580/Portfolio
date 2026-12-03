@@ -4,26 +4,26 @@ import { readFile, stat } from "node:fs/promises";
 
 const read = (path) => readFile(new URL(path, import.meta.url), "utf8");
 
-test("portfolio keeps all 50 project repositories plus its own featured entry", async () => {
+test("portfolio keeps all 70 project repositories plus its own featured entry", async () => {
   const source = await read("../src/components/ProjectsShowcase.jsx");
   const projects = [...source.matchAll(/\{\s*"?slug"?:"([^"]+)",\s*"?title"?:"([^"]+)"[\s\S]*?"?repo"?:"([^"]+)"/g)]
     .map(([, slug, title, repo]) => ({ slug, title, repo }));
 
-  assert.equal(projects.length, 51, "Keep the portfolio entry and all 50 project repositories visible");
-  assert.equal(new Set(projects.map((project) => project.slug)).size, 51, "Project slugs must be unique");
+  assert.equal(projects.length, 71, "Keep the portfolio entry and all 70 project repositories visible");
+  assert.equal(new Set(projects.map((project) => project.slug)).size, 71, "Project slugs must be unique");
 
   const portfolioEntries = projects.filter((project) => project.slug === "portfolio");
   const repositoryProjects = projects.filter((project) => project.slug !== "portfolio");
 
   assert.equal(portfolioEntries.length, 1, "Keep the portfolio itself featured exactly once");
-  assert.equal(repositoryProjects.length, 50, "Keep all 50 external project repositories");
+  assert.equal(repositoryProjects.length, 70, "Keep all 70 external project repositories");
   for (const project of projects) {
     assert.ok(project.title.trim(), `Missing title for ${project.slug}`);
     assert.ok(project.repo.trim(), `Missing repository for ${project.slug}`);
   }
 
   const profile = await read("../src/data/profile.js");
-  assert.match(profile, /projectsCount:\s*50/, "Keep the profile project count in sync");
+  assert.match(profile, /projectsCount:\s*70/, "Keep the profile project count in sync");
 });
 
 test("portfolio document includes canonical and social metadata", async () => {
@@ -89,7 +89,7 @@ test("section navigation normalizes case and contact form fields have explicit l
   }
   assert.match(contact, /aria-live="polite"/);
   assert.match(contact, /JSON\.stringify\(\{name:form\.name,email:form\.email,msg:form\.subject\+': '\+form\.msg\}\)/, "Preserve the existing contact submission payload");
-  assert.match(contact, /50 public projects/);
+  assert.match(contact, /70 public projects/);
 });
 
 test("keyboard navigation, mobile admin separation and project discovery stay accessible", async () => {
