@@ -12,7 +12,7 @@ export const profile = {
   ],
   languages: ["Bangla (Native)","Hindi (Fluent)","English (Professional)"],
   hobbies: ["Coding","New Tech Explore","Morning Walk","Healthy Lifestyle"],
-  projectsCount: 50,
+  projectsCount: 70,
   projects: [
     { "name": "FleetCommand — Logistics & Supply Chain", "tech": "React · Node.js · Express · MongoDB · Socket.IO", "desc": "Fleet, trip, warehouse and supply-chain operations", "category": "Enterprise", "repo": "https://github.com/matiur25580/Logistics-Fleet" },
     { "name": "CityCare Hospital Management", "tech": "MERN · JWT · OTP", "desc": "Patient care, appointments and hospital operations", "category": "Healthcare", "repo": "https://github.com/matiur25580/hospital-management-system" },
