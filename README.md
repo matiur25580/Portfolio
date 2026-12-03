@@ -36,7 +36,7 @@ Capture the actual deployed portfolio after the latest production deployment. Th
 
 I'm **Matiur Rahaman**, a full-stack developer based in West Bengal, India. I enjoy designing and building web applications that bring together clean interfaces, reliable APIs, data-driven workflows, and practical integrations.
 
-This repository contains my personal portfolio website and a curated overview of **50 GitHub project repositories** across recruitment, AI tools, fintech, logistics, healthcare, e-commerce, collaboration, and business operations.
+This repository contains my personal portfolio website and a curated overview of **70 GitHub project repositories** across recruitment, AI tools, fintech, logistics, healthcare, e-commerce, collaboration, and business operations.
 
 - **Portfolio source:** [Portfolio](https://github.com/matiur25580/Portfolio)
 - **GitHub:** [github.com/matiur25580](https://github.com/matiur25580)
@@ -89,7 +89,7 @@ A quick look at selected projects across the portfolio. The complete, unified di
 
 ## All 70 Projects
 
-All **50 public project repositories** are presented together in one continuous directory. The numbering runs from **01 to 50**—there are no separate “original” and “latest” project lists. This portfolio website is the showcase for the collection and is not counted among the 50 repositories.
+All **70 public project repositories** are presented together in one continuous directory. The numbering runs from **01 to 70**—there are no separate “original” and “latest” project lists. This portfolio website is the showcase for the collection and is not counted among the 70 repositories.
 
 | # | Project | Overview | Repository |
 |---:|---|---|---|
@@ -170,7 +170,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 ## Complete Project Visual Gallery
 
-**70 project repositories. 50 project-specific visual previews.** The Developer Portfolio repository itself is intentionally excluded from this gallery. Each visual is selected or designed around the linked repository's documented scope. Existing application captures are identified as such; illustrative dashboards use synthetic data and are not presented as live production screenshots. For projects at an early foundation stage, the preview shows the implemented foundation and clearly separates roadmap modules.
+**70 project repositories. 70 project-specific visual previews.** The Developer Portfolio repository itself is intentionally excluded from this gallery. Each visual is selected or designed around the linked repository's documented scope. Existing application captures are identified as such; illustrative dashboards use synthetic data and are not presented as live production screenshots. For projects at an early foundation stage, the preview shows the implemented foundation and clearly separates roadmap modules.
 
 ---
 
