@@ -19,14 +19,14 @@
 - [Portfolio at a Glance](#portfolio-at-a-glance)
 - [Featured Project Snapshot](#featured-project-snapshot)
 - [Interview-ready project order](#interview-ready-project-order)
-- [Complete List — All 50 Projects](#all-50-projects)
+- [Complete List — All 70 Projects](#all-70-projects)
 - [Complete Project Visual Gallery](#complete-project-visual-gallery)
 - [Technology Stack](#technology-stack)
 - [Education](#education)
 - [Run Locally](#run-this-portfolio-locally)
 - [Connect](#connect)
 
-> **Portfolio focus:** full-stack engineering, secure application workflows, responsive product interfaces, API development and AI-assisted features. The project directory intentionally preserves all **50 project repositories**; each repository remains the source of truth for its implementation status.
+> **Portfolio focus:** full-stack engineering, secure application workflows, responsive product interfaces, API development and AI-assisted features. The project directory intentionally preserves all **70 project repositories**; each repository remains the source of truth for its implementation status.
 
 ## Screenshots
 
@@ -47,7 +47,7 @@ This repository contains my personal portfolio website and a curated overview of
 
 | | |
 |---|---|
-| **Projects showcased** | 50 public repositories (excluding this portfolio) |
+| **Projects showcased** | 70 public repositories (excluding this portfolio) |
 | **Core focus** | Full-stack web development |
 | **Frontend** | React, TypeScript, JavaScript, Preact, Vite |
 | **Backend** | Node.js, Express.js, REST APIs, PHP |
@@ -56,7 +56,7 @@ This repository contains my personal portfolio website and a curated overview of
 
 ## Interview-ready project order
 
-The portfolio website is the front door to this collection and is featured first in the visual showcase. The **50-project count covers the 50 project repositories**; this portfolio repository is the presentation site itself and is not double-counted.
+The portfolio website is the front door to this collection and is featured first in the visual showcase. The **70-project count covers the 70 project repositories**; this portfolio repository is the presentation site itself and is not double-counted.
 
 | Priority | Project | Why it is useful in an interview | Repository |
 |---:|---|---|---|
@@ -71,7 +71,7 @@ For interviews, lead with the first three and be ready to explain one complete u
 
 ## Featured Project Snapshot
 
-A quick look at selected projects across the portfolio. The complete, unified directory of all 50 project repositories follows below; the visual gallery highlights selected projects.
+A quick look at selected projects across the portfolio. The complete, unified directory of all 70 project repositories follows below; the visual gallery highlights selected projects.
 
 | Project | Area | Technology / focus |
 |---|---|---|
@@ -87,7 +87,7 @@ A quick look at selected projects across the portfolio. The complete, unified di
 | [Cyber Security Operations Command Center](https://github.com/matiur25580/Cyber-Security) | Cybersecurity | React, Vite, TypeScript, Node.js, Express, MongoDB |
 | [PulseOps — Enterprise Developer Platform](https://github.com/matiur25580/PulseOps) | DevOps · SRE · FinOps | Next.js, React, TypeScript, NestJS, PostgreSQL, Prisma, Docker |
 
-## All 50 Projects
+## All 70 Projects
 
 All **50 public project repositories** are presented together in one continuous directory. The numbering runs from **01 to 50**—there are no separate “original” and “latest” project lists. This portfolio website is the showcase for the collection and is not counted among the 50 repositories.
 
@@ -143,6 +143,26 @@ All **50 public project repositories** are presented together in one continuous 
 | 48 | **SkyPort Atlas — Airport & Airline Operations** | Airport/airline reference data, flight operations, booking, check-in, baggage, crew, ground operations and disruption workflows; live integrations are not assumed. | [Source](https://github.com/matiur25580/SkyPort-Atlas) |
 | 49 | **ReLoop Nexus — Product Lifecycle & Circular Economy** | Initial MERN foundation for product provenance, digital passports, traceability, repair, reuse and recycling workflows. | [Source](https://github.com/matiur25580/ReLoop-Nexus) |
 | 50 | **ReliefGrid — Emergency Response** | Multi-organization foundation with authentication and access management; demo only, not connected to live emergency services. | [Source](https://github.com/matiur25580/ReliefGrid) |
+| 51 | **AeroMaint — Aircraft Maintenance & MRO Operations** | Aviation maintenance workspace for aircraft and component registries, maintenance planning, inspections, work orders, parts traceability and auditable technician operations. Several milestones are on review branches; it is not certified aviation software. | [Source](https://github.com/matiur25580/AeroMaint) |
+| 52 | **PortIQ — Port, Vessel & Container Operations** | Port and terminal operations platform coordinating vessel calls, berth planning, container-yard activity, cargo checkpoints, marine services and deterministic performance intelligence. | [Source](https://github.com/matiur25580/PortIQ) |
+| 53 | **SkillMatrix — Workforce Skills & Competency Intelligence** | Workforce capability workspace for HR and learning teams to manage employee skills, proficiency profiles, assessment templates, evidence references and reviewer-scored competency assessments. | [Source](https://github.com/matiur25580/SkillMatrix) |
+| 54 | **GrantPilot — Grant Lifecycle & Funding Management** | Grant-management platform for foundations, universities and NGOs covering funding programs, applicant intake, review and evaluation, award decisions, agreements, reporting, disbursement controls and closeout. | [Source](https://github.com/matiur25580/GrantPilot) |
+| 55 | **WaterWise — Water Utility & Infrastructure Operations** | Water-utility operations workspace for municipal providers and districts, covering infrastructure and service-zone registries, field maintenance, water-quality sampling, meter consumption, leak response and water-loss intelligence. | [Source](https://github.com/matiur25580/WaterWise) |
+| 56 | **ColdChainX — Temperature-Controlled Logistics** | Cold-chain traceability platform for pharmaceutical and food logistics, coordinating facilities, product lots, shipments, custody events, temperature excursions, quality incidents and recall workflows. | [Source](https://github.com/matiur25580/ColdChainX) |
+| 57 | **LegalMatter — Legal Operations & Matter Management** | Legal operations workspace for law firms and in-house teams, with matter-level confidentiality, ethical walls, privileged document metadata, conflict clearance, docket deadlines, legal holds and discovery workflows. | [Source](https://github.com/matiur25580/LegalMatter) |
+| 58 | **LabNexus — Laboratory & Research Operations** | Laboratory operations platform for clinical, academic and industrial labs, covering sample accessioning and custody, controlled methods, test orders, result review, equipment, calibration, quality control and inventory. | [Source](https://github.com/matiur25580/LabNexus) |
+| 59 | **ModelGuard — AI Model Governance & Lifecycle** | AI governance workspace for model inventory and version lineage, evaluation evidence, independent risk assessment, release-readiness gates, drift observations and incident corrective actions. | [Source](https://github.com/matiur25580/ModelGuard) |
+| 60 | **CampusOS — University Administration & Student Lifecycle** | Multi-campus administration platform spanning student records and enrollment, academic programs, course registration, waitlists, timetable and room scheduling, attendance, examinations, fees, faculty and student services. | [Source](https://github.com/matiur25580/CampusOS) |
+| 61 | **TelcoPulse — Telecom Network Operations & Service Assurance** | Telecom operations workspace combining network-asset inventory, incident response, severity-based SLA targets, field work coordination and deterministic service-assurance visibility. | [Source](https://github.com/matiur25580/TelcoPulse) |
+| 62 | **MineOps — Mining Operations & Industrial Safety** | Mining operations platform for site readiness, heavy-equipment reliability, workforce shifts, safety inspections, hazard response, preventive maintenance, material movement and environmental assurance. | [Source](https://github.com/matiur25580/MineOps) |
+| 63 | **VenueFlow — Venue & Event Operations** | Multi-site venue and event operations platform for venue/space capacity, event schedules, supplier qualification, service assignments, crew delivery, asset maintenance and readiness governance. | [Source](https://github.com/matiur25580/VenueFlow) |
+| 64 | **FranchiseIQ — Franchise Operations & Performance Intelligence** | Franchise network workspace for headquarters and operators, with franchisee/location onboarding, agreement and royalty schedules, financial-period reconciliation, workforce shifts, inventory, procurement and performance intelligence. | [Source](https://github.com/matiur25580/FranchiseIQ) |
+| 65 | **RailSync — Railway Operations & Passenger Service Coordination** | Railway operations platform coordinating stations, routes, train services, platform reservations, crew and rolling-stock assignments, incidents, recovery actions, passenger advisories and infrastructure possessions. | [Source](https://github.com/matiur25580/RailSync) |
+| 66 | **FoodShield — Food Safety, Quality & Recall Management** | Food-safety operations platform for manufacturers and distributors, covering supplier assurance, facility controls, HACCP execution, corrective actions, recall intelligence, internal audits, sanitation and allergen verification. | [Source](https://github.com/matiur25580/FoodShield) |
+| 67 | **IPVault — Intellectual Property & Digital Licensing** | Intellectual-property portfolio workspace for corporate legal teams and innovation leaders, managing patents, trademarks, copyrights, licensing, renewals, infringement matters, prosecution deadlines and invention disclosures. | [Source](https://github.com/matiur25580/IPVault) |
+| 68 | **AutoRecall — Automotive Warranty & Recall Operations** | Automotive after-sales platform for vehicle manufacturers and service networks, coordinating VIN registries, recall campaigns, warranty claims, repair orders, parts traceability and supplier corrective actions. | [Source](https://github.com/matiur25580/AutoRecall) |
+| 69 | **FieldForce — Field Workforce & Service Operations** | Field-service operations workspace coordinating technicians, territories, customer requests, work orders, dispatch, parts inventory, equipment maintenance, inspections, SLA escalations and approved service closeout. | [Source](https://github.com/matiur25580/FieldForce) |
+| 70 | **WildlifeOS — Conservation & Biodiversity Intelligence** | Conservation operations workspace for protected areas, species and habitats, field observations, ranger patrols, environmental incidents, restoration projects and wildlife rescue-to-release case management. | [Source](https://github.com/matiur25580/WildlifeOS) |
 
 > **Project status & transparency:** The repositories represent different stages of development, from established applications to early foundations and active milestones. Descriptions summarize each project's intended focus and documented work; they do not imply that every planned feature, integration, or production deployment is complete. Check each repository's README and source code for its current implementation status. The Online Food Ordering System was an academic team project, where my documented contribution was frontend UI work. The Cyber Security Operations Command Center is evolving; its broader SOC/SIEM/SOAR/GRC direction should not be read as a claim that every capability is implemented.
 
@@ -150,7 +170,7 @@ All **50 public project repositories** are presented together in one continuous 
 
 ## Complete Project Visual Gallery
 
-**50 project repositories. 50 project-specific visual previews.** The Developer Portfolio repository itself is intentionally excluded from this gallery. Each visual is selected or designed around the linked repository's documented scope. Existing application captures are identified as such; illustrative dashboards use synthetic data and are not presented as live production screenshots. For projects at an early foundation stage, the preview shows the implemented foundation and clearly separates roadmap modules.
+**70 project repositories. 50 project-specific visual previews.** The Developer Portfolio repository itself is intentionally excluded from this gallery. Each visual is selected or designed around the linked repository's documented scope. Existing application captures are identified as such; illustrative dashboards use synthetic data and are not presented as live production screenshots. For projects at an early foundation stage, the preview shows the implemented foundation and clearly separates roadmap modules.
 
 ---
 
@@ -753,6 +773,266 @@ All **50 public project repositories** are presented together in one continuous 
 <p><sub>Illustrative, project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
 
 ---
+
+
+---
+
+<h3>51 · AeroMaint — Aircraft Maintenance & MRO Operations</h3>
+
+<a href="https://github.com/matiur25580/AeroMaint"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-aeromaint.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-aeromaint.svg" alt="AeroMaint — Aircraft Maintenance & MRO Operations — illustrative project dashboard preview" width="900"></a>
+
+<p>Aviation maintenance workspace for aircraft and component registries, maintenance planning, inspections, work orders, parts traceability and auditable technician operations. Several milestones are on review branches; it is not certified aviation software.</p>
+
+<p><sub>Illustrative, project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+
+---
+
+<h3>52 · PortIQ — Port, Vessel & Container Operations</h3>
+
+<a href="https://github.com/matiur25580/PortIQ"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-portiq.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-portiq.svg" alt="PortIQ — Port, Vessel & Container Operations — illustrative project dashboard preview" width="900"></a>
+
+<p>Port and terminal operations platform coordinating vessel calls, berth planning, container-yard activity, cargo checkpoints, marine services and deterministic performance intelligence.</p>
+
+<p><sub>Illustrative, project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+
+---
+
+<h3>53 · SkillMatrix — Workforce Skills & Competency Intelligence</h3>
+
+<a href="https://github.com/matiur25580/SkillMatrix"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-skillmatrix.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-skillmatrix.svg" alt="SkillMatrix — Workforce Skills & Competency Intelligence — illustrative project dashboard preview" width="900"></a>
+
+<p>Workforce capability workspace for HR and learning teams to manage employee skills, proficiency profiles, assessment templates, evidence references and reviewer-scored competency assessments.</p>
+
+<p><sub>Illustrative, project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+
+---
+
+<h3>54 · GrantPilot — Grant Lifecycle & Funding Management</h3>
+
+<a href="https://github.com/matiur25580/GrantPilot"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-grantpilot.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-grantpilot.svg" alt="GrantPilot — Grant Lifecycle & Funding Management — illustrative project dashboard preview" width="900"></a>
+
+<p>Grant-management platform for foundations, universities and NGOs covering funding programs, applicant intake, review and evaluation, award decisions, agreements, reporting, disbursement controls and closeout.</p>
+
+<p><sub>Illustrative, project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+
+---
+
+<h3>55 · WaterWise — Water Utility & Infrastructure Operations</h3>
+
+<a href="https://github.com/matiur25580/WaterWise"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-waterwise.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-waterwise.svg" alt="WaterWise — Water Utility & Infrastructure Operations — illustrative project dashboard preview" width="900"></a>
+
+<p>Water-utility operations workspace for municipal providers and districts, covering infrastructure and service-zone registries, field maintenance, water-quality sampling, meter consumption, leak response and water-loss intelligence.</p>
+
+<p><sub>Illustrative, project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+
+---
+
+<h3>56 · ColdChainX — Temperature-Controlled Logistics</h3>
+
+<a href="https://github.com/matiur25580/ColdChainX"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-coldchainx.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-coldchainx.svg" alt="ColdChainX — Temperature-Controlled Logistics — illustrative project dashboard preview" width="900"></a>
+
+<p>Cold-chain traceability platform for pharmaceutical and food logistics, coordinating facilities, product lots, shipments, custody events, temperature excursions, quality incidents and recall workflows.</p>
+
+<p><sub>Illustrative, project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+
+---
+
+<h3>57 · LegalMatter — Legal Operations & Matter Management</h3>
+
+<a href="https://github.com/matiur25580/LegalMatter"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-legalmatter.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-legalmatter.svg" alt="LegalMatter — Legal Operations & Matter Management — illustrative project dashboard preview" width="900"></a>
+
+<p>Legal operations workspace for law firms and in-house teams, with matter-level confidentiality, ethical walls, privileged document metadata, conflict clearance, docket deadlines, legal holds and discovery workflows.</p>
+
+<p><sub>Illustrative, project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+
+---
+
+<h3>58 · LabNexus — Laboratory & Research Operations</h3>
+
+<a href="https://github.com/matiur25580/LabNexus"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-labnexus.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-labnexus.svg" alt="LabNexus — Laboratory & Research Operations — illustrative project dashboard preview" width="900"></a>
+
+<p>Laboratory operations platform for clinical, academic and industrial labs, covering sample accessioning and custody, controlled methods, test orders, result review, equipment, calibration, quality control and inventory.</p>
+
+<p><sub>Illustrative, project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+
+---
+
+<h3>59 · ModelGuard — AI Model Governance & Lifecycle</h3>
+
+<a href="https://github.com/matiur25580/ModelGuard"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-modelguard.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-modelguard.svg" alt="ModelGuard — AI Model Governance & Lifecycle — illustrative project dashboard preview" width="900"></a>
+
+<p>AI governance workspace for model inventory and version lineage, evaluation evidence, independent risk assessment, release-readiness gates, drift observations and incident corrective actions.</p>
+
+<p><sub>Illustrative, project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+
+---
+
+<h3>60 · CampusOS — University Administration & Student Lifecycle</h3>
+
+<a href="https://github.com/matiur25580/CampusOS"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-campusos.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-campusos.svg" alt="CampusOS — University Administration & Student Lifecycle — illustrative project dashboard preview" width="900"></a>
+
+<p>Multi-campus administration platform spanning student records and enrollment, academic programs, course registration, waitlists, timetable and room scheduling, attendance, examinations, fees, faculty and student services.</p>
+
+<p><sub>Illustrative, project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+
+---
+
+<h3>61 · TelcoPulse — Telecom Network Operations & Service Assurance</h3>
+
+<a href="https://github.com/matiur25580/TelcoPulse"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-telcopulse.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-telcopulse.svg" alt="TelcoPulse — Telecom Network Operations & Service Assurance — illustrative project dashboard preview" width="900"></a>
+
+<p>Telecom operations workspace combining network-asset inventory, incident response, severity-based SLA targets, field work coordination and deterministic service-assurance visibility.</p>
+
+<p><sub>Illustrative, project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+
+---
+
+<h3>62 · MineOps — Mining Operations & Industrial Safety</h3>
+
+<a href="https://github.com/matiur25580/MineOps"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-mineops.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-mineops.svg" alt="MineOps — Mining Operations & Industrial Safety — illustrative project dashboard preview" width="900"></a>
+
+<p>Mining operations platform for site readiness, heavy-equipment reliability, workforce shifts, safety inspections, hazard response, preventive maintenance, material movement and environmental assurance.</p>
+
+<p><sub>Illustrative, project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+
+---
+
+<h3>63 · VenueFlow — Venue & Event Operations</h3>
+
+<a href="https://github.com/matiur25580/VenueFlow"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-venueflow.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-venueflow.svg" alt="VenueFlow — Venue & Event Operations — illustrative project dashboard preview" width="900"></a>
+
+<p>Multi-site venue and event operations platform for venue/space capacity, event schedules, supplier qualification, service assignments, crew delivery, asset maintenance and readiness governance.</p>
+
+<p><sub>Illustrative, project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+
+---
+
+<h3>64 · FranchiseIQ — Franchise Operations & Performance Intelligence</h3>
+
+<a href="https://github.com/matiur25580/FranchiseIQ"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-franchiseiq.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-franchiseiq.svg" alt="FranchiseIQ — Franchise Operations & Performance Intelligence — illustrative project dashboard preview" width="900"></a>
+
+<p>Franchise network workspace for headquarters and operators, with franchisee/location onboarding, agreement and royalty schedules, financial-period reconciliation, workforce shifts, inventory, procurement and performance intelligence.</p>
+
+<p><sub>Illustrative, project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+
+---
+
+<h3>65 · RailSync — Railway Operations & Passenger Service Coordination</h3>
+
+<a href="https://github.com/matiur25580/RailSync"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-railsync.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-railsync.svg" alt="RailSync — Railway Operations & Passenger Service Coordination — illustrative project dashboard preview" width="900"></a>
+
+<p>Railway operations platform coordinating stations, routes, train services, platform reservations, crew and rolling-stock assignments, incidents, recovery actions, passenger advisories and infrastructure possessions.</p>
+
+<p><sub>Illustrative, project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+
+---
+
+<h3>66 · FoodShield — Food Safety, Quality & Recall Management</h3>
+
+<a href="https://github.com/matiur25580/FoodShield"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-foodshield.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-foodshield.svg" alt="FoodShield — Food Safety, Quality & Recall Management — illustrative project dashboard preview" width="900"></a>
+
+<p>Food-safety operations platform for manufacturers and distributors, covering supplier assurance, facility controls, HACCP execution, corrective actions, recall intelligence, internal audits, sanitation and allergen verification.</p>
+
+<p><sub>Illustrative, project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+
+---
+
+<h3>67 · IPVault — Intellectual Property & Digital Licensing</h3>
+
+<a href="https://github.com/matiur25580/IPVault"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-ipvault.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-ipvault.svg" alt="IPVault — Intellectual Property & Digital Licensing — illustrative project dashboard preview" width="900"></a>
+
+<p>Intellectual-property portfolio workspace for corporate legal teams and innovation leaders, managing patents, trademarks, copyrights, licensing, renewals, infringement matters, prosecution deadlines and invention disclosures.</p>
+
+<p><sub>Illustrative, project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+
+---
+
+<h3>68 · AutoRecall — Automotive Warranty & Recall Operations</h3>
+
+<a href="https://github.com/matiur25580/AutoRecall"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-autorecall.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-autorecall.svg" alt="AutoRecall — Automotive Warranty & Recall Operations — illustrative project dashboard preview" width="900"></a>
+
+<p>Automotive after-sales platform for vehicle manufacturers and service networks, coordinating VIN registries, recall campaigns, warranty claims, repair orders, parts traceability and supplier corrective actions.</p>
+
+<p><sub>Illustrative, project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+
+---
+
+<h3>69 · FieldForce — Field Workforce & Service Operations</h3>
+
+<a href="https://github.com/matiur25580/FieldForce"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-fieldforce.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-fieldforce.svg" alt="FieldForce — Field Workforce & Service Operations — illustrative project dashboard preview" width="900"></a>
+
+<p>Field-service operations workspace coordinating technicians, territories, customer requests, work orders, dispatch, parts inventory, equipment maintenance, inspections, SLA escalations and approved service closeout.</p>
+
+<p><sub>Illustrative, project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+
+---
+
+<h3>70 · WildlifeOS — Conservation & Biodiversity Intelligence</h3>
+
+<a href="https://github.com/matiur25580/WildlifeOS"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-wildlifeos.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/dashboard-wildlifeos.svg" alt="WildlifeOS — Conservation & Biodiversity Intelligence — illustrative project dashboard preview" width="900"></a>
+
+<p>Conservation operations workspace for protected areas, species and habitats, field observations, ranger patrols, environmental incidents, restoration projects and wildlife rescue-to-release case management.</p>
+
+<p><sub>Illustrative, project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
 
 ## Technology Stack
 
