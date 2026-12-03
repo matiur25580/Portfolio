@@ -89,7 +89,9 @@ test("section navigation normalizes case and contact form fields have explicit l
   }
   assert.match(contact, /aria-live="polite"/);
   assert.match(contact, /JSON\.stringify\(\{name:form\.name,email:form\.email,msg:form\.subject\+': '\+form\.msg\}\)/, "Preserve the existing contact submission payload");
-  assert.match(contact, /70 public projects/);
+  const profile = await read("../src/data/profile.js");
+  assert.match(contact, /\{profile\.projectsCount\}\s*public projects/);
+  assert.match(profile, /projectsCount:\s*70/);
 });
 
 test("keyboard navigation, mobile admin separation and project discovery stay accessible", async () => {
