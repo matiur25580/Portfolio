@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { profile } from '../data/profile';
 const API="https://developer-portfolio-9c5f.onrender.com/api/contact";
 export default function Contact(){
   const [form,setForm]=useState({name:'',email:'',msg:'',subject:''});
@@ -46,7 +47,7 @@ export default function Contact(){
           <img src="/social-github.svg" className="w-12 h-12 mx-auto mb-3" alt="GitHub"/>
           <h3 className="font-bold text-sm">GitHub</h3>
           <p className="text-xs text-green-400 mt-1">github.com/matiur25580</p>
-          <p className="text-[10px] text-gray-600 mt-1">50 public projects</p>
+          <p className="text-[10px] text-gray-600 mt-1">{profile.projectsCount} public projects</p>
         </a>
         <a href="https://www.linkedin.com/in/matiur-rahaman-3a6086233" className="block min-w-0 rounded-2xl border border-gray-800 bg-[#111] p-4 text-center transition hover:border-green-500 sm:p-6">
           <svg fill="#0A66C2" className="w-12 h-12 mx-auto mb-3" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>LinkedIn</title><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
