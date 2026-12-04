@@ -104,20 +104,15 @@ export default function Resume() {
       desc: 'Responsive React portfolio showcasing selected projects, technical skills, visual previews and contact information.',
       tech: 'React · Vite · JavaScript · Tailwind CSS · Vercel',
       repo: 'https://github.com/matiur25580/Developer-Portfolio',
+      liveDemo: 'https://developer-portfolio-client.vercel.app',
       featured: true,
     },
     {
-      name: 'FleetCommand — Logistics & Supply Chain',
-      desc: 'Enterprise logistics and supply-chain command center for fleet, trip, warehouse and operational workflows.',
-      tech: 'React · Node.js · Express · MongoDB · Socket.IO',
-      repo: 'https://github.com/matiur25580/Enterprise-AI-Powered-Logistics-Fleet-Supply-Chain-Command-Center',
-      featured: true,
-    },
-    {
-      name: 'CityCare Hospital Management',
-      desc: 'Full-stack hospital management platform for patient care, appointments and hospital operations.',
-      tech: 'MERN · JWT · OTP',
-      repo: 'https://github.com/matiur25580/hospital-management-system',
+      name: 'HireFlow — ATS Recruitment System',
+      desc: 'AI-assisted applicant tracking platform for candidate profiles, private resumes, job discovery, applications, recruiter vacancy management, applicant review and advisory resume-to-job matching.',
+      tech: 'React · TypeScript · Node.js · Express · MongoDB · Gemini',
+      repo: 'https://github.com/matiur25580/ats-recruitment',
+      liveDemo: 'https://ats-recruitment-system-nu.vercel.app',
       featured: true,
     },
   ];
@@ -169,7 +164,10 @@ export default function Resume() {
                   <div className="mt-3 flex flex-wrap gap-1.5">
                     {(Array.isArray(project.tech) ? project.tech : String(project.tech || '').split(' · ').filter(Boolean)).map((technology) => <span key={technology} className="rounded-md border border-gray-800 bg-black/40 px-2 py-1 text-[10px] text-gray-300">{technology}</span>)}
                   </div>
-                  <a href={project.repo} target="_blank" rel="noreferrer" className="mt-3 inline-flex text-[11px] font-bold text-green-400 hover:text-green-300">GitHub Repository ↗</a>
+                  <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2">
+                    <a href={project.liveDemo} target="_blank" rel="noreferrer" className="inline-flex text-[11px] font-bold text-green-400 hover:text-green-300">Live Demo ↗</a>
+                    <a href={project.repo} target="_blank" rel="noreferrer" className="inline-flex text-[11px] font-bold text-green-400 hover:text-green-300">GitHub Repository ↗</a>
+                  </div>
                 </div>
               </div>
             </article>
