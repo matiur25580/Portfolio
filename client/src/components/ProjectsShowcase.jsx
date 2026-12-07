@@ -175,6 +175,18 @@ const projects = [
   { slug:"pricingos", title:"PricingOS — B2B Pricing & Quotation Governance", category:"FinTech", summary:"B2B pricing and quotation governance for product catalogs, price books, versioned quotes, discount approvals and pricing intelligence.", stack:["See repository README for verified technology details"], repo:"PricingOS", icon:"◈", gallery:[] }
 ];
 
+// Keep the public catalogue strictly one card per GitHub repository.
+// The portfolio itself is shown first and is excluded from the 100-repository count.
+const externalProjects = [...new Map(
+  projects.filter(project => !project.isPortfolio)
+    .map(project => [project.repo.trim().toLowerCase(), project])
+).values()];
+const showcaseProjects = [
+  projects.find(project => project.isPortfolio),
+  ...externalProjects
+].filter(Boolean);
+const projectRepositoryCount = externalProjects.length;
+
 // Build 12-screen carousels from a real project cover plus domain-specific concept views.
 // Generated views use synthetic data and are never presented as live application captures.
 const escapeSvgText = value => String(value).replace(/[&<>"']/g, char => ({
@@ -309,7 +321,7 @@ function ProjectCard({ project, number, onExplore }) {
         </> : <div role="img" aria-label={`${project.title} preview unavailable`} className="flex h-full flex-col items-center justify-center gap-3 bg-gradient-to-br from-[#101b2d] via-[#111827] to-[#1d1640] p-6 text-center sm:p-8"><span className="grid h-16 w-16 place-items-center rounded-3xl border border-cyan-300/30 bg-cyan-300/10 text-4xl text-cyan-200 sm:h-20 sm:w-20">{project.icon}</span><p className="max-w-full break-words text-sm font-bold text-slate-200">{project.title}</p><p className="text-xs text-slate-400">{imageFailed ? "Preview could not load · View repository for the current implementation" : "Project preview not yet added · View repository for current implementation"}</p></div>}
         <span className="absolute left-3 top-3 rounded-full border border-white/15 bg-black/70 px-3 py-1 text-[10px] font-semibold uppercase tracking-wider text-cyan-100">{project.category}</span>
         <span className="absolute bottom-3 left-3 rounded-full border border-white/15 bg-black/75 px-2 py-1 text-[10px] font-bold text-white">{imageIndex + 1} / {total}</span>
-        <span className="pointer-events-none absolute right-3 top-3 text-[10px] font-bold tracking-widest text-white/70">{project.isPortfolio ? "PORTFOLIO" : String(number).padStart(2, "0")} / {projects.filter(item => !item.isPortfolio).length}</span>
+        <span className="pointer-events-none absolute right-3 top-3 text-[10px] font-bold tracking-widest text-white/70">{project.isPortfolio ? "PORTFOLIO" : String(number).padStart(2, "0")} / {projectRepositoryCount}</span>
         {total > 1 && <><div className="absolute bottom-3 right-3 z-10 flex items-center gap-2">
           <button type="button" onClick={previous} aria-label={`Previous image for ${project.title}`} className="grid h-10 w-10 place-items-center rounded-full border border-white/30 bg-black/75 text-xl text-white shadow-lg transition hover:bg-cyan-300 hover:text-slate-950">←</button>
           <button type="button" onClick={next} aria-label={`Next image for ${project.title}`} title="Next project image" className="grid h-10 w-10 place-items-center rounded-full border border-white/30 bg-black/75 text-xl text-white shadow-lg transition hover:scale-105 hover:bg-cyan-300 hover:text-slate-950">→</button>
@@ -363,10 +375,10 @@ export default function ProjectsShowcase(){
   // README deep links should open the matching project details, not only filter the grid.
   useEffect(()=>{
     if(!focusedRepo){ setSelected(null); return; }
-    const project=projects.find(item=>item.slug===focusedRepo);
+    const project=showcaseProjects.find(item=>item.slug===focusedRepo);
     setSelected(project || null);
   },[focusedRepo]);
-  const visible=useMemo(()=>projects.filter(p=>{
+  const visible=useMemo(()=>showcaseProjects.filter(p=>{
     if(focusedRepo && p.slug!==focusedRepo) return false;
     const matchesCategory=active==="All" || (active==="Featured" ? p.featured : p.category===active);
     const q=query.trim().toLowerCase();
@@ -379,10 +391,10 @@ export default function ProjectsShowcase(){
         <div>
           <p className="mb-3 text-xs font-bold tracking-[.32em] text-cyan-400">SELECTED WORK / 2026</p>
           <h1 className="text-3xl font-black tracking-tight sm:text-5xl">Projects that solve <span className="bg-gradient-to-r from-cyan-300 to-violet-400 bg-clip-text text-transparent">real problems.</span></h1>
-          <p className="mt-4 max-w-2xl text-sm leading-6 text-slate-400">A collection of {projects.filter(item => !item.isPortfolio).length} project repositories, with this portfolio website featured first. Explore full-stack applications, enterprise workflows and AI-assisted products, then open each source repository for implementation details.</p>
+          <p className="mt-4 max-w-2xl text-sm leading-6 text-slate-400">A collection of {projectRepositoryCount} project repositories, with this portfolio website featured first. Explore full-stack applications, enterprise workflows and AI-assisted products, then open each source repository for implementation details.</p>
         </div>
         <div className="rounded-2xl border border-white/10 bg-white/[.04] px-5 py-4">
-          <p className="text-3xl font-black text-cyan-300">{projects.filter(item => !item.isPortfolio).length}</p><p className="text-xs text-slate-400">Project repositories</p>
+          <p className="text-3xl font-black text-cyan-300">{projectRepositoryCount}</p><p className="text-xs text-slate-400">Project repositories</p>
         </div>
       </div>
       <div className="mb-6 flex flex-col gap-4">
@@ -395,10 +407,10 @@ export default function ProjectsShowcase(){
           {filters.map(f=><button key={f} type="button" aria-pressed={active===f} onClick={()=>setActive(f)} className={`shrink-0 rounded-full border px-4 py-2 text-xs font-semibold transition ${active===f?"border-cyan-300 bg-cyan-300 text-slate-950":"border-white/10 bg-white/[.04] text-slate-400 hover:border-cyan-300/50 hover:text-white"}`}>{f}</button>)}
         </div>
       </div>
-      <div aria-live="polite" className="mb-4 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-500"><span>{focusedRepo ? "Viewing one selected project" : `${visible.filter(item => !item.isPortfolio).length} of ${projects.filter(item => !item.isPortfolio).length} projects · portfolio featured first`}</span>{focusedRepo ? <button type="button" onClick={()=>{setFocusedRepo("");window.location.hash="Projects";}} className="rounded-full border border-cyan-300/30 px-4 py-2 font-bold text-cyan-200 hover:bg-cyan-300/10">← Show all {projects.filter(item => !item.isPortfolio).length} projects</button> : <span>Source code available on GitHub ↗</span>}</div>
+      <div aria-live="polite" className="mb-4 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-500"><span>{focusedRepo ? "Viewing one selected project" : `${visible.filter(item => !item.isPortfolio).length} of ${projectRepositoryCount} projects · portfolio featured first`}</span>{focusedRepo ? <button type="button" onClick={()=>{setFocusedRepo("");window.location.hash="Projects";}} className="rounded-full border border-cyan-300/30 px-4 py-2 font-bold text-cyan-200 hover:bg-cyan-300/10">← Show all {projectRepositoryCount} projects</button> : <span>Source code available on GitHub ↗</span>}</div>
       {visible.length===0 ? <div className="rounded-2xl border border-white/10 bg-white/[.03] p-10 text-center text-slate-400">No projects match that search. Try another keyword or category.</div> :
       <div className="grid grid-cols-1 items-stretch gap-6 md:grid-cols-2 xl:gap-8">
-        {visible.map(project => <ProjectCard key={project.repo} project={project} number={project.isPortfolio ? "PORTFOLIO" : projects.filter(item => !item.isPortfolio).indexOf(project) + 1} onExplore={setSelected} />)}
+        {visible.map(project => <ProjectCard key={project.repo} project={project} number={project.isPortfolio ? "PORTFOLIO" : externalProjects.indexOf(project) + 1} onExplore={setSelected} />)}
       </div>}
     </div>
     {selected && <div role="presentation" className="fixed inset-0 z-[100] flex items-center justify-center bg-black/80 p-3 backdrop-blur-sm sm:p-4" onMouseDown={event=>{if(event.target===event.currentTarget)setSelected(null);}}>
