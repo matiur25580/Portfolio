@@ -274,14 +274,18 @@ function createDashboardPreview(project, screenIndex) {
 }
 
 projects.forEach(project => {
-  const cover=project.image||project.gallery?.[0];
-  // BuildSphere keeps its 12 verified project-owned screen captures.
-  // Every other project gets its own cover plus 11 tailored dashboard concept views.
-  // These are clearly labelled illustrative previews with synthetic data, not claimed live screenshots.
-  const gallery=project.slug==="buildsphere" ? [...project.gallery] : (cover?[cover]:[]);
-  if (cover && project.slug!=="buildsphere") {
+  // BuildSphere keeps its 12 project-owned screen captures. Every other project
+  // receives a project-specific cover (when supplied) or a generated dashboard
+  // preview, followed by tailored concept views until its gallery has 12 screens.
+  // Generated views are labelled illustrative and use synthetic data.
+  const hasProjectOwnedGallery=project.slug==="buildsphere";
+  const cover=project.image||project.gallery?.[0]||createDashboardPreview(project,0);
+  const gallery=hasProjectOwnedGallery ? [...project.gallery] : [cover];
+
+  if (!hasProjectOwnedGallery) {
     while(gallery.length<12) gallery.push(createDashboardPreview(project,gallery.length));
   }
+
   project.gallery=gallery.slice(0,12);
 });
 const filters = ["All","Featured","AI & Automation","Enterprise","FinTech","E-commerce","Healthcare","Developer Tools","Cybersecurity"];
