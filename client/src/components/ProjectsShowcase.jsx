@@ -291,16 +291,16 @@ const verifiedTechnologyStacks = {
   origingrid: ["React 19", "TypeScript", "Vite 6", "Node.js 22", "Express 5", "MongoDB 7", "Mongoose 8", "Zod", "bcryptjs", "JWT", "Helmet", "Vitest"],
   forgeos: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express 5", "MongoDB 7", "Mongoose 8", "Zod", "bcryptjs", "JWT", "Vitest", "Docker", "ESLint"],
   lumentreasury: ["React 18", "TypeScript", "Vite", "Node.js 20.11", "Express 4", "MongoDB", "Mongoose 8", "Redis 7", "Zod", "bcryptjs", "JWT", "csv-parse", "Multer", "Docker Compose"]
-  nexora: ["React 19", "TypeScript", "Vite 6", "Node.js 22", "Express 5", "MongoDB 7", "Mongoose 8"],
-  voltsphere: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
-  tradeweave: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express 5", "MongoDB 8", "Mongoose", "Zod", "Docker"],
-  hangariq: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  stagepilot: ["React 18", "TypeScript", "Vite 6", "Node.js", "Express 4", "MongoDB 7", "Mongoose 8"],
-  "skyport-atlas": ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  "reloop-nexus": ["React 18", "TypeScript", "Vite 6", "Node.js", "Express 4", "MongoDB 7", "Mongoose 8"],
-  reliefgrid: ["React", "TypeScript", "Vite", "Lucide", "Recharts", "Node.js", "Express", "MongoDB", "Mongoose", "Redis"],
-  aeromaint: ["React", "TypeScript", "Vite", "Node.js", "Express 5", "MongoDB", "Mongoose"],
-  portiq: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express 5", "MongoDB", "Mongoose", "Zod", "Helmet"],
+  nexora: ["React 19", "TypeScript", "Vite 6", "Node.js 22", "Express 5", "MongoDB 7", "Mongoose 8", "Zod", "JOSE", "Pino", "Vitest", "Supertest", "Docker"],
+  voltsphere: ["React 18", "TypeScript", "Vite 6", "Node.js 22", "Express 4", "MongoDB 7", "Mongoose 8", "Vitest", "Supertest"],
+  tradeweave: ["React 19", "TypeScript", "Vite 7", "Node.js 22", "Express 5", "MongoDB 8", "Mongoose 8", "Zod 4", "ESLint 9", "Prettier 3", "Vitest 5", "Docker"],
+  hangariq: ["React 18", "TypeScript", "Vite 6", "Node.js 20", "Express 4", "MongoDB 7", "Mongoose 8", "Zod 3", "bcryptjs", "JWT", "Vitest", "Supertest", "Docker"],
+  stagepilot: ["React 18", "TypeScript", "Vite 6", "Lucide React", "Node.js 22", "Express 4", "MongoDB 7", "Mongoose 8", "Zod", "bcryptjs", "JWT", "ESLint 9", "Prettier 3", "Docker"],
+  "skyport-atlas": ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Mongoose", "SSE"],
+  "reloop-nexus": ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
+  reliefgrid: ["React", "TypeScript", "Vite", "Lucide", "Recharts", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "bcryptjs", "jsonwebtoken", "Pino", "Vitest", "Supertest", "Docker"],
+  aeromaint: ["React", "TypeScript", "Vite", "Node.js", "Express 5", "MongoDB", "Mongoose", "Zod", "scrypt", "JWT", "Vitest", "Supertest", "Docker Compose"],
+  portiq: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express 5", "MongoDB", "Mongoose", "Zod", "Helmet", "Vitest", "Supertest", "Docker Compose"]
   skillmatrix: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
   grantpilot: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
   waterwise: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
@@ -421,6 +421,16 @@ const verifiedProjectFeatures = {
     "Manual cash-position snapshots with currency-aware financial records.",
     "Tenant membership, role-based access, and append-only audit events."
   ]
+  nexora: ["Customer-success workspace foundation for account portfolio and retention operations.","React 19 and Express 5 TypeScript application architecture.","Validated API contracts and tenant authorization foundation.","Automated typecheck, test, build, and CodeQL workflows."],
+  voltsphere: ["Enterprise energy-operations product foundation and organization access.","React-based operational dashboard with charting and interface components.","Organization membership and server-side tenant authorization foundation.","Append-only organization audit-event direction and tenant-boundary safeguards."],
+  tradeweave: ["Trade operations product foundation for import/export and supplier workflows.","TypeScript monorepo with React 19, Express 5, and MongoDB 8.","Zod request validation and automated quality tooling.","Supplier, shipment, and customs evidence workflows are roadmap capabilities unless merged into main."],
+  hangariq: ["Aircraft maintenance product foundation for aviation engineering teams.","Enterprise identity, organization membership, and tenant-aware access foundation.","Tenant-scoped aircraft registry work is proposed in open draft PR #2, not main.","Maintenance work orders, inspections, and reliability analytics remain future milestones."],
+  stagepilot: ["Tenant-scoped venue and facility registry for event operations.","Organization membership, role-aware access, and audit events.","Venue and facility create, read, update, list, and deactivate workflows.","Run-of-show, equipment, workforce, and attendee operations remain roadmap areas."],
+  "skyport-atlas": ["Tenant-scoped airline and airport operations workspace.","Flight operations, bookings, ticketing, and baggage lifecycle records.","Ground turnarounds, task readiness, gates, and airport resource workflows.","Disruption cases, operational summaries, and persisted notifications with authenticated SSE."],
+  "reloop-nexus": ["Tenant-scoped supplier and facility registry.","Material catalog and component records with supplier relationships.","Tenant-local unique codes, cross-tenant reference validation, and soft archival.","Digital product passport, genealogy, and later lifecycle capabilities remain in open stacked PRs, not main."],
+  reliefgrid: ["Enterprise identity and organization membership for humanitarian operations.","Tenant-aware role permissions and organization administration.","M1–M3 foundation capabilities on main; later incident and response milestones are not yet integrated into main.","Designed to support NGO and emergency-management coordination without presenting synthetic metrics as live intelligence."],
+  aeromaint: ["Aircraft fleet registry with tenant-unique tail and serial identifiers.","Maintenance program and work-order lifecycle operations.","Technician task execution, review submission, and inventory movement history.","Tenant-scoped maintenance history and repeat-work summaries."],
+  portiq: ["Tenant-scoped port, terminal, berth, and vessel directory.","Vessel-call lifecycle, berth-window scheduling, and yard-slot capacity controls.","Container gate movements, cargo manifests, custody checkpoints, and inspections.","Marine-service coordination and deterministic port-performance scorecards."]
 };
 
 const deriveProjectHighlights = project => {
