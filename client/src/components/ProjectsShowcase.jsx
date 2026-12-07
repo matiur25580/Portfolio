@@ -349,8 +349,8 @@ const deriveProjectHighlights = project => {
   if (Array.isArray(project.features) && project.features.length) return project.features;
   const parts = project.summary
     .replace(/[.!?]+$/, "")
-    .split(/,\\s*|;\\s*|\\s+and\\s+/i)
-    .map(part => part.trim().replace(/^[—–-]\\s*/, ""))
+    .split(/,\s*|;\s*|\s+and\s+/i)
+    .map(part => part.trim().replace(/^[—–-]\s*/, ""))
     .filter(part => part.length > 10);
   return (parts.length ? parts : [project.summary]).slice(0, 5).map(part => part.charAt(0).toUpperCase() + part.slice(1));
 };
@@ -358,7 +358,7 @@ const deriveProjectHighlights = project => {
 projects.forEach(project => {
   // Replace the former README placeholder with technologies documented by each
   // repository. Keep an explicit per-project stack where one already exists.
-  if (!project.stack?.length || project.stack[0] === "See repository README for verified technology details") {
+  if (!project.stack?.length || project.stack[0]?.startsWith("See repository README")) {
     project.stack = verifiedTechnologyStacks[project.slug] || [...defaultVerifiedTechnologyStack];
   }
   if (!project.features?.length) project.features = deriveProjectHighlights(project);
