@@ -275,11 +275,13 @@ function createDashboardPreview(project, screenIndex) {
 
 projects.forEach(project => {
   const cover=project.image||project.gallery?.[0];
-  // BuildSphere already has a verified set of 12 project-owned screen captures.
-  // Keep those real screens; use the cover plus tailored concept views elsewhere.
+  // BuildSphere keeps its 12 verified project-owned screen captures.
+  // Every other project gets its own cover plus 11 tailored dashboard concept views.
+  // These are clearly labelled illustrative previews with synthetic data, not claimed live screenshots.
   const gallery=project.slug==="buildsphere" ? [...project.gallery] : (cover?[cover]:[]);
-  // Preserve explicit galleries. Avoid manufacturing unverified screenshots for projects without a cover.
-  if (cover && project.slug!=="buildsphere") while(gallery.length<3) gallery.push(createDashboardPreview(project,gallery.length));
+  if (cover && project.slug!=="buildsphere") {
+    while(gallery.length<12) gallery.push(createDashboardPreview(project,gallery.length));
+  }
   project.gallery=gallery.slice(0,12);
 });
 const filters = ["All","Featured","AI & Automation","Enterprise","FinTech","E-commerce","Healthcare","Developer Tools","Cybersecurity"];
