@@ -19,14 +19,14 @@
 - [Portfolio at a Glance](#portfolio-at-a-glance)
 - [Featured Project Snapshot](#featured-project-snapshot)
 - [Interview-ready project order](#interview-ready-project-order)
-- [Complete List — All 70 Projects](#all-70-projects)
+- [Complete List — All 100 Projects](#all-70-projects)
 - [Complete Project Visual Gallery](#complete-project-visual-gallery)
 - [Technology Stack](#technology-stack)
 - [Education](#education)
 - [Run Locally](#run-this-portfolio-locally)
 - [Connect](#connect)
 
-> **Portfolio focus:** full-stack engineering, secure application workflows, responsive product interfaces, API development and AI-assisted features. The project directory intentionally preserves all **70 project repositories**; each repository remains the source of truth for its implementation status.
+> **Portfolio focus:** full-stack engineering, secure application workflows, responsive product interfaces, API development and AI-assisted features. The project directory intentionally preserves all **100 project repositories**; each repository remains the source of truth for its implementation status.
 
 ## Screenshots
 
@@ -87,9 +87,9 @@ A quick look at selected projects across the portfolio. The complete, unified di
 | [Cyber Security Operations Command Center](https://github.com/matiur25580/Cyber-Security) | Cybersecurity | React, Vite, TypeScript, Node.js, Express, MongoDB |
 | [PulseOps — Enterprise Developer Platform](https://github.com/matiur25580/PulseOps) | DevOps · SRE · FinOps | Next.js, React, TypeScript, NestJS, PostgreSQL, Prisma, Docker |
 
-## All 70 Projects
+## All 100 Projects
 
-All **70 public project repositories** are presented together in one continuous directory. The numbering runs from **01 to 70**—there are no separate “original” and “latest” project lists. This portfolio website is the showcase for the collection and is not counted among the 70 repositories.
+All **100 public project repositories** are presented together in one continuous directory. The numbering runs from **01 to 100**—there are no separate “original” and “latest” project lists. This portfolio website is the showcase for the collection and is not counted among the 70 repositories.
 
 | # | Project | Overview | Repository |
 |---:|---|---|---|
@@ -97,7 +97,7 @@ All **70 public project repositories** are presented together in one continuous 
 | 02 | **FinSight — Cloud FinOps Intelligence** | Cloud cost visibility, resource insights and optimization workflows. | [Source](https://github.com/matiur25580/finsight) |
 | 03 | **PrivaOps — Privacy & Data Lifecycle** | Privacy request operations, verification and data lifecycle controls. | [Source](https://github.com/matiur25580/PrivaOps) |
 | 04 | **GridPulse — Energy Intelligence** | Energy telemetry, grid flexibility and operational intelligence. | [Source](https://github.com/matiur25580/GridPulse) |
-| 05 | **ForgeOps — Asset Lifecycle & Maintenance** | Asset lifecycle, maintenance planning and procurement workflows. | [Source](https://github.com/matiur25580/ForgeOps) |
+| 05 | **InfraVanta — Enterprise Asset Lifecycle & Operations Intelligence** | Asset lifecycle, maintenance, work execution and industrial operations intelligence. | [Source](https://github.com/matiur25580/InfraVanta) |
 | 06 | **FleetCommand — Logistics & Supply Chain** | Fleet, trips, warehouse and supply-chain operations. | [Source](https://github.com/matiur25580/Logistics-Fleet) |
 | 07 | **PulseOps — Enterprise Developer Platform** | Service ownership, observability, incident response, SRE and FinOps. | [Source](https://github.com/matiur25580/PulseOps) |
 | 08 | **CarbonLedger — ESG & Carbon Accounting** | Carbon accounting, emissions reporting and sustainability operations. | [Source](https://github.com/matiur25580/CarbonLedger) |
@@ -116,7 +116,7 @@ All **70 public project repositories** are presented together in one continuous 
 | 21 | **Draftline AI Writing Studio** | AI-assisted content generation and writing workflows. | [Source](https://github.com/matiur25580/ai-saas-generator) |
 | 22 | **Real-Time Chat & Collaboration Hub** | Authenticated chat, online presence and realtime messaging. | [Source](https://github.com/matiur25580/Chat-Collaboration) |
 | 23 | **Trello Clone** | Kanban-inspired boards and task organization. | [Source](https://github.com/matiur25580/Trello-Clone) |
-| 24 | **Online Food Ordering System** | Restaurant, menu and food-ordering academic team project. | [Source](https://github.com/matiur25580/Online-Food-Ordering-System-main) |
+| 24 | **FoodFusion — Online Food Ordering System** | Restaurant, menu and food-ordering academic team project. | [Source](https://github.com/matiur25580/FoodFusion) |
 | 25 | **VerityGrid — Data Trust & Reliability** | Multi-tenant data catalog, profiling, quality validation, lineage, freshness objectives, incidents and governance approvals. | [Source](https://github.com/matiur25580/VerityGrid) |
 | 26 | **ResilioX — Operational Resilience** | Service-centric business impact analysis, dependency mapping, operational risk, control assurance, continuity plans and incident response. | [Source](https://github.com/matiur25580/ResilioX) |
 | 27 | **AegisFlow — AI AgentOps Orchestration** | Agent and workflow lifecycle, evaluation quality gates, promotion evidence, cost intelligence, approvals and audit workspaces. | [Source](https://github.com/matiur25580/AegisFlow) |
@@ -168,9 +168,40 @@ All **70 public project repositories** are presented together in one continuous 
 
 ---
 
+| 71 | **WasteWise** | Industrial waste traceability, collection scheduling, transfer manifests and recovery/disposal outcome tracking. | [Source](https://github.com/matiur25580/WasteWise) |
+| 72 | **RightsHub** | Digital content rights and licensing: ownership, permitted uses, territories, agreement approvals, royalties and usage reporting. | [Source](https://github.com/matiur25580/RightsHub) |
+| 73 | **DonorBridge** | Nonprofit fundraising operations for supporter records, campaigns, contribution ledgers, consent-aware stewardship and audit history. | [Source](https://github.com/matiur25580/DonorBridge) |
+| 74 | **LeasePilot** | Commercial lease administration with property and counterparty registers, lease lifecycle, rent schedules, critical dates and portfolio reminders. | [Source](https://github.com/matiur25580/LeasePilot) |
+| 75 | **ProductPass** | Digital product passports connecting product identity, materials, provenance, repair events, ownership and circular lifecycle records. | [Source](https://github.com/matiur25580/ProductPass) |
+| 76 | **SiteSure** | Workplace safety and compliance workflows for hazards, risk assessments, work permits, inspections, incidents and corrective actions. | [Source](https://github.com/matiur25580/SiteSure) |
+| 77 | **ResearchOps** | Research collaboration for studies, versioned protocols, shared datasets, equipment bookings, knowledge records and governance decisions. | [Source](https://github.com/matiur25580/ResearchOps) |
+| 78 | **TrialFlow** | Clinical research study administration with tenant-scoped sites, protocol versions, pseudonymous visit planning and audit events. | [Source](https://github.com/matiur25580/TrialFlow) |
+| 79 | **FleetCharge** | Electric fleet charging operations for depots, chargers, vehicles, sessions, energy costs, maintenance and advisory demand response. | [Source](https://github.com/matiur25580/FleetCharge) |
+| 80 | **RevPilot** | Subscription revenue operations for plans, subscriptions, invoices, collections, renewals and currency-aware revenue reporting. | [Source](https://github.com/matiur25580/RevPilot) |
+| 81 | **AccessAble** | Accessibility governance for audits, WCAG findings, evidence references, remediation assignments, retesting and explainable posture reporting. | [Source](https://github.com/matiur25580/AccessAble) |
+| 82 | **BatteryTrace** | Battery lifecycle intelligence for identity, ownership custody, reported health, warranty, maintenance and end-of-life disposition. | [Source](https://github.com/matiur25580/BatteryTrace) |
+| 83 | **APICompass** | Enterprise API lifecycle workspace for catalog discovery, ownership, versioning, consumer access requests, entitlements and audit history. | [Source](https://github.com/matiur25580/APICompass) |
+| 84 | **CrowdSafe** | Event safety operations for venues, zones, planning assumptions, staff assignments, incident reports and procedure references. | [Source](https://github.com/matiur25580/CrowdSafe) |
+| 85 | **PolicyFlow** | Policy governance with controlled versions, ownership, sequential approvals, employee acknowledgements, review schedules and audit trails. | [Source](https://github.com/matiur25580/PolicyFlow) |
+| 86 | **AdMeasure** | Marketing intelligence for campaign planning, channel budgets, consent-aware conversion tracking, attribution and performance reporting. | [Source](https://github.com/matiur25580/AdMeasure) |
+| 87 | **QualityLoop** | Manufacturing quality management for inspection plans, non-conformances, supplier assessments and corrective/preventive actions. | [Source](https://github.com/matiur25580/QualityLoop) |
+| 88 | **ClientPulse** | B2B customer success operations for account health, onboarding, stakeholder engagement, success plans, renewals and explainable retention risk. | [Source](https://github.com/matiur25580/ClientPulse) |
+| 89 | **DataAtlas** | Enterprise data governance for catalog discovery, ownership, lineage, quality rules, access review and auditable governance decisions. | [Source](https://github.com/matiur25580/DataAtlas) |
+| 90 | **DataWatch** | Data observability for dataset freshness, schema drift, quality signals, volume anomalies, incidents and reliability reporting. | [Source](https://github.com/matiur25580/DataWatch) |
+| 91 | **SkillProof** | Digital credential and competency verification for issuer organizations, credential issuance, revocation and privacy-conscious public verification. | [Source](https://github.com/matiur25580/SkillProof) |
+| 92 | **TaxPilot** | Tax operations workspace foundation for organization tenancy, tax entity registers, audit trails and human-reviewed finance workflows. | [Source](https://github.com/matiur25580/TaxPilot) |
+| 93 | **VisitorOS** | Visitor and contractor access operations for site directories, pre-registration, host approval, reception check-in/out and auditable visit records. | [Source](https://github.com/matiur25580/VisitorOS) |
+| 94 | **TradeClear** | International trade compliance operations for trade parties, product master data, shipments, document references and human-reviewed compliance cases. | [Source](https://github.com/matiur25580/TradeClear) |
+| 95 | **AirQuality** | Smart-building environmental monitoring for facilities, sensor observations, threshold alerts, calibration and maintenance workflows. | [Source](https://github.com/matiur25580/AirQuality) |
+| 96 | **Boardwise** | Corporate board governance for meetings, agendas, director responsibilities, resolutions, voting, attendance and action follow-through. | [Source](https://github.com/matiur25580/Boardwise) |
+| 97 | **CloudLedger** | Cloud financial operations and FinOps accountability for cloud spend, budgets, allocation rules, anomaly cases, forecasts and savings review. | [Source](https://github.com/matiur25580/CloudLedger) |
+| 98 | **MedDevice** | Medical-device quality and post-market surveillance operations for device records, complaint triage, investigations, evidence and CAPA workflows. | [Source](https://github.com/matiur25580/MedDevice) |
+| 99 | **SpaceIQ — Workplace Intelligence** | Workplace operations for locations, floors, shared-space inventory, bookings, visitor flows and reservation-based demand intelligence. | [Source](https://github.com/matiur25580/SpaceIQ) |
+| 100 | **PricingOS** | B2B pricing and quotation governance for product catalogs, price books, versioned quotes, discount approvals and pricing intelligence. | [Source](https://github.com/matiur25580/PricingOS) |
+
 ## Complete Project Visual Gallery
 
-**70 project repositories. 70 project-specific visual previews.** The Developer Portfolio repository itself is intentionally excluded from this gallery. Each visual is selected or designed around the linked repository's documented scope. Existing application captures are identified as such; illustrative dashboards use synthetic data and are not presented as live production screenshots. For projects at an early foundation stage, the preview shows the implemented foundation and clearly separates roadmap modules.
+**100 project repositories. 100 project-specific visual previews.** The Developer Portfolio repository itself is intentionally excluded from this gallery. Each visual is selected or designed around the linked repository's documented scope. Existing application captures are identified as such; illustrative dashboards use synthetic data and are not presented as live production screenshots. For projects at an early foundation stage, the preview shows the implemented foundation and clearly separates roadmap modules.
 
 ---
 
@@ -406,7 +437,7 @@ All **70 public project repositories** are presented together in one continuous 
 
 <a href="https://github.com/matiur25580/ForgeOps"><strong>View repository</strong></a>
 
-<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-forgeops.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-forgeops.svg" alt="ForgeOps — Asset Lifecycle & Maintenance — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-infravanta.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-forgeops.svg" alt="ForgeOps — Asset Lifecycle & Maintenance — project-specific dashboard preview" width="900"></a>
 
 <p>Industrial · Operations · Asset lifecycle management, maintenance planning and procurement workflows. This is project cover artwork, not a dashboard screenshot.</p>
 
@@ -1033,6 +1064,366 @@ All **70 public project repositories** are presented together in one continuous 
 <p>Conservation operations workspace for protected areas, species and habitats, field observations, ranger patrols, environmental incidents, restoration projects and wildlife rescue-to-release case management.</p>
 
 <p><sub>Illustrative, project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+---
+
+<h3>71 · WasteWise</h3>
+
+<a href="https://github.com/matiur25580/WasteWise"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-wastewise.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-wastewise.svg" alt="WasteWise — illustrative project workspace preview" width="900"></a>
+
+<p>Industrial waste traceability, collection scheduling, transfer manifests and recovery/disposal outcome tracking.</p>
+
+<p><sub>Illustrative project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+---
+
+<h3>72 · RightsHub</h3>
+
+<a href="https://github.com/matiur25580/RightsHub"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-rightshub.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-rightshub.svg" alt="RightsHub — illustrative project workspace preview" width="900"></a>
+
+<p>Digital content rights and licensing: ownership, permitted uses, territories, agreement approvals, royalties and usage reporting.</p>
+
+<p><sub>Illustrative project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+---
+
+<h3>73 · DonorBridge</h3>
+
+<a href="https://github.com/matiur25580/DonorBridge"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-donorbridge.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-donorbridge.svg" alt="DonorBridge — illustrative project workspace preview" width="900"></a>
+
+<p>Nonprofit fundraising operations for supporter records, campaigns, contribution ledgers, consent-aware stewardship and audit history.</p>
+
+<p><sub>Illustrative project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+---
+
+<h3>74 · LeasePilot</h3>
+
+<a href="https://github.com/matiur25580/LeasePilot"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-leasepilot.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-leasepilot.svg" alt="LeasePilot — illustrative project workspace preview" width="900"></a>
+
+<p>Commercial lease administration with property and counterparty registers, lease lifecycle, rent schedules, critical dates and portfolio reminders.</p>
+
+<p><sub>Illustrative project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+---
+
+<h3>75 · ProductPass</h3>
+
+<a href="https://github.com/matiur25580/ProductPass"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-productpass.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-productpass.svg" alt="ProductPass — illustrative project workspace preview" width="900"></a>
+
+<p>Digital product passports connecting product identity, materials, provenance, repair events, ownership and circular lifecycle records.</p>
+
+<p><sub>Illustrative project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+---
+
+<h3>76 · SiteSure</h3>
+
+<a href="https://github.com/matiur25580/SiteSure"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-sitesure.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-sitesure.svg" alt="SiteSure — illustrative project workspace preview" width="900"></a>
+
+<p>Workplace safety and compliance workflows for hazards, risk assessments, work permits, inspections, incidents and corrective actions.</p>
+
+<p><sub>Illustrative project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+---
+
+<h3>77 · ResearchOps</h3>
+
+<a href="https://github.com/matiur25580/ResearchOps"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-researchops.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-researchops.svg" alt="ResearchOps — illustrative project workspace preview" width="900"></a>
+
+<p>Research collaboration for studies, versioned protocols, shared datasets, equipment bookings, knowledge records and governance decisions.</p>
+
+<p><sub>Illustrative project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+---
+
+<h3>78 · TrialFlow</h3>
+
+<a href="https://github.com/matiur25580/TrialFlow"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-trialflow.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-trialflow.svg" alt="TrialFlow — illustrative project workspace preview" width="900"></a>
+
+<p>Clinical research study administration with tenant-scoped sites, protocol versions, pseudonymous visit planning and audit events.</p>
+
+<p><sub>Illustrative project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+---
+
+<h3>79 · FleetCharge</h3>
+
+<a href="https://github.com/matiur25580/FleetCharge"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-fleetcharge.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-fleetcharge.svg" alt="FleetCharge — illustrative project workspace preview" width="900"></a>
+
+<p>Electric fleet charging operations for depots, chargers, vehicles, sessions, energy costs, maintenance and advisory demand response.</p>
+
+<p><sub>Illustrative project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+---
+
+<h3>80 · RevPilot</h3>
+
+<a href="https://github.com/matiur25580/RevPilot"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-revpilot.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-revpilot.svg" alt="RevPilot — illustrative project workspace preview" width="900"></a>
+
+<p>Subscription revenue operations for plans, subscriptions, invoices, collections, renewals and currency-aware revenue reporting.</p>
+
+<p><sub>Illustrative project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+---
+
+<h3>81 · AccessAble</h3>
+
+<a href="https://github.com/matiur25580/AccessAble"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-accessable.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-accessable.svg" alt="AccessAble — illustrative project workspace preview" width="900"></a>
+
+<p>Accessibility governance for audits, WCAG findings, evidence references, remediation assignments, retesting and explainable posture reporting.</p>
+
+<p><sub>Illustrative project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+---
+
+<h3>82 · BatteryTrace</h3>
+
+<a href="https://github.com/matiur25580/BatteryTrace"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-batterytrace.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-batterytrace.svg" alt="BatteryTrace — illustrative project workspace preview" width="900"></a>
+
+<p>Battery lifecycle intelligence for identity, ownership custody, reported health, warranty, maintenance and end-of-life disposition.</p>
+
+<p><sub>Illustrative project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+---
+
+<h3>83 · APICompass</h3>
+
+<a href="https://github.com/matiur25580/APICompass"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-apicompass.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-apicompass.svg" alt="APICompass — illustrative project workspace preview" width="900"></a>
+
+<p>Enterprise API lifecycle workspace for catalog discovery, ownership, versioning, consumer access requests, entitlements and audit history.</p>
+
+<p><sub>Illustrative project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+---
+
+<h3>84 · CrowdSafe</h3>
+
+<a href="https://github.com/matiur25580/CrowdSafe"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-crowdsafe.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-crowdsafe.svg" alt="CrowdSafe — illustrative project workspace preview" width="900"></a>
+
+<p>Event safety operations for venues, zones, planning assumptions, staff assignments, incident reports and procedure references.</p>
+
+<p><sub>Illustrative project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+---
+
+<h3>85 · PolicyFlow</h3>
+
+<a href="https://github.com/matiur25580/PolicyFlow"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-policyflow.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-policyflow.svg" alt="PolicyFlow — illustrative project workspace preview" width="900"></a>
+
+<p>Policy governance with controlled versions, ownership, sequential approvals, employee acknowledgements, review schedules and audit trails.</p>
+
+<p><sub>Illustrative project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+---
+
+<h3>86 · AdMeasure</h3>
+
+<a href="https://github.com/matiur25580/AdMeasure"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-admeasure.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-admeasure.svg" alt="AdMeasure — illustrative project workspace preview" width="900"></a>
+
+<p>Marketing intelligence for campaign planning, channel budgets, consent-aware conversion tracking, attribution and performance reporting.</p>
+
+<p><sub>Illustrative project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+---
+
+<h3>87 · QualityLoop</h3>
+
+<a href="https://github.com/matiur25580/QualityLoop"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-qualityloop.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-qualityloop.svg" alt="QualityLoop — illustrative project workspace preview" width="900"></a>
+
+<p>Manufacturing quality management for inspection plans, non-conformances, supplier assessments and corrective/preventive actions.</p>
+
+<p><sub>Illustrative project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+---
+
+<h3>88 · ClientPulse</h3>
+
+<a href="https://github.com/matiur25580/ClientPulse"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-clientpulse.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-clientpulse.svg" alt="ClientPulse — illustrative project workspace preview" width="900"></a>
+
+<p>B2B customer success operations for account health, onboarding, stakeholder engagement, success plans, renewals and explainable retention risk.</p>
+
+<p><sub>Illustrative project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+---
+
+<h3>89 · DataAtlas</h3>
+
+<a href="https://github.com/matiur25580/DataAtlas"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-dataatlas.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-dataatlas.svg" alt="DataAtlas — illustrative project workspace preview" width="900"></a>
+
+<p>Enterprise data governance for catalog discovery, ownership, lineage, quality rules, access review and auditable governance decisions.</p>
+
+<p><sub>Illustrative project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+---
+
+<h3>90 · DataWatch</h3>
+
+<a href="https://github.com/matiur25580/DataWatch"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-datawatch.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-datawatch.svg" alt="DataWatch — illustrative project workspace preview" width="900"></a>
+
+<p>Data observability for dataset freshness, schema drift, quality signals, volume anomalies, incidents and reliability reporting.</p>
+
+<p><sub>Illustrative project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+---
+
+<h3>91 · SkillProof</h3>
+
+<a href="https://github.com/matiur25580/SkillProof"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-skillproof.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-skillproof.svg" alt="SkillProof — illustrative project workspace preview" width="900"></a>
+
+<p>Digital credential and competency verification for issuer organizations, credential issuance, revocation and privacy-conscious public verification.</p>
+
+<p><sub>Illustrative project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+---
+
+<h3>92 · TaxPilot</h3>
+
+<a href="https://github.com/matiur25580/TaxPilot"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-taxpilot.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-taxpilot.svg" alt="TaxPilot — illustrative project workspace preview" width="900"></a>
+
+<p>Tax operations workspace foundation for organization tenancy, tax entity registers, audit trails and human-reviewed finance workflows.</p>
+
+<p><sub>Illustrative project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+---
+
+<h3>93 · VisitorOS</h3>
+
+<a href="https://github.com/matiur25580/VisitorOS"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-visitoros.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-visitoros.svg" alt="VisitorOS — illustrative project workspace preview" width="900"></a>
+
+<p>Visitor and contractor access operations for site directories, pre-registration, host approval, reception check-in/out and auditable visit records.</p>
+
+<p><sub>Illustrative project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+---
+
+<h3>94 · TradeClear</h3>
+
+<a href="https://github.com/matiur25580/TradeClear"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-tradeclear.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-tradeclear.svg" alt="TradeClear — illustrative project workspace preview" width="900"></a>
+
+<p>International trade compliance operations for trade parties, product master data, shipments, document references and human-reviewed compliance cases.</p>
+
+<p><sub>Illustrative project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+---
+
+<h3>95 · AirQuality</h3>
+
+<a href="https://github.com/matiur25580/AirQuality"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-airquality.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-airquality.svg" alt="AirQuality — illustrative project workspace preview" width="900"></a>
+
+<p>Smart-building environmental monitoring for facilities, sensor observations, threshold alerts, calibration and maintenance workflows.</p>
+
+<p><sub>Illustrative project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+---
+
+<h3>96 · Boardwise</h3>
+
+<a href="https://github.com/matiur25580/Boardwise"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-boardwise.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-boardwise.svg" alt="Boardwise — illustrative project workspace preview" width="900"></a>
+
+<p>Corporate board governance for meetings, agendas, director responsibilities, resolutions, voting, attendance and action follow-through.</p>
+
+<p><sub>Illustrative project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+---
+
+<h3>97 · CloudLedger</h3>
+
+<a href="https://github.com/matiur25580/CloudLedger"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-cloudledger.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-cloudledger.svg" alt="CloudLedger — illustrative project workspace preview" width="900"></a>
+
+<p>Cloud financial operations and FinOps accountability for cloud spend, budgets, allocation rules, anomaly cases, forecasts and savings review.</p>
+
+<p><sub>Illustrative project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+---
+
+<h3>98 · MedDevice</h3>
+
+<a href="https://github.com/matiur25580/MedDevice"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-meddevice.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-meddevice.svg" alt="MedDevice — illustrative project workspace preview" width="900"></a>
+
+<p>Medical-device quality and post-market surveillance operations for device records, complaint triage, investigations, evidence and CAPA workflows.</p>
+
+<p><sub>Illustrative project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+---
+
+<h3>99 · SpaceIQ — Workplace Intelligence</h3>
+
+<a href="https://github.com/matiur25580/SpaceIQ"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-spaceiq.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-spaceiq.svg" alt="SpaceIQ — Workplace Intelligence — illustrative project workspace preview" width="900"></a>
+
+<p>Workplace operations for locations, floors, shared-space inventory, bookings, visitor flows and reservation-based demand intelligence.</p>
+
+<p><sub>Illustrative project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
+
+---
+
+<h3>100 · PricingOS</h3>
+
+<a href="https://github.com/matiur25580/PricingOS"><strong>View repository</strong></a>
+
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-pricingos.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-pricingos.svg" alt="PricingOS — illustrative project workspace preview" width="900"></a>
+
+<p>B2B pricing and quotation governance for product catalogs, price books, versioned quotes, discount approvals and pricing intelligence.</p>
+
+<p><sub>Illustrative project-specific dashboard preview using synthetic sample data; not a live production screenshot.</sub></p>
 
 ## Technology Stack
 
