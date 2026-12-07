@@ -186,6 +186,11 @@ const showcaseProjects = [
   ...externalProjects
 ].filter(Boolean);
 const projectRepositoryCount = externalProjects.length;
+const getVisibleProjectHighlights = project => {
+  if (Array.isArray(project.features) && project.features.length) return project.features;
+  return externalProjects.indexOf(project) >= 32 ? deriveProjectHighlights(project) : [];
+};
+
 
 // Build 12-screen carousels from a real project cover plus domain-specific concept views.
 // Generated views use synthetic data and are never presented as live application captures.
@@ -514,7 +519,7 @@ export default function ProjectsShowcase(){
         <h3 className="mt-6 text-xs font-bold tracking-[.2em] text-cyan-300">PROJECT OVERVIEW</h3>
         <p id="project-detail-summary" className="mt-3 text-sm leading-7 text-slate-300">{selected.summary}</p>
         <h3 className="mt-7 text-xs font-bold tracking-[.2em] text-cyan-300">KEY CAPABILITIES & WORKFLOWS</h3>
-        <ul className="mt-3 space-y-2">{deriveProjectHighlights(selected).map((item,index)=><li key={`${selected.slug}-detail-${index}`} className="flex gap-3 text-sm leading-6 text-slate-300"><span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full border border-cyan-300/30 bg-cyan-300/10 text-[10px] font-bold text-cyan-200">{index+1}</span><span>{item}</span></li>)}</ul>
+        {getVisibleProjectHighlights(selected).length > 0 && <ul className="mt-3 space-y-2">{getVisibleProjectHighlights(selected).map((item,index)=><li key={`${selected.slug}-detail-${index}`} className="flex gap-3 text-sm leading-6 text-slate-300"><span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full border border-cyan-300/30 bg-cyan-300/10 text-[10px] font-bold text-cyan-200">{index+1}</span><span>{item}</span></li>)}</ul>
         <h3 className="mt-7 text-xs font-bold tracking-[.2em] text-cyan-300">TECHNOLOGY STACK</h3>
         <div className="mt-3 flex flex-wrap gap-2">{selected.stack.map(t=><span key={t} className="rounded-lg border border-cyan-300/20 bg-cyan-300/5 px-3 py-2 text-xs text-cyan-100">{t}</span>)}</div>
         <p className="mt-5 text-xs leading-5 text-slate-500">Implementation scope and milestone status are maintained in the project repository documentation.</p>
