@@ -321,16 +321,16 @@ const verifiedTechnologyStacks = {
   wildlifeos: ["React 18", "TypeScript", "Vite", "Node.js 22", "Express 4", "MongoDB 7", "Mongoose 8", "Zod", "scrypt", "HMAC access tokens", "Helmet"],
   wastewise: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express 5", "MongoDB", "Mongoose", "Zod", "Pino", "Vitest", "Supertest", "Docker"],
   rightshub: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "JWT", "Docker"]
-  donorbridge: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express 5", "MongoDB 8", "Mongoose 8", "Zod", "Pino"],
-  leasepilot: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  productpass: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  sitesure: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  researchops: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  trialflow: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  fleetcharge: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  revpilot: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  accessable: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  batterytrace: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  donorbridge: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express 5", "MongoDB 8", "Mongoose 8", "Zod", "Pino", "Vitest", "Supertest"],
+  leasepilot: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "JWT", "Docker"],
+  productpass: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Pino", "Vitest", "Supertest", "Docker"],
+  sitesure: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Helmet", "Pino", "Vitest", "Supertest", "Docker"],
+  researchops: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "JWT", "Docker"],
+  trialflow: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "JWT", "Docker"],
+  fleetcharge: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Pino", "Helmet", "Vitest", "Supertest", "Docker"],
+  revpilot: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Pino", "Docker"],
+  accessable: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Pino", "Helmet", "Vitest", "Supertest", "Docker"],
+  batterytrace: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Docker"]
   apicompass: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
   crowdsafe: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express 5", "MongoDB 8", "Mongoose 8", "Vitest", "Supertest"],
   policyflow: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
@@ -453,6 +453,17 @@ const verifiedProjectFeatures = {
   wildlifeos: ["Tenant-scoped protected-area, species, and habitat registries.","Field observations, ranger patrol planning, and environmental incident workflows.","Wildlife rescue cases with intake, assessment, care entries, and controlled lifecycle.","Independent release authorization with readiness checks and reviewer rationale.","Post-release monitoring, follow-up oversight, and append-only case/audit history."],
   wastewise: ["Tenant-scoped facility, site, and material registries with collection scheduling.","Transfer lifecycle, evidence metadata references, and disposition outcome records.","Material-flow analytics with quantities grouped by unit and monthly operational reporting.","Waste manifest issue, carrier acknowledgment, and receiver closeout.","Weighbridge evidence references and chain-of-custody audit trail; no independently verified diversion claims."],
   rightshub: ["Rights-management command center and tenant-aware workspaces.","Rights and asset registry with lifecycle and ownership metadata.","Clearance request workflows with review and decision history.","Licensing audit and reporting surfaces.","Role-aware API operations and documented security boundaries."]
+
+  donorbridge: ["Tenant-scoped supporter directory with contact preferences, consent timestamps, and archive controls.","Manually recorded contributions linked to active supporters and optional campaigns.","Donor follow-up tasks with priority, due date, campaign, and member assignment.","Open/in-progress/completed/cancelled task lifecycle with role-aware restrictions and audit history."],
+  leasepilot: ["Property and unit registry for rental portfolio operations.","Tenant and landlord directory.","Lease lifecycle workspace and audit/reporting surfaces.","React/Vite and Express workspace foundation with validated configuration and API health checks."],
+  productpass: ["Tenant-scoped product, material, provenance, service-history, and ownership records.","Digital product passport views and supplier evidence references.","Compliance dossiers by target market and regulatory framework.","Warranty registration and claims with guarded decisions and audit events.","Take-back cases and product end-of-use lifecycle workflows."],
+  sitesure: ["Safety operations command center and tenant-aware workspaces.","Safety audit projects, findings, and remediation workflows.","Evidence metadata and retest history.","Safety performance analytics and audit register.","Role-aware, tenant-scoped API operations with documented security boundaries."],
+  researchops: ["Research operations command center and study/project registry.","Shared-resource coordination and research workspace foundation.","Knowledge and provenance records with audit history.","Tenant-aware access and documented API/security boundaries."],
+  trialflow: ["Organization-scoped study and site registry.","Protocol version records and pseudonymous visit scheduling.","Study milestone and oversight management with guarded status transitions.","Overdue tracking, study oversight analytics, and audit events.","Tenant context is derived from authenticated organization claims."],
+  fleetcharge: ["Tenant-scoped depot, charger, and vehicle operations registry.","Charging sessions with energy and cost records.","Operational alerts and charging analytics.","Preventive maintenance and inspection work orders with technician assignment.","Advisory depot demand-response plans constrained by charger ratings and site power caps; no hardware dispatch."],
+  revpilot: ["Tenant-scoped plans, subscriptions, invoices, and payment-event references.","Collection cases linked to open invoices with priorities and next-action dates.","Explainable retention-risk scoring from subscription, invoice, case, and renewal signals.","Role-protected audit history with filters, pagination, and current-page CSV export.","Finance/admin review queue for recorded provider payment-event references."],
+  accessable: ["Tenant-aware accessibility audit projects and governance workspaces.","WCAG findings registry with remediation workflow and evidence metadata.","Structured manual WCAG checklist assessments and criterion-level outcomes.","Finding linkage, retest history, audit completion controls, and audit history explorer."],
+  batterytrace: ["Tenant-scoped battery identity registry and lifecycle status.","Custody events, health observations, and service records.","Reported state-of-health trends, cycle-count observations, and warranty visibility.","Human-reviewed second-life, recycling, and material-recovery cases.","Partner handoffs, closeout records, and tenant-scoped audit history."]
 };
 
 const deriveProjectHighlights = project => {
