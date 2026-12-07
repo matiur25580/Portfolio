@@ -301,16 +301,16 @@ const verifiedTechnologyStacks = {
   reliefgrid: ["React", "TypeScript", "Vite", "Lucide", "Recharts", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "bcryptjs", "jsonwebtoken", "Pino", "Vitest", "Supertest", "Docker"],
   aeromaint: ["React", "TypeScript", "Vite", "Node.js", "Express 5", "MongoDB", "Mongoose", "Zod", "scrypt", "JWT", "Vitest", "Supertest", "Docker Compose"],
   portiq: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express 5", "MongoDB", "Mongoose", "Zod", "Helmet", "Vitest", "Supertest", "Docker Compose"]
-  skillmatrix: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
-  grantpilot: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  waterwise: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
-  coldchainx: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
-  legalmatter: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
-  labnexus: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
-  modelguard: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
-  campusos: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
-  telcopulse: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express", "MongoDB 8", "Mongoose"],
-  mineops: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Vitest"],
+  skillmatrix: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Vitest", "Supertest", "Docker"],
+  grantpilot: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Docker Compose"],
+  waterwise: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Docker"],
+  coldchainx: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Docker", "GitHub Actions"],
+  legalmatter: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Vitest", "Supertest", "Docker"],
+  labnexus: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Helmet", "Vitest", "Supertest", "Docker"],
+  modelguard: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Helmet", "Docker"],
+  campusos: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Docker"],
+  telcopulse: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express", "MongoDB 8", "Mongoose", "Zod", "bcrypt", "JWT", "Helmet", "Vitest", "Docker Compose"],
+  mineops: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Helmet", "Vitest", "Docker Compose"]
   venueflow: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Vitest"],
   franchiseiq: ["React 19", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
   railsync: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
@@ -431,6 +431,17 @@ const verifiedProjectFeatures = {
   reliefgrid: ["Enterprise identity and organization membership for humanitarian operations.","Tenant-aware role permissions and organization administration.","M1–M3 foundation capabilities on main; later incident and response milestones are not yet integrated into main.","Designed to support NGO and emergency-management coordination without presenting synthetic metrics as live intelligence."],
   aeromaint: ["Aircraft fleet registry with tenant-unique tail and serial identifiers.","Maintenance program and work-order lifecycle operations.","Technician task execution, review submission, and inventory movement history.","Tenant-scoped maintenance history and repeat-work summaries."],
   portiq: ["Tenant-scoped port, terminal, berth, and vessel directory.","Vessel-call lifecycle, berth-window scheduling, and yard-slot capacity controls.","Container gate movements, cargo manifests, custody checkpoints, and inspections.","Marine-service coordination and deterministic port-performance scorecards."]
+
+  skillmatrix: ["Tenant-scoped workforce directory, teams, job roles, and unique identifiers.","Employee skill profiles with proficiency levels, declared sources, and notes.","Learning-program lifecycle with draft creation and publishing.","Role-based access and organization-scoped workforce APIs."],
+  grantpilot: ["Grant-management product foundation with React and TypeScript web application.","Express API and MongoDB persistence with validated configuration.","Tenant context derived from authenticated organization membership.","Applicant intake and sponsor review are distinct workflows; recommendations remain advisory."],
+  waterwise: ["Tenant-scoped utility service zones and infrastructure asset registry.","Asset types include pumps, pipes, valves, reservoirs, treatment plants, meters, and sensors.","Water-quality sample register linked to tenant-owned source assets.","Cumulative meter readings and incident intake with audit history.","Role-based utility operations across field, quality, customer-service, and audit teams."],
+  coldchainx: ["Tenant-scoped cold-chain facilities, products, and lot registry.","Shipment creation with validated same-tenant product, lot, and facility references.","Append-only temperature observations and quality-excursion/disposition history.","Product recall workflows with lot selection and response reconciliation.","Date-filtered delivery, transit, temperature, and quality analytics."],
+  legalmatter: ["Organization-unique legal matter registry with client, practice area, status, and key dates.","Matter-specific user grants with separate read, manage, and audit permissions.","Ethical-wall enforcement that overrides matter grants and blocks restricted access.","Prospective-client and adverse-party intake linked to matters.","Append-only legal operations, evidence, and production audit history."],
+  labnexus: ["Tenant-scoped sample accession registry with organization-unique accession numbers.","Site-bound sample lifecycle, custody history, and role-gated custody actions.","Equipment registry with calibration lifecycle and service history.","Quality-control lots, run entry, independent review, and hold visibility.","Append-only workflow events and tenant-scoped audit history."],
+  modelguard: ["Tenant-scoped model registry with unique keys, ownership, purpose, and lifecycle status.","Model version history and append-only audit records.","Version-linked evaluation evidence and immutable reviewer decision snapshots.","Tenant-scoped incident records with severity, assignment, and guarded status transitions.","Human-managed review workflow; no automated remediation or live detector is claimed."],
+  campusos: ["Institution workspaces, role-based memberships, and server-derived tenant isolation.","Course, term, section, and student-registration operations.","Institution-scoped room registry with campus/department ownership and capacity metadata.","Finance workflows for invoices, payment records, waivers, and balances.","Student-services case management and append-only academic audit history."],
+  telcopulse: ["Tenant-scoped network asset inventory with unique asset tags and criticality.","Incident management with severity-based response and resolution targets.","Deterministic SLA health evaluation and tenant-scoped operational summaries.","Network topology, dependency blast-radius analysis, and audited change control.","Problem management, reliability scorecards, and append-only audit events."],
+  mineops: ["Tenant-scoped mine-site, equipment, and workforce registries.","Safety inspections, hazard reporting, corrective actions, and independent verification.","Preventive maintenance plans with due/overdue classification and service history.","Environmental sampling against versioned site-specific standards.","Shift production, haulage-cycle, material reconciliation, and contractor-readiness workflows."]
 };
 
 const deriveProjectHighlights = project => {
