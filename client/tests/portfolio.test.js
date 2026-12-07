@@ -9,9 +9,12 @@ test("portfolio keeps all 100 project repositories plus its own featured entry",
   const projectsStart = source.indexOf("const projects = [");
   const projectsEnd = source.indexOf("\n];", projectsStart);
   assert.ok(projectsStart >= 0 && projectsEnd > projectsStart, "Project catalogue array must be present");
-  const projectArray = source.slice(projectsStart, projectsEnd);
-  const projects = [...projectArray.matchAll(/\{\s*"?slug"?:"([^"]+)",\s*"?title"?:"([^"]+)"[^}]*?"?repo"?:"([^"]+)"[^}]*\}/g)]
-    .map(([, slug, title, repo]) => ({ slug, title, repo }));
+  const projectLines = source.slice(projectsStart, projectsEnd).split("\n").filter((line) => /^\s*\{\s*slug:/.test(line));
+  const projects = projectLines.map((line) => {
+    const match = line.match(/^\s*\{\s*slug:"([^"]+)",\s*title:"([^"]+)"[\s\S]*?\brepo:"([^"]+)"/);
+    assert.ok(match, "Every project card must declare slug, title and repository on its card entry");
+    return { slug: match[1], title: match[2], repo: match[3] };
+  });
 
   assert.equal(projects.length, 101, "Keep the portfolio entry and all 100 project repositories visible");
   assert.equal(new Set(projects.map((project) => project.slug)).size, 101, "Project slugs must be unique");
