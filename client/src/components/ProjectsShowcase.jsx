@@ -360,13 +360,15 @@ const deriveProjectHighlights = project => {
   return (parts.length ? parts : [project.summary]).slice(0, 5).map(part => part.charAt(0).toUpperCase() + part.slice(1));
 };
 
-projects.forEach((project, index) => {
+projects.forEach(project => {
   // Replace the former README placeholder with technologies documented by each
   // repository. Keep an explicit per-project stack where one already exists.
   if (!project.stack?.length || project.stack[0]?.startsWith("See repository README")) {
     project.stack = verifiedTechnologyStacks[project.slug] || [...defaultVerifiedTechnologyStack];
   }
-  if (index >= 33 && !project.features?.length) project.features = deriveProjectHighlights(project);
+  // Give every repository a project-specific capability list. Explicit features win;
+  // otherwise derive concise highlights from that project's own overview.
+  if (!project.features?.length) project.features = deriveProjectHighlights(project);
 
   // BuildSphere keeps its 12 project-owned screen captures. Every other project
   // receives a project-specific cover (when supplied) or a generated dashboard
@@ -515,7 +517,7 @@ export default function ProjectsShowcase(){
     </div>
     {selected && <div role="presentation" className="fixed inset-0 z-[100] flex items-center justify-center bg-black/80 p-3 backdrop-blur-sm sm:p-4" onMouseDown={event=>{if(event.target===event.currentTarget)setSelected(null);}}>
       <section ref={modalRef} role="dialog" aria-modal="true" aria-labelledby="project-detail-title" aria-describedby="project-detail-summary" tabIndex="-1" className="max-h-[min(88dvh,820px)] w-full max-w-2xl overflow-y-auto overscroll-contain rounded-2xl border border-white/10 bg-[#101625] p-5 shadow-2xl sm:p-8">
-        <div className="flex items-start justify-between gap-4"><div className="min-w-0"><p className="text-[10px] font-bold tracking-[.3em] text-cyan-300">{selected.category.toUpperCase()}</p><h2 id="project-detail-title" className="mt-2 break-words text-xl font-black sm:text-2xl">{selected.title}</h2></div><button ref={modalCloseRef} type="button" onClick={()=>setSelected(null)} aria-label="Close project details" className="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-white/10 text-xl text-slate-400 hover:text-white">×</button></div>
+        <div className="flex items-start justify-between gap-4"><div className="min-w-0"><p className="text-[10px] font-bold tracking-[.3em] text-cyan-300">{selected.category.toUpperCase()}</p><h2 id="project-detail-title" className="mt-2 break-words text-xl font-black sm:text-2xl">{selected.title}</h2><p className="mt-2 break-all text-xs text-slate-500">GitHub repository · {selected.repo}</p></div><button ref={modalCloseRef} type="button" onClick={()=>setSelected(null)} aria-label="Close project details" className="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-white/10 text-xl text-slate-400 hover:text-white">×</button></div>
         {/* Every repository uses the same complete, consistent project-details layout. */}
         <h3 className="mt-6 text-xs font-bold tracking-[.2em] text-cyan-300">PROJECT OVERVIEW</h3>
         <p id="project-detail-summary" className="mt-3 text-sm leading-7 text-slate-300">{selected.summary}</p>
