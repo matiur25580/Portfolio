@@ -355,13 +355,13 @@ const deriveProjectHighlights = project => {
   return (parts.length ? parts : [project.summary]).slice(0, 5).map(part => part.charAt(0).toUpperCase() + part.slice(1));
 };
 
-projects.forEach(project => {
+projects.forEach((project, index) => {
   // Replace the former README placeholder with technologies documented by each
   // repository. Keep an explicit per-project stack where one already exists.
   if (!project.stack?.length || project.stack[0]?.startsWith("See repository README")) {
     project.stack = verifiedTechnologyStacks[project.slug] || [...defaultVerifiedTechnologyStack];
   }
-  if (!project.features?.length) project.features = deriveProjectHighlights(project);
+  if (index >= 33 && !project.features?.length) project.features = deriveProjectHighlights(project);
 
   // BuildSphere keeps its 12 project-owned screen captures. Every other project
   // receives a project-specific cover (when supplied) or a generated dashboard
