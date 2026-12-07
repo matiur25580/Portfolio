@@ -163,11 +163,6 @@ All **100 public project repositories** are presented together in one continuous
 | 68 | **AutoRecall — Automotive Warranty & Recall Operations** | Automotive after-sales platform for vehicle manufacturers and service networks, coordinating VIN registries, recall campaigns, warranty claims, repair orders, parts traceability and supplier corrective actions. | [Source](https://github.com/matiur25580/AutoRecall) |
 | 69 | **FieldForce — Field Workforce & Service Operations** | Field-service operations workspace coordinating technicians, territories, customer requests, work orders, dispatch, parts inventory, equipment maintenance, inspections, SLA escalations and approved service closeout. | [Source](https://github.com/matiur25580/FieldForce) |
 | 70 | **WildlifeOS — Conservation & Biodiversity Intelligence** | Conservation operations workspace for protected areas, species and habitats, field observations, ranger patrols, environmental incidents, restoration projects and wildlife rescue-to-release case management. | [Source](https://github.com/matiur25580/WildlifeOS) |
-
-> **Project status & transparency:** The repositories represent different stages of development, from established applications to early foundations and active milestones. Descriptions summarize each project's intended focus and documented work; they do not imply that every planned feature, integration, or production deployment is complete. Check each repository's README and source code for its current implementation status. The Online Food Ordering System was an academic team project, where my documented contribution was frontend UI work. The Cyber Security Operations Command Center is evolving; its broader SOC/SIEM/SOAR/GRC direction should not be read as a claim that every capability is implemented.
-
----
-
 | 71 | **WasteWise** | Industrial waste traceability, collection scheduling, transfer manifests and recovery/disposal outcome tracking. | [Source](https://github.com/matiur25580/WasteWise) |
 | 72 | **RightsHub** | Digital content rights and licensing: ownership, permitted uses, territories, agreement approvals, royalties and usage reporting. | [Source](https://github.com/matiur25580/RightsHub) |
 | 73 | **DonorBridge** | Nonprofit fundraising operations for supporter records, campaigns, contribution ledgers, consent-aware stewardship and audit history. | [Source](https://github.com/matiur25580/DonorBridge) |
@@ -198,6 +193,8 @@ All **100 public project repositories** are presented together in one continuous
 | 98 | **MedDevice** | Medical-device quality and post-market surveillance operations for device records, complaint triage, investigations, evidence and CAPA workflows. | [Source](https://github.com/matiur25580/MedDevice) |
 | 99 | **SpaceIQ — Workplace Intelligence** | Workplace operations for locations, floors, shared-space inventory, bookings, visitor flows and reservation-based demand intelligence. | [Source](https://github.com/matiur25580/SpaceIQ) |
 | 100 | **PricingOS** | B2B pricing and quotation governance for product catalogs, price books, versioned quotes, discount approvals and pricing intelligence. | [Source](https://github.com/matiur25580/PricingOS) |
+
+> **Project status & transparency:** The repositories represent different stages of development, from established applications to early foundations and active milestones. Descriptions summarize each project's intended focus and documented work; they do not imply that every planned feature, integration, or production deployment is complete. Check each repository's README and source code for its current implementation status. The Online Food Ordering System was an academic team project, where my documented contribution was frontend UI work. The Cyber Security Operations Command Center is evolving; its broader SOC/SIEM/SOAR/GRC direction should not be read as a claim that every capability is implemented.
 
 ## Complete Project Visual Gallery
 
