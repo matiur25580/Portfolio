@@ -25,8 +25,8 @@ test("portfolio keeps all 100 project repositories plus its own featured entry",
   assert.equal(portfolioEntries.length, 1, "Keep the portfolio itself featured exactly once");
   assert.equal(repositoryProjects.length, 100, "Keep all 100 external project repositories");
   for (const project of projects) {
-    assert.ok(project.title.trim(), \`Missing title for \${project.slug}\`);
-    assert.ok(project.repo.trim(), \`Missing repository for \${project.slug}\`);
+    assert.ok(project.title.trim(), `Missing title for ${project.slug}`);
+    assert.ok(project.repo.trim(), `Missing repository for ${project.slug}`);
   }
 
   const readme = await read("../../README.md");
