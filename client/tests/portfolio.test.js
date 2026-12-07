@@ -4,26 +4,26 @@ import { readFile, stat } from "node:fs/promises";
 
 const read = (path) => readFile(new URL(path, import.meta.url), "utf8");
 
-test("portfolio keeps all 70 project repositories plus its own featured entry", async () => {
+test("portfolio keeps all 100 project repositories plus its own featured entry", async () => {
   const source = await read("../src/components/ProjectsShowcase.jsx");
   const projects = [...source.matchAll(/\{\s*"?slug"?:"([^"]+)",\s*"?title"?:"([^"]+)"[\s\S]*?"?repo"?:"([^"]+)"/g)]
     .map(([, slug, title, repo]) => ({ slug, title, repo }));
 
-  assert.equal(projects.length, 71, "Keep the portfolio entry and all 70 project repositories visible");
-  assert.equal(new Set(projects.map((project) => project.slug)).size, 71, "Project slugs must be unique");
+  assert.equal(projects.length, 101, "Keep the portfolio entry and all 100 project repositories visible");
+  assert.equal(new Set(projects.map((project) => project.slug)).size, 101, "Project slugs must be unique");
 
   const portfolioEntries = projects.filter((project) => project.slug === "portfolio");
   const repositoryProjects = projects.filter((project) => project.slug !== "portfolio");
 
   assert.equal(portfolioEntries.length, 1, "Keep the portfolio itself featured exactly once");
-  assert.equal(repositoryProjects.length, 70, "Keep all 70 external project repositories");
+  assert.equal(repositoryProjects.length, 100, "Keep all 100 external project repositories");
   for (const project of projects) {
     assert.ok(project.title.trim(), `Missing title for ${project.slug}`);
     assert.ok(project.repo.trim(), `Missing repository for ${project.slug}`);
   }
 
   const profile = await read("../src/data/profile.js");
-  assert.match(profile, /projectsCount:\s*70/, "Keep the profile project count in sync");
+  assert.match(profile, /projectsCount:\s*100/, "Keep the profile project count in sync");
 });
 
 test("portfolio document includes canonical and social metadata", async () => {
@@ -91,7 +91,7 @@ test("section navigation normalizes case and contact form fields have explicit l
   assert.match(contact, /JSON\.stringify\(\{name:form\.name,email:form\.email,msg:form\.subject\+': '\+form\.msg\}\)/, "Preserve the existing contact submission payload");
   const profile = await read("../src/data/profile.js");
   assert.match(contact, /\{profile\.projectsCount\}\s*public projects/);
-  assert.match(profile, /projectsCount:\s*70/);
+  assert.match(profile, /projectsCount:\s*100/);
 });
 
 test("keyboard navigation, mobile admin separation and project discovery stay accessible", async () => {
@@ -125,11 +125,9 @@ test("project showcase references only existing local gallery assets", async () 
     .map(([, asset]) => asset.slice("/projects/".length))
     .filter((asset) => !asset.includes("${") && !asset.startsWith("http"));
 
-  // makeGallery generates five additional local slides from each supplied project slug.
-  const generatedAssets = [...source.matchAll(/makeGallery\("([^"]+)"/g)]
-    .flatMap(([, slug]) => Array.from({ length: 5 }, (_, index) => `${slug}-0${index + 2}.svg`));
-
-  const missing = [...new Set([...literalAssets, ...generatedAssets])]
+  // makeGallery currently returns only the supplied cover. Inline-generated
+  // gallery slides are validated separately in the next test.
+  const missing = [...new Set(literalAssets)]
     .filter((asset) => !available.has(asset));
 
   assert.deepEqual(missing, [], `Missing local project gallery assets: ${missing.join(", ")}`);
