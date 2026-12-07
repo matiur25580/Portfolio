@@ -188,7 +188,7 @@ const showcaseProjects = [
 const projectRepositoryCount = externalProjects.length;
 const getVisibleProjectHighlights = project => {
   if (Array.isArray(project.features) && project.features.length) return project.features;
-  return externalProjects.indexOf(project) >= 32 ? deriveProjectHighlights(project) : [];
+  return deriveProjectHighlights(project);
 };
 
 
@@ -281,75 +281,210 @@ function createDashboardPreview(project, screenIndex) {
 const defaultVerifiedTechnologyStack = ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"];
 const verifiedTechnologyStacks = {
   buildsphere: ["React 19", "TypeScript", "Node.js", "Express 5", "MongoDB", "Zod", "Docker"],
-  trustsphere: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  procuraos: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  voltwise: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  urbangrid: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  wardpilot: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  agrinexus: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  claimsphere: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  origingrid: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  forgeos: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  lumentreasury: ["React 18", "TypeScript", "Vite", "Node.js", "Express 4", "MongoDB", "Mongoose 8", "Redis", "Zod"],
-  nexora: ["React 19", "TypeScript", "Vite 6", "Node.js 22", "Express 5", "MongoDB 7", "Mongoose 8"],
-  voltsphere: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
-  tradeweave: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express 5", "MongoDB 8", "Mongoose", "Zod", "Docker"],
-  hangariq: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  stagepilot: ["React 18", "TypeScript", "Vite 6", "Node.js", "Express 4", "MongoDB 7", "Mongoose 8"],
-  "skyport-atlas": ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  "reloop-nexus": ["React 18", "TypeScript", "Vite 6", "Node.js", "Express 4", "MongoDB 7", "Mongoose 8"],
-  reliefgrid: ["React", "TypeScript", "Vite", "Lucide", "Recharts", "Node.js", "Express", "MongoDB", "Mongoose", "Redis"],
-  aeromaint: ["React", "TypeScript", "Vite", "Node.js", "Express 5", "MongoDB", "Mongoose"],
-  portiq: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express 5", "MongoDB", "Mongoose", "Zod", "Helmet"],
-  skillmatrix: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
-  grantpilot: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  waterwise: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
-  coldchainx: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
-  legalmatter: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
-  labnexus: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
-  modelguard: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
-  campusos: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
-  telcopulse: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express", "MongoDB 8", "Mongoose"],
-  mineops: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Vitest"],
-  venueflow: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Vitest"],
-  franchiseiq: ["React 19", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
-  railsync: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  foodshield: ["React 19", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
-  ipvault: ["React 19", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
-  autorecall: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
-  fieldforce: ["React 19", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
-  wildlifeos: ["React 18", "TypeScript", "Vite", "Node.js 22", "Express 4", "MongoDB 7", "Mongoose 8", "Zod"],
-  wastewise: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express 5", "MongoDB", "Mongoose", "Zod", "Pino"],
-  rightshub: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Mongoose"],
-  donorbridge: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express 5", "MongoDB 8", "Mongoose 8", "Zod", "Pino"],
-  leasepilot: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  productpass: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  sitesure: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  researchops: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  trialflow: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  fleetcharge: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  revpilot: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  accessable: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  batterytrace: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  apicompass: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  crowdsafe: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express 5", "MongoDB 8", "Mongoose 8", "Vitest", "Supertest"],
-  policyflow: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  admeasure: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  qualityloop: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Vitest", "Supertest"],
-  clientpulse: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  dataatlas: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Vitest", "Supertest"],
-  datawatch: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  skillproof: ["React 19", "TypeScript", "Vite", "Node.js", "Express 5", "MongoDB", "Mongoose"],
-  taxpilot: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  visitoros: ["React 19", "TypeScript", "Vite", "Node.js", "Express 5", "MongoDB", "Mongoose", "Zod", "Pino"],
-  tradeclear: ["React 19", "TypeScript", "Vite", "Node.js", "Express 5", "MongoDB", "Mongoose", "Pino"],
-  airquality: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  boardwise: ["React 19", "TypeScript", "Vite", "Node.js", "Express 5", "MongoDB", "Mongoose"],
-  cloudledger: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  meddevice: ["React 19", "TypeScript", "Vite", "Node.js", "Express 5", "MongoDB", "Mongoose"],
-  spaceiq: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  pricingos: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"]
+  trustsphere: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Helmet", "Redis", "BullMQ", "PDFKit"],
+  procuraos: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "JWT", "bcrypt"],
+  voltwise: ["React 19", "TypeScript", "Vite", "React Router", "Recharts", "Lucide React", "Node.js", "Express 5", "MongoDB", "Mongoose 8", "Zod", "Vitest", "Docker"],
+  urbangrid: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express 5", "MongoDB", "Mongoose 8", "Zod", "bcrypt", "JWT", "Vitest", "Supertest"],
+  wardpilot: ["React 18", "TypeScript", "Vite", "Node.js 20", "Express 4", "MongoDB 7", "Mongoose 8", "Zod", "bcryptjs", "JWT", "Vitest", "Supertest", "Docker"],
+  agrinexus: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express 4", "MongoDB", "Mongoose", "Zod", "bcryptjs", "jose", "TanStack Query", "Axios", "Recharts"],
+  claimsphere: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Vitest", "Supertest", "Docker"],
+  origingrid: ["React 19", "TypeScript", "Vite 6", "Node.js 22", "Express 5", "MongoDB 7", "Mongoose 8", "Zod", "bcryptjs", "JWT", "Helmet", "Vitest"],
+  forgeos: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express 5", "MongoDB 7", "Mongoose 8", "Zod", "bcryptjs", "JWT", "Vitest", "Docker", "ESLint"],
+  lumentreasury: ["React 18", "TypeScript", "Vite", "Node.js 20.11", "Express 4", "MongoDB", "Mongoose 8", "Redis 7", "Zod", "bcryptjs", "JWT", "csv-parse", "Multer", "Docker Compose"],
+  nexora: ["React 19", "TypeScript", "Vite 6", "Node.js 22", "Express 5", "MongoDB 7", "Mongoose 8", "Zod", "JOSE", "Pino", "Vitest", "Supertest", "Docker"],
+  voltsphere: ["React 18", "TypeScript", "Vite 6", "Node.js 22", "Express 4", "MongoDB 7", "Mongoose 8", "Vitest", "Supertest"],
+  tradeweave: ["React 19", "TypeScript", "Vite 7", "Node.js 22", "Express 5", "MongoDB 8", "Mongoose 8", "Zod 4", "ESLint 9", "Prettier 3", "Vitest 5", "Docker"],
+  hangariq: ["React 18", "TypeScript", "Vite 6", "Node.js 20", "Express 4", "MongoDB 7", "Mongoose 8", "Zod 3", "bcryptjs", "JWT", "Vitest", "Supertest", "Docker"],
+  stagepilot: ["React 18", "TypeScript", "Vite 6", "Lucide React", "Node.js 22", "Express 4", "MongoDB 7", "Mongoose 8", "Zod", "bcryptjs", "JWT", "ESLint 9", "Prettier 3", "Docker"],
+  "skyport-atlas": ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Mongoose", "SSE"],
+  "reloop-nexus": ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
+  reliefgrid: ["React", "TypeScript", "Vite", "Lucide", "Recharts", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "bcryptjs", "jsonwebtoken", "Pino", "Vitest", "Supertest", "Docker"],
+  aeromaint: ["React", "TypeScript", "Vite", "Node.js", "Express 5", "MongoDB", "Mongoose", "Zod", "scrypt", "JWT", "Vitest", "Supertest", "Docker Compose"],
+  portiq: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express 5", "MongoDB", "Mongoose", "Zod", "Helmet", "Vitest", "Supertest", "Docker Compose"],
+  skillmatrix: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Vitest", "Supertest", "Docker"],
+  grantpilot: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Docker Compose"],
+  waterwise: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Docker"],
+  coldchainx: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Docker", "GitHub Actions"],
+  legalmatter: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Vitest", "Supertest", "Docker"],
+  labnexus: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Helmet", "Vitest", "Supertest", "Docker"],
+  modelguard: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Helmet", "Docker"],
+  campusos: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Docker"],
+  telcopulse: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express", "MongoDB 8", "Mongoose", "Zod", "bcrypt", "JWT", "Helmet", "Vitest", "Docker Compose"],
+  mineops: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Helmet", "Vitest", "Docker Compose"],
+  venueflow: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "scrypt", "HMAC JWT", "Vitest", "Docker Compose"],
+  franchiseiq: ["React 19", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Docker"],
+  railsync: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Docker"],
+  foodshield: ["React 19", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Vitest", "Supertest", "Docker"],
+  ipvault: ["React 19", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Docker"],
+  autorecall: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Helmet", "Docker"],
+  fieldforce: ["React 19", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Docker Compose"],
+  wildlifeos: ["React 18", "TypeScript", "Vite", "Node.js 22", "Express 4", "MongoDB 7", "Mongoose 8", "Zod", "scrypt", "HMAC access tokens", "Helmet"],
+  wastewise: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express 5", "MongoDB", "Mongoose", "Zod", "Pino", "Vitest", "Supertest", "Docker"],
+  rightshub: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "JWT", "Docker"],
+  donorbridge: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express 5", "MongoDB 8", "Mongoose 8", "Zod", "Pino", "Vitest", "Supertest"],
+  leasepilot: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "JWT", "Docker"],
+  productpass: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Pino", "Vitest", "Supertest", "Docker"],
+  sitesure: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Helmet", "Pino", "Vitest", "Supertest", "Docker"],
+  researchops: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "JWT", "Docker"],
+  trialflow: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "JWT", "Docker"],
+  fleetcharge: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Pino", "Helmet", "Vitest", "Supertest", "Docker"],
+  revpilot: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Pino", "Docker"],
+  accessable: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Pino", "Helmet", "Vitest", "Supertest", "Docker"],
+  batterytrace: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Docker"],
+  apicompass: ["React","TypeScript","Vite","Node.js","Express","MongoDB","Mongoose","Zod","Pino","scrypt","HMAC tokens","Vitest","Supertest","Docker"],
+  crowdsafe: ["React 19","TypeScript","Vite","Node.js 22","Express 5","MongoDB 8","Mongoose 8","Zod","Helmet","scrypt","HMAC-SHA256","Vitest","Supertest"],
+  policyflow: ["React","TypeScript","Vite","Node.js","Express","MongoDB","Mongoose","Zod","Pino","scrypt","JWT","Vitest","Supertest","Docker"],
+  admeasure: ["React","TypeScript","Vite","Node.js","Express","MongoDB","Mongoose","JWT","Docker"],
+  qualityloop: ["React","TypeScript","Vite","Node.js","Express","MongoDB","Mongoose","Zod 4","bcrypt","JWT","Pino","Vitest","Supertest","Docker"],
+  clientpulse: ["React","TypeScript","Vite","Node.js","Express","MongoDB","Mongoose"],
+  dataatlas: ["React","TypeScript","Vite","Node.js","Express","MongoDB","Mongoose","Zod 4","Helmet","scrypt","Vitest","Supertest","Docker"],
+  datawatch: ["React","TypeScript","Vite","Node.js","Express","MongoDB","Mongoose","JWT","Docker"],
+  skillproof: ["React 19","TypeScript","Vite","Node.js","Express 5","MongoDB","Mongoose","scrypt","HMAC tokens","Docker"],
+  taxpilot: ["React","TypeScript","Vite","Node.js","Express","MongoDB","Mongoose","scrypt","JWT","Docker"],
+  visitoros: ["React 19","TypeScript","Vite","Node.js","Express 5","MongoDB","Mongoose","Zod","Pino","Helmet","Docker"],
+  tradeclear: ["React 19","TypeScript","Vite","Node.js","Express 5","MongoDB","Mongoose","Pino","Docker"],
+  airquality: ["React","TypeScript","Vite","Node.js","Express","MongoDB","Mongoose","JWT","Docker"],
+  boardwise: ["React 19","TypeScript","Vite","Node.js","Express 5","MongoDB","Mongoose","Zod","Pino","Docker"],
+  cloudledger: ["React","TypeScript","Vite","Node.js","Express","MongoDB","Mongoose","Zod","Pino","scrypt","JWT","Vitest","Supertest","Docker"],
+  meddevice: ["React 19","TypeScript","Vite","Node.js","Express 5","MongoDB","Mongoose","Docker"],
+  spaceiq: ["React","TypeScript","Vite","Node.js","Express","MongoDB","Mongoose","Docker"],
+  pricingos: ["React","TypeScript","Vite","Node.js","Express","MongoDB","Mongoose","JWT","Docker"]
 };
+const verifiedProjectFeatures = {
+  trustsphere: [
+    "Tenant-scoped vendor directory with role-protected vendor lifecycle management.",
+    "Versioned vendor security assessments with validated responses and explainable risk scoring.",
+    "Findings, remediation ownership, due dates, and reviewer decisions.",
+    "Compliance evidence references, incident response workflows, and audit history.",
+    "Executive reporting with organization-scoped risk distributions and attention queues."
+  ],
+  procuraos: [
+    "Connected requisition, sequential approval, sourcing, RFQ, and quotation-award workflows.",
+    "Supplier onboarding and organization-scoped supplier relationship management.",
+    "Purchase orders, goods receipts, and invoice three-way matching.",
+    "Payment scheduling, allocation safeguards, and manual bank-statement reconciliation.",
+    "Role-governed procurement decisions, tenant isolation, and auditable workflow history."
+  ],
+  voltwise: [
+    "Tenant-scoped facility and distributed-energy asset registry.",
+    "Device identity, provisioning, and validated telemetry ingestion.",
+    "Energy consumption analytics across facilities and equipment.",
+    "Demand-response flexibility scenario simulation.",
+    "Tariff-aware battery scheduling with human-reviewed operational recommendations."
+  ],
+  urbangrid: [
+    "Organization-scoped infrastructure asset registry with configurable asset metadata.",
+    "Human-readable asset identifiers, lifecycle status, criticality, and ownership assignment.",
+    "Geospatial asset location and searchable, filterable asset inventory.",
+    "Maintenance work-order references and asset history.",
+    "Tenant-aware authorization and audit-oriented API workflows."
+  ],
+  wardpilot: [
+    "Tenant-scoped hospital facility, department, building, floor, ward, and bed registry.",
+    "Bed availability states with validated occupancy and maintenance transitions.",
+    "Organization membership and role-based access to operational resources.",
+    "Patient-flow and workforce/inventory operations modules.",
+    "Operational intelligence and audit-oriented workflows."
+  ],
+  agrinexus: [
+    "Tenant-scoped farm and plot registry.",
+    "Crop seasons, crop stages, and field activity records.",
+    "Field tasks, observations, and rule-based operational workflows.",
+    "Organization membership and permission-controlled farm operations.",
+    "React operations dashboard backed by MongoDB tenant records."
+  ],
+  claimsphere: [
+    "Enterprise identity, organization membership, and tenant-scoped access.",
+    "Bcrypt password hashing and short-lived JWT access sessions.",
+    "HttpOnly refresh-cookie rotation with token-family reuse revocation.",
+    "Role-aware API authorization and authenticated organization management.",
+    "MongoDB-backed authentication integration tests and CI validation."
+  ],
+  origingrid: [
+    "Modular-monolith API with explicit domain boundaries.",
+    "Identity, workforce, supplier, and product-catalog domain foundations.",
+    "Tenant and role middleware for organization-scoped operations.",
+    "Validated service-layer operations and versioned API routes.",
+    "React web foundation for enterprise operations."
+  ],
+  forgeos: [
+    "Tenant-scoped plant, production-line, work-cell, and machine registry.",
+    "Production orders, routing, shift assignment, and output capture.",
+    "Maintenance work orders, technician capacity, and downtime history.",
+    "Quality inspections, non-conformance, and corrective-action workflows.",
+    "Material lots, inventory movements, scheduling reservations, and audit integrity."
+  ],
+  lumentreasury: [
+    "Organization-scoped legal entities, bank registry, and bank-account master data.",
+    "CSV bank-statement ingestion with validation and duplicate handling.",
+    "Imported transaction review, categorization, and reconciliation status.",
+    "Manual cash-position snapshots with currency-aware financial records.",
+    "Tenant membership, role-based access, and append-only audit events."
+  ],
+  nexora: ["Customer-success workspace foundation for account portfolio and retention operations.","React 19 and Express 5 TypeScript application architecture.","Validated API contracts and tenant authorization foundation.","Automated typecheck, test, build, and CodeQL workflows."],
+  voltsphere: ["Enterprise energy-operations product foundation and organization access.","React-based operational dashboard with charting and interface components.","Organization membership and server-side tenant authorization foundation.","Append-only organization audit-event direction and tenant-boundary safeguards."],
+  tradeweave: ["Trade operations product foundation for import/export and supplier workflows.","TypeScript monorepo with React 19, Express 5, and MongoDB 8.","Zod request validation and automated quality tooling.","Supplier, shipment, and customs evidence workflows are roadmap capabilities unless merged into main."],
+  hangariq: ["Aircraft maintenance product foundation for aviation engineering teams.","Enterprise identity, organization membership, and tenant-aware access foundation.","Tenant-scoped aircraft registry work is proposed in open draft PR #2, not main.","Maintenance work orders, inspections, and reliability analytics remain future milestones."],
+  stagepilot: ["Tenant-scoped venue and facility registry for event operations.","Organization membership, role-aware access, and audit events.","Venue and facility create, read, update, list, and deactivate workflows.","Run-of-show, equipment, workforce, and attendee operations remain roadmap areas."],
+  "skyport-atlas": ["Tenant-scoped airline and airport operations workspace.","Flight operations, bookings, ticketing, and baggage lifecycle records.","Ground turnarounds, task readiness, gates, and airport resource workflows.","Disruption cases, operational summaries, and persisted notifications with authenticated SSE."],
+  "reloop-nexus": ["Tenant-scoped supplier and facility registry.","Material catalog and component records with supplier relationships.","Tenant-local unique codes, cross-tenant reference validation, and soft archival.","Digital product passport, genealogy, and later lifecycle capabilities remain in open stacked PRs, not main."],
+  reliefgrid: ["Enterprise identity and organization membership for humanitarian operations.","Tenant-aware role permissions and organization administration.","M1–M3 foundation capabilities on main; later incident and response milestones are not yet integrated into main.","Designed to support NGO and emergency-management coordination without presenting synthetic metrics as live intelligence."],
+  aeromaint: ["Aircraft fleet registry with tenant-unique tail and serial identifiers.","Maintenance program and work-order lifecycle operations.","Technician task execution, review submission, and inventory movement history.","Tenant-scoped maintenance history and repeat-work summaries."],
+  portiq: ["Tenant-scoped port, terminal, berth, and vessel directory.","Vessel-call lifecycle, berth-window scheduling, and yard-slot capacity controls.","Container gate movements, cargo manifests, custody checkpoints, and inspections.","Marine-service coordination and deterministic port-performance scorecards."],
+
+  skillmatrix: ["Tenant-scoped workforce directory, teams, job roles, and unique identifiers.","Employee skill profiles with proficiency levels, declared sources, and notes.","Learning-program lifecycle with draft creation and publishing.","Role-based access and organization-scoped workforce APIs."],
+  grantpilot: ["Grant-management product foundation with React and TypeScript web application.","Express API and MongoDB persistence with validated configuration.","Tenant context derived from authenticated organization membership.","Applicant intake and sponsor review are distinct workflows; recommendations remain advisory."],
+  waterwise: ["Tenant-scoped utility service zones and infrastructure asset registry.","Asset types include pumps, pipes, valves, reservoirs, treatment plants, meters, and sensors.","Water-quality sample register linked to tenant-owned source assets.","Cumulative meter readings and incident intake with audit history.","Role-based utility operations across field, quality, customer-service, and audit teams."],
+  coldchainx: ["Tenant-scoped cold-chain facilities, products, and lot registry.","Shipment creation with validated same-tenant product, lot, and facility references.","Append-only temperature observations and quality-excursion/disposition history.","Product recall workflows with lot selection and response reconciliation.","Date-filtered delivery, transit, temperature, and quality analytics."],
+  legalmatter: ["Organization-unique legal matter registry with client, practice area, status, and key dates.","Matter-specific user grants with separate read, manage, and audit permissions.","Ethical-wall enforcement that overrides matter grants and blocks restricted access.","Prospective-client and adverse-party intake linked to matters.","Append-only legal operations, evidence, and production audit history."],
+  labnexus: ["Tenant-scoped sample accession registry with organization-unique accession numbers.","Site-bound sample lifecycle, custody history, and role-gated custody actions.","Equipment registry with calibration lifecycle and service history.","Quality-control lots, run entry, independent review, and hold visibility.","Append-only workflow events and tenant-scoped audit history."],
+  modelguard: ["Tenant-scoped model registry with unique keys, ownership, purpose, and lifecycle status.","Model version history and append-only audit records.","Version-linked evaluation evidence and immutable reviewer decision snapshots.","Tenant-scoped incident records with severity, assignment, and guarded status transitions.","Human-managed review workflow; no automated remediation or live detector is claimed."],
+  campusos: ["Institution workspaces, role-based memberships, and server-derived tenant isolation.","Course, term, section, and student-registration operations.","Institution-scoped room registry with campus/department ownership and capacity metadata.","Finance workflows for invoices, payment records, waivers, and balances.","Student-services case management and append-only academic audit history."],
+  telcopulse: ["Tenant-scoped network asset inventory with unique asset tags and criticality.","Incident management with severity-based response and resolution targets.","Deterministic SLA health evaluation and tenant-scoped operational summaries.","Network topology, dependency blast-radius analysis, and audited change control.","Problem management, reliability scorecards, and append-only audit events."],
+  mineops: ["Tenant-scoped mine-site, equipment, and workforce registries.","Safety inspections, hazard reporting, corrective actions, and independent verification.","Preventive maintenance plans with due/overdue classification and service history.","Environmental sampling against versioned site-specific standards.","Shift production, haulage-cycle, material reconciliation, and contractor-readiness workflows."],
+
+  venueflow: ["Tenant-scoped venue and space registry with event scheduling and capacity/overlap validation.","Event lifecycle, operational audit events, and dashboard summaries.","Vendor qualification with compliance-evidence metadata and gated approval.","Run sheets, crew/shift scheduling, task execution, and incident response.","Event budgets, attendee registration, one-time check-in, and operational readiness scorecards."],
+  franchiseiq: ["Franchisee and location registry with agreement and royalty-schedule metadata.","Tenant-scoped supplier directory and location-linked purchasing workflows.","Purchase-order line items with minor-unit costs, currency, and deterministic totals.","Independent submitted/approved/disputed review with audit events.","Shift attendance and support cases with severity-based SLA targets; no payroll or biometric clock claims."],
+  railsync: ["Tenant-scoped station, route, and train-service registry.","Dated train runs with route-ordered stops, platform reservations, and resource assignments.","Incident recovery actions and reviewed passenger-advisory workflows.","Infrastructure possession approvals and rolling-stock maintenance SLA summaries.","Timetable change proposals with deterministic conflict evaluation and independent approval."],
+  foodshield: ["Tenant-scoped supplier, facility, product, and batch/lot registries.","Guarded supplier/facility lifecycle transitions and append-only audit events.","Recall case lifecycle with upstream/downstream lot impact snapshots and approval gates.","Sanitation verification records with evidence references and immutable history.","Human-reviewed quality disposition and release controls; no sensor feeds or laboratory analysis implied."],
+  ipvault: ["Tenant-scoped IP portfolio for patents, trademarks, copyrights, designs, and trade secrets.","Counterparty and licence agreement records linked to same-tenant IP assets.","Infringement, opposition, ownership-dispute, and contract-breach matter workflows.","Legal task assignment, due dates, and append-only decision history.","Portfolio intelligence across renewals, jurisdictions, licensing, and legal exposure."],
+  autorecall: ["Tenant-aware vehicle catalogue, masked VIN registry, and service-partner directory.","Campaign approval and controlled activation, pause, completion, and cancellation.","Warranty claim intake with bounded adjudication and repair/payment lifecycle records.","Campaign impact analysis across VINs, claims, repair orders, and communications queues.","Corrective-action cases with source-lot provenance and auditable lifecycle transitions."],
+  fieldforce: ["Tenant-scoped technician and service-territory registries with skill metadata.","Technician-to-territory assignment, search, pagination, and lifecycle status.","Parts catalogue, stock balances, reasoned adjustments, and immutable movement history.","Escalation events, duplicate-active-escalation prevention, and audit records.","Warranty-claim governance with evidence pointers and independent decisions; no live GPS or dispatch engine."],
+  wildlifeos: ["Tenant-scoped protected-area, species, and habitat registries.","Field observations, ranger patrol planning, and environmental incident workflows.","Wildlife rescue cases with intake, assessment, care entries, and controlled lifecycle.","Independent release authorization with readiness checks and reviewer rationale.","Post-release monitoring, follow-up oversight, and append-only case/audit history."],
+  wastewise: ["Tenant-scoped facility, site, and material registries with collection scheduling.","Transfer lifecycle, evidence metadata references, and disposition outcome records.","Material-flow analytics with quantities grouped by unit and monthly operational reporting.","Waste manifest issue, carrier acknowledgment, and receiver closeout.","Weighbridge evidence references and chain-of-custody audit trail; no independently verified diversion claims."],
+  rightshub: ["Rights-management command center and tenant-aware workspaces.","Rights and asset registry with lifecycle and ownership metadata.","Clearance request workflows with review and decision history.","Licensing audit and reporting surfaces.","Role-aware API operations and documented security boundaries."],
+
+  donorbridge: ["Tenant-scoped supporter directory with contact preferences, consent timestamps, and archive controls.","Manually recorded contributions linked to active supporters and optional campaigns.","Donor follow-up tasks with priority, due date, campaign, and member assignment.","Open/in-progress/completed/cancelled task lifecycle with role-aware restrictions and audit history."],
+  leasepilot: ["Property and unit registry for rental portfolio operations.","Tenant and landlord directory.","Lease lifecycle workspace and audit/reporting surfaces.","React/Vite and Express workspace foundation with validated configuration and API health checks."],
+  productpass: ["Tenant-scoped product, material, provenance, service-history, and ownership records.","Digital product passport views and supplier evidence references.","Compliance dossiers by target market and regulatory framework.","Warranty registration and claims with guarded decisions and audit events.","Take-back cases and product end-of-use lifecycle workflows."],
+  sitesure: ["Safety operations command center and tenant-aware workspaces.","Safety audit projects, findings, and remediation workflows.","Evidence metadata and retest history.","Safety performance analytics and audit register.","Role-aware, tenant-scoped API operations with documented security boundaries."],
+  researchops: ["Research operations command center and study/project registry.","Shared-resource coordination and research workspace foundation.","Knowledge and provenance records with audit history.","Tenant-aware access and documented API/security boundaries."],
+  trialflow: ["Organization-scoped study and site registry.","Protocol version records and pseudonymous visit scheduling.","Study milestone and oversight management with guarded status transitions.","Overdue tracking, study oversight analytics, and audit events.","Tenant context is derived from authenticated organization claims."],
+  fleetcharge: ["Tenant-scoped depot, charger, and vehicle operations registry.","Charging sessions with energy and cost records.","Operational alerts and charging analytics.","Preventive maintenance and inspection work orders with technician assignment.","Advisory depot demand-response plans constrained by charger ratings and site power caps; no hardware dispatch."],
+  revpilot: ["Tenant-scoped plans, subscriptions, invoices, and payment-event references.","Collection cases linked to open invoices with priorities and next-action dates.","Explainable retention-risk scoring from subscription, invoice, case, and renewal signals.","Role-protected audit history with filters, pagination, and current-page CSV export.","Finance/admin review queue for recorded provider payment-event references."],
+  accessable: ["Tenant-aware accessibility audit projects and governance workspaces.","WCAG findings registry with remediation workflow and evidence metadata.","Structured manual WCAG checklist assessments and criterion-level outcomes.","Finding linkage, retest history, audit completion controls, and audit history explorer."],
+  batterytrace: ["Tenant-scoped battery identity registry and lifecycle status.","Custody events, health observations, and service records.","Reported state-of-health trends, cycle-count observations, and warranty visibility.","Human-reviewed second-life, recycling, and material-recovery cases.","Partner handoffs, closeout records, and tenant-scoped audit history."],
+
+  apicompass: ["Tenant-scoped API catalog with accountable owners and semantic version records.","Consumer access requests with approval-linked API subscription entitlements.","Lifecycle reviews, change notices, and governance audit history.","Imported aggregate usage snapshots and deterministic reliability bands.","Entitlements describe access governance; they do not issue credentials or enforce runtime quotas."],
+  crowdsafe: ["Tenant-scoped venue and operational-zone records.","Versioned capacity-plan records using operator-entered planning assumptions.","Independent review and approval workflow with organization-scoped audit events.","Manual zone occupancy observations and incident coordination workflows.","Emergency procedure references and drill after-action records; no automated evacuation or emergency dispatch."],
+  policyflow: ["Tenant-scoped policy library with controlled versions and sequential approvals.","Employee acknowledgement campaigns and scheduled policy reviews.","Policy exceptions, waivers, findings, and remediation workflows.","Framework crosswalks, control coverage, and change-impact planning.","Effectiveness reviews and point-in-time governance assurance packages."],
+  admeasure: ["Tenant-scoped campaign registry and lifecycle management.","Channel budget allocation with finance approval and append-only campaign history.","Consent-aware, idempotent conversion ingestion and attribution model definitions.","Campaign tracking and event-quality validation.","Performance and ROI analytics are a planned milestone, not a delivered feature."],
+  qualityloop: ["Tenant-scoped facilities, suppliers, and product quality catalogs.","Versioned inspection plans with typed checkpoints and deterministic acceptance criteria.","Inspection execution and automatic non-conformance creation for failed checks.","CAPA lifecycle with effectiveness verification before closure.","Supplier quality scorecards, corrective-action requests, and supplier audit/qualification workflows."],
+  clientpulse: ["Tenant-scoped customer account and stakeholder workspace.","Customer onboarding, engagement, and account health signal tracking.","Account-linked success plans with auditable milestone transitions.","Explainable retention-risk scoring with transparent factors and rule-based next actions.","Customer success portfolio and renewal readiness views."],
+  dataatlas: ["Tenant-scoped data asset catalog with accountable ownership.","Data lineage records and versioned quality-rule registry.","Governance request lifecycle with reviewer decisions and audit history.","Bounded sample-based data quality profiling and aggregate run history.","Data contracts, schema-drift governance, and access-review campaigns."],
+  datawatch: ["Organization-scoped dataset and pipeline registry with ownership and criticality.","Expected freshness metadata and pipeline-to-dataset references.","Metadata observations, schema snapshots, drift, and validation outcomes.","Deterministic volume-anomaly explanations and signal-to-incident routing.","Incident triage, assignment, resolution history, and reliability summaries; no live collectors or paging integration."],
+  skillproof: ["Tenant-scoped issuer organization and credential registry.","Organization-unique credential serials and privacy-minimal learner references.","Role-restricted credential issuance and revocation.","One-time public verification tokens with learner identity omitted from public responses.","Tenant-scoped verification event history, pagination, and outcome summaries."],
+  taxpilot: ["Tenant-scoped legal entity registry with jurisdiction and fiscal-year metadata.","Secure registration-reference boundary and searchable entity records.","Manually maintained filing-obligation calendar linked to same-tenant entities and assignees.","Validated obligation lifecycle transitions, overdue derivation, and audit events.","No tax calculation, statutory deadline determination, return submission, or government-portal integration."],
+  visitoros: ["Tenant-scoped site directory and visitor pre-registration.","Host approval/rejection workflow with reception check-in and check-out.","Contractor directory with organization-member sponsorship validation.","Badge reference metadata linked to checked-in visits; no live credentials or door-control integration.","Site occupancy/access assurance, privacy lifecycle, and audit reporting."],
+  tradeclear: ["Tenant-scoped trade-party directory and product master records.","Shipment register with milestones and document metadata references.","Human-reviewed classification, export-control, documentation, and counterparty cases.","Shipment readiness snapshots and guarded shipment lifecycle transitions.","Audit/evidence register and reviewer-attributed document decisions; no automated customs or legal determinations."],
+  airquality: ["Building, facility, zone, and sensor asset registry foundations.","Environmental observation trends and parameter/unit summaries.","Threshold rules, facility alert triage, and validation coverage.","Sensor calibration and maintenance work orders with auditable service history.","No fabricated sensor telemetry or live integrations are presented."],
+  boardwise: ["Tenant-scoped board meetings, agenda items, and action register.","Draft/open/closed resolution lifecycle linked to board meetings.","Configurable quorum and approval thresholds with deterministic tally outcomes.","Immutable director votes and meeting attendance records.","Board-pack circulation metadata, recipient acknowledgements, and audit events."],
+  cloudledger: ["Tenant-scoped cloud accounts, cost imports, and allocation rules.","Budgets, anomaly cases, and deterministic baseline forecasts.","Optimization recommendations with savings submissions and separate-member verification.","Cloud commitment inventory with coverage/utilization reporting and expiry-aware lifecycle controls.","Aggregate imports only; no direct cloud billing API connection or infrastructure changes."],
+  meddevice: ["Tenant-scoped medical-device registry and lifecycle records.","Complaint intake, triage, investigation coordination, and evidence references.","Corrective and preventive action lifecycle with validated transitions.","Complaint severity/status trends and device-level complaint summaries.","Human reportability assessment workflow; no regulatory submissions or validated QMS certification."],
+  spaceiq: ["Tenant-scoped workplace locations, floors, and shared-space inventory.","Booking operations with overlap validation and audit events.","Reservation-based booked-hour analytics and demand patterns.","Visitor invitations, front-desk check-in/out, and auditable occupancy ledger.","No physical occupancy telemetry or external calendar integration is claimed."],
+  pricingos: ["Tenant-scoped product catalog and currency-specific price books.","Effective-dated price entries and organization-scoped audit events.","Versioned quote snapshots with deterministic totals.","Discount approval threshold and separation-of-duties decisions.","Quote-snapshot pricing intelligence by currency, discount band, and approval exposure."]
+};
+
 const deriveProjectHighlights = project => {
   if (Array.isArray(project.features) && project.features.length) return project.features;
   const parts = project.summary
@@ -360,13 +495,17 @@ const deriveProjectHighlights = project => {
   return (parts.length ? parts : [project.summary]).slice(0, 5).map(part => part.charAt(0).toUpperCase() + part.slice(1));
 };
 
-projects.forEach((project, index) => {
+projects.forEach(project => {
   // Replace the former README placeholder with technologies documented by each
   // repository. Keep an explicit per-project stack where one already exists.
   if (!project.stack?.length || project.stack[0]?.startsWith("See repository README")) {
     project.stack = verifiedTechnologyStacks[project.slug] || [...defaultVerifiedTechnologyStack];
   }
-  if (index >= 33 && !project.features?.length) project.features = deriveProjectHighlights(project);
+  // Give every repository a project-specific capability list. Explicit features win;
+  // otherwise derive concise highlights from that project's own overview.
+  if (!project.features?.length) {
+    project.features = verifiedProjectFeatures[project.slug] || deriveProjectHighlights(project);
+  }
 
   // BuildSphere keeps its 12 project-owned screen captures. Every other project
   // receives a project-specific cover (when supplied) or a generated dashboard
@@ -515,23 +654,19 @@ export default function ProjectsShowcase(){
     </div>
     {selected && <div role="presentation" className="fixed inset-0 z-[100] flex items-center justify-center bg-black/80 p-3 backdrop-blur-sm sm:p-4" onMouseDown={event=>{if(event.target===event.currentTarget)setSelected(null);}}>
       <section ref={modalRef} role="dialog" aria-modal="true" aria-labelledby="project-detail-title" aria-describedby="project-detail-summary" tabIndex="-1" className="max-h-[min(88dvh,820px)] w-full max-w-2xl overflow-y-auto overscroll-contain rounded-2xl border border-white/10 bg-[#101625] p-5 shadow-2xl sm:p-8">
-        <div className="flex items-start justify-between gap-4"><div className="min-w-0"><p className="text-[10px] font-bold tracking-[.3em] text-cyan-300">{selected.category.toUpperCase()}</p><h2 id="project-detail-title" className="mt-2 break-words text-xl font-black sm:text-2xl">{selected.title}</h2></div><button ref={modalCloseRef} type="button" onClick={()=>setSelected(null)} aria-label="Close project details" className="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-white/10 text-xl text-slate-400 hover:text-white">×</button></div>
-        {externalProjects.indexOf(selected) >= 32 ? <>
-          <h3 className="mt-6 text-xs font-bold tracking-[.2em] text-cyan-300">PROJECT OVERVIEW</h3>
-          <p id="project-detail-summary" className="mt-3 text-sm leading-7 text-slate-300">{selected.summary}</p>
-          {getVisibleProjectHighlights(selected).length > 0 && <><h3 className="mt-7 text-xs font-bold tracking-[.2em] text-cyan-300">KEY CAPABILITIES & WORKFLOWS</h3>
-            <ul className="mt-3 space-y-2">{getVisibleProjectHighlights(selected).map((item,index)=><li key={`${selected.slug}-detail-${index}`} className="flex gap-3 text-sm leading-6 text-slate-300"><span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full border border-cyan-300/30 bg-cyan-300/10 text-[10px] font-bold text-cyan-200">{index+1}</span><span>{item}</span></li>)}</ul></>}
-          <h3 className="mt-7 text-xs font-bold tracking-[.2em] text-cyan-300">TECHNOLOGY STACK</h3>
-          <div className="mt-3 flex flex-wrap gap-2">{selected.stack.map(t=><span key={t} className="rounded-lg border border-cyan-300/20 bg-cyan-300/5 px-3 py-2 text-xs text-cyan-100">{t}</span>)}</div>
-          <p className="mt-5 text-xs leading-5 text-slate-500">Implementation scope and milestone status are maintained in the project repository documentation.</p>
-          <div className="mt-8 flex flex-wrap gap-3"><a href={`https://github.com/matiur25580/${selected.repo}`} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center rounded-full bg-cyan-300 px-5 py-3 text-xs font-black text-slate-950 hover:bg-cyan-200">Explore source repository ↗</a><a href={`https://github.com/matiur25580/${selected.repo}#readme`} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center rounded-full border border-cyan-300/30 px-5 py-3 text-xs font-bold text-cyan-200 hover:bg-cyan-300/10">Read project README ↗</a><button type="button" onClick={()=>setSelected(null)} className="min-h-11 rounded-full border border-white/15 px-5 py-3 text-xs font-bold text-slate-300 hover:text-white">Close details</button></div>
-        </> : <>
-          <p id="project-detail-summary" className="mt-5 text-sm leading-7 text-slate-300">{selected.summary}</p>
-          {selected.features?.length > 0 && <><h3 className="mt-7 text-xs font-bold tracking-[.2em] text-cyan-300">PROJECT HIGHLIGHTS</h3><ul className="mt-3 space-y-2">{selected.features.map(item=><li key={item} className="flex gap-2 text-sm leading-6 text-slate-300"><span className="text-cyan-300">✓</span><span>{item}</span></li>)}</ul></>}
-          <h3 className="mt-7 text-xs font-bold tracking-[.2em] text-cyan-300">TECHNOLOGY / FOCUS</h3>
-          <div className="mt-3 flex flex-wrap gap-2">{selected.stack.map(t=><span key={t} className="rounded-lg border border-cyan-300/20 bg-cyan-300/5 px-3 py-2 text-xs text-cyan-100">{t}</span>)}</div>
-          <div className="mt-8 flex flex-wrap gap-3"><a href={`https://github.com/matiur25580/${selected.repo}`} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center rounded-full bg-cyan-300 px-5 py-3 text-xs font-black text-slate-950 hover:bg-cyan-200">Explore source repository ↗</a><button type="button" onClick={()=>setSelected(null)} className="min-h-11 rounded-full border border-white/15 px-5 py-3 text-xs font-bold text-slate-300 hover:text-white">Close details</button></div>
-        </>}
+        <div className="flex items-start justify-between gap-4"><div className="min-w-0"><p className="text-[10px] font-bold tracking-[.3em] text-cyan-300">{selected.category.toUpperCase()}</p><h2 id="project-detail-title" className="mt-2 break-words text-xl font-black sm:text-2xl">{selected.title}</h2><p className="mt-2 break-all text-xs text-slate-500">GitHub repository · {selected.repo}</p></div><button ref={modalCloseRef} type="button" onClick={()=>setSelected(null)} aria-label="Close project details" className="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-white/10 text-xl text-slate-400 hover:text-white">×</button></div>
+        {/* Every repository uses the same complete, consistent project-details layout. */}
+        <h3 className="mt-6 text-xs font-bold tracking-[.2em] text-cyan-300">PROJECT OVERVIEW</h3>
+        <p id="project-detail-summary" className="mt-3 text-sm leading-7 text-slate-300">{selected.summary}</p>
+        <h3 className="mt-7 text-xs font-bold tracking-[.2em] text-cyan-300">KEY CAPABILITIES & WORKFLOWS</h3>
+        <ul className="mt-3 space-y-2">{getVisibleProjectHighlights(selected).map((item,index)=><li key={`${selected.slug}-detail-${index}`} className="flex gap-3 text-sm leading-6 text-slate-300"><span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full border border-cyan-300/30 bg-cyan-300/10 text-[10px] font-bold text-cyan-200">{index+1}</span><span>{item}</span></li>)}</ul>
+        <h3 className="mt-7 text-xs font-bold tracking-[.2em] text-cyan-300">TECHNOLOGY STACK</h3>
+        <div className="mt-3 flex flex-wrap gap-2">{selected.stack.map(t=><span key={t} className="rounded-lg border border-cyan-300/20 bg-cyan-300/5 px-3 py-2 text-xs text-cyan-100">{t}</span>)}</div>
+        <div className="mt-8 flex flex-wrap gap-3">
+          <a href={`https://github.com/matiur25580/${selected.repo}`} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center rounded-full bg-cyan-300 px-5 py-3 text-xs font-black text-slate-950 hover:bg-cyan-200">Explore source repository ↗</a>
+          <a href={`https://github.com/matiur25580/${selected.repo}#readme`} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center rounded-full border border-cyan-300/30 px-5 py-3 text-xs font-bold text-cyan-200 hover:bg-cyan-300/10">Read project README ↗</a>
+          <button type="button" onClick={()=>setSelected(null)} className="min-h-11 rounded-full border border-white/15 px-5 py-3 text-xs font-bold text-slate-300 hover:text-white">Close details</button>
+        </div>
       </section>
     </div>}
   </main>;
