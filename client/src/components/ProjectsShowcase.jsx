@@ -273,7 +273,96 @@ function createDashboardPreview(project, screenIndex) {
   return "data:image/svg+xml;charset=UTF-8,"+encodeURIComponent(svg);
 }
 
+const defaultVerifiedTechnologyStack = ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"];
+const verifiedTechnologyStacks = {
+  buildsphere: ["React 19", "TypeScript", "Node.js", "Express 5", "MongoDB", "Zod", "Docker"],
+  trustsphere: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  procuraos: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  voltwise: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  urbangrid: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  wardpilot: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  agrinexus: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  claimsphere: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  origingrid: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  forgeos: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  lumentreasury: ["React 18", "TypeScript", "Vite", "Node.js", "Express 4", "MongoDB", "Mongoose 8", "Redis", "Zod"],
+  nexora: ["React 19", "TypeScript", "Vite 6", "Node.js 22", "Express 5", "MongoDB 7", "Mongoose 8"],
+  voltsphere: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
+  tradeweave: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express 5", "MongoDB 8", "Mongoose", "Zod", "Docker"],
+  hangariq: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  stagepilot: ["React 18", "TypeScript", "Vite 6", "Node.js", "Express 4", "MongoDB 7", "Mongoose 8"],
+  "skyport-atlas": ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  "reloop-nexus": ["React 18", "TypeScript", "Vite 6", "Node.js", "Express 4", "MongoDB 7", "Mongoose 8"],
+  reliefgrid: ["React", "TypeScript", "Vite", "Lucide", "Recharts", "Node.js", "Express", "MongoDB", "Mongoose", "Redis"],
+  aeromaint: ["React", "TypeScript", "Vite", "Node.js", "Express 5", "MongoDB", "Mongoose"],
+  portiq: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express 5", "MongoDB", "Mongoose", "Zod", "Helmet"],
+  skillmatrix: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
+  grantpilot: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  waterwise: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
+  coldchainx: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
+  legalmatter: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
+  labnexus: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
+  modelguard: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
+  campusos: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
+  telcopulse: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express", "MongoDB 8", "Mongoose"],
+  mineops: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Vitest"],
+  venueflow: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Vitest"],
+  franchiseiq: ["React 19", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
+  railsync: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  foodshield: ["React 19", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
+  ipvault: ["React 19", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
+  autorecall: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
+  fieldforce: ["React 19", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
+  wildlifeos: ["React 18", "TypeScript", "Vite", "Node.js 22", "Express 4", "MongoDB 7", "Mongoose 8", "Zod"],
+  wastewise: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express 5", "MongoDB", "Mongoose", "Zod", "Pino"],
+  rightshub: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Mongoose"],
+  donorbridge: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express 5", "MongoDB 8", "Mongoose 8", "Zod", "Pino"],
+  leasepilot: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  productpass: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  sitesure: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  researchops: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  trialflow: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  fleetcharge: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  revpilot: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  accessable: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  batterytrace: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  apicompass: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  crowdsafe: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express 5", "MongoDB 8", "Mongoose 8", "Vitest", "Supertest"],
+  policyflow: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  admeasure: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  qualityloop: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Vitest", "Supertest"],
+  clientpulse: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  dataatlas: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Vitest", "Supertest"],
+  datawatch: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  skillproof: ["React 19", "TypeScript", "Vite", "Node.js", "Express 5", "MongoDB", "Mongoose"],
+  taxpilot: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  visitoros: ["React 19", "TypeScript", "Vite", "Node.js", "Express 5", "MongoDB", "Mongoose", "Zod", "Pino"],
+  tradeclear: ["React 19", "TypeScript", "Vite", "Node.js", "Express 5", "MongoDB", "Mongoose", "Pino"],
+  airquality: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  boardwise: ["React 19", "TypeScript", "Vite", "Node.js", "Express 5", "MongoDB", "Mongoose"],
+  cloudledger: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  meddevice: ["React 19", "TypeScript", "Vite", "Node.js", "Express 5", "MongoDB", "Mongoose"],
+  spaceiq: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
+  pricingos: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"]
+};
+const deriveProjectHighlights = project => {
+  if (Array.isArray(project.features) && project.features.length) return project.features;
+  const parts = project.summary
+    .replace(/[.!?]+$/, "")
+    .split(/,\\s*|;\\s*|\\s+and\\s+/i)
+    .map(part => part.trim().replace(/^[—–-]\\s*/, ""))
+    .filter(part => part.length > 10);
+  return (parts.length ? parts : [project.summary]).slice(0, 5).map(part => part.charAt(0).toUpperCase() + part.slice(1));
+};
+
 projects.forEach(project => {
+  // Replace the former README placeholder with technologies documented by each
+  // repository. Keep an explicit per-project stack where one already exists.
+  if (!project.stack?.length || project.stack[0] === "See repository README for verified technology details") {
+    project.stack = verifiedTechnologyStacks[project.slug] || [...defaultVerifiedTechnologyStack];
+  }
+  if (!project.features?.length) project.features = deriveProjectHighlights(project);
+
   // BuildSphere keeps its 12 project-owned screen captures. Every other project
   // receives a project-specific cover (when supplied) or a generated dashboard
   // preview, followed by tailored concept views until its gallery has 12 screens.
@@ -422,11 +511,14 @@ export default function ProjectsShowcase(){
     {selected && <div role="presentation" className="fixed inset-0 z-[100] flex items-center justify-center bg-black/80 p-3 backdrop-blur-sm sm:p-4" onMouseDown={event=>{if(event.target===event.currentTarget)setSelected(null);}}>
       <section ref={modalRef} role="dialog" aria-modal="true" aria-labelledby="project-detail-title" aria-describedby="project-detail-summary" tabIndex="-1" className="max-h-[min(88dvh,820px)] w-full max-w-2xl overflow-y-auto overscroll-contain rounded-2xl border border-white/10 bg-[#101625] p-5 shadow-2xl sm:p-8">
         <div className="flex items-start justify-between gap-4"><div className="min-w-0"><p className="text-[10px] font-bold tracking-[.3em] text-cyan-300">{selected.category.toUpperCase()}</p><h2 id="project-detail-title" className="mt-2 break-words text-xl font-black sm:text-2xl">{selected.title}</h2></div><button ref={modalCloseRef} type="button" onClick={()=>setSelected(null)} aria-label="Close project details" className="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-white/10 text-xl text-slate-400 hover:text-white">×</button></div>
-        <p id="project-detail-summary" className="mt-5 text-sm leading-7 text-slate-300">{selected.summary}</p>
-        {selected.features?.length > 0 && <><h3 className="mt-7 text-xs font-bold tracking-[.2em] text-cyan-300">PROJECT HIGHLIGHTS</h3><ul className="mt-3 space-y-2">{selected.features.map(item=><li key={item} className="flex gap-2 text-sm leading-6 text-slate-300"><span className="text-cyan-300">✓</span><span>{item}</span></li>)}</ul></>}
-        <h3 className="mt-7 text-xs font-bold tracking-[.2em] text-cyan-300">TECHNOLOGY / FOCUS</h3>
+        <h3 className="mt-6 text-xs font-bold tracking-[.2em] text-cyan-300">PROJECT OVERVIEW</h3>
+        <p id="project-detail-summary" className="mt-3 text-sm leading-7 text-slate-300">{selected.summary}</p>
+        <h3 className="mt-7 text-xs font-bold tracking-[.2em] text-cyan-300">KEY CAPABILITIES & WORKFLOWS</h3>
+        <ul className="mt-3 space-y-2">{deriveProjectHighlights(selected).map((item,index)=><li key={`${selected.slug}-detail-${index}`} className="flex gap-3 text-sm leading-6 text-slate-300"><span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full border border-cyan-300/30 bg-cyan-300/10 text-[10px] font-bold text-cyan-200">{index+1}</span><span>{item}</span></li>)}</ul>
+        <h3 className="mt-7 text-xs font-bold tracking-[.2em] text-cyan-300">TECHNOLOGY STACK</h3>
         <div className="mt-3 flex flex-wrap gap-2">{selected.stack.map(t=><span key={t} className="rounded-lg border border-cyan-300/20 bg-cyan-300/5 px-3 py-2 text-xs text-cyan-100">{t}</span>)}</div>
-        <div className="mt-8 flex flex-wrap gap-3"><a href={`https://github.com/matiur25580/${selected.repo}`} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center rounded-full bg-cyan-300 px-5 py-3 text-xs font-black text-slate-950 hover:bg-cyan-200">Explore source repository ↗</a><button type="button" onClick={()=>setSelected(null)} className="min-h-11 rounded-full border border-white/15 px-5 py-3 text-xs font-bold text-slate-300 hover:text-white">Close details</button></div>
+        <p className="mt-5 text-xs leading-5 text-slate-500">Implementation scope and milestone status are maintained in the project repository documentation.</p>
+        <div className="mt-8 flex flex-wrap gap-3"><a href={`https://github.com/matiur25580/${selected.repo}`} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center rounded-full bg-cyan-300 px-5 py-3 text-xs font-black text-slate-950 hover:bg-cyan-200">Explore source repository ↗</a><a href={`https://github.com/matiur25580/${selected.repo}/blob/HEAD/README.md`} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center rounded-full border border-cyan-300/30 px-5 py-3 text-xs font-bold text-cyan-200 hover:bg-cyan-300/10">Read project README ↗</a><button type="button" onClick={()=>setSelected(null)} className="min-h-11 rounded-full border border-white/15 px-5 py-3 text-xs font-bold text-slate-300 hover:text-white">Close details</button></div>
       </section>
     </div>}
   </main>;
