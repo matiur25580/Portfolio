@@ -311,16 +311,16 @@ const verifiedTechnologyStacks = {
   campusos: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Docker"],
   telcopulse: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express", "MongoDB 8", "Mongoose", "Zod", "bcrypt", "JWT", "Helmet", "Vitest", "Docker Compose"],
   mineops: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Helmet", "Vitest", "Docker Compose"]
-  venueflow: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Vitest"],
-  franchiseiq: ["React 19", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
-  railsync: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
-  foodshield: ["React 19", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
-  ipvault: ["React 19", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
-  autorecall: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
-  fieldforce: ["React 19", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod"],
-  wildlifeos: ["React 18", "TypeScript", "Vite", "Node.js 22", "Express 4", "MongoDB 7", "Mongoose 8", "Zod"],
-  wastewise: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express 5", "MongoDB", "Mongoose", "Zod", "Pino"],
-  rightshub: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Mongoose"],
+  venueflow: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "scrypt", "HMAC JWT", "Vitest", "Docker Compose"],
+  franchiseiq: ["React 19", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Docker"],
+  railsync: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Docker"],
+  foodshield: ["React 19", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Vitest", "Supertest", "Docker"],
+  ipvault: ["React 19", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Docker"],
+  autorecall: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Helmet", "Docker"],
+  fieldforce: ["React 19", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "Zod", "Docker Compose"],
+  wildlifeos: ["React 18", "TypeScript", "Vite", "Node.js 22", "Express 4", "MongoDB 7", "Mongoose 8", "Zod", "scrypt", "HMAC access tokens", "Helmet"],
+  wastewise: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express 5", "MongoDB", "Mongoose", "Zod", "Pino", "Vitest", "Supertest", "Docker"],
+  rightshub: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose", "JWT", "Docker"]
   donorbridge: ["React 19", "TypeScript", "Vite", "Node.js 22", "Express 5", "MongoDB 8", "Mongoose 8", "Zod", "Pino"],
   leasepilot: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
   productpass: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
@@ -442,6 +442,17 @@ const verifiedProjectFeatures = {
   campusos: ["Institution workspaces, role-based memberships, and server-derived tenant isolation.","Course, term, section, and student-registration operations.","Institution-scoped room registry with campus/department ownership and capacity metadata.","Finance workflows for invoices, payment records, waivers, and balances.","Student-services case management and append-only academic audit history."],
   telcopulse: ["Tenant-scoped network asset inventory with unique asset tags and criticality.","Incident management with severity-based response and resolution targets.","Deterministic SLA health evaluation and tenant-scoped operational summaries.","Network topology, dependency blast-radius analysis, and audited change control.","Problem management, reliability scorecards, and append-only audit events."],
   mineops: ["Tenant-scoped mine-site, equipment, and workforce registries.","Safety inspections, hazard reporting, corrective actions, and independent verification.","Preventive maintenance plans with due/overdue classification and service history.","Environmental sampling against versioned site-specific standards.","Shift production, haulage-cycle, material reconciliation, and contractor-readiness workflows."]
+
+  venueflow: ["Tenant-scoped venue and space registry with event scheduling and capacity/overlap validation.","Event lifecycle, operational audit events, and dashboard summaries.","Vendor qualification with compliance-evidence metadata and gated approval.","Run sheets, crew/shift scheduling, task execution, and incident response.","Event budgets, attendee registration, one-time check-in, and operational readiness scorecards."],
+  franchiseiq: ["Franchisee and location registry with agreement and royalty-schedule metadata.","Tenant-scoped supplier directory and location-linked purchasing workflows.","Purchase-order line items with minor-unit costs, currency, and deterministic totals.","Independent submitted/approved/disputed review with audit events.","Shift attendance and support cases with severity-based SLA targets; no payroll or biometric clock claims."],
+  railsync: ["Tenant-scoped station, route, and train-service registry.","Dated train runs with route-ordered stops, platform reservations, and resource assignments.","Incident recovery actions and reviewed passenger-advisory workflows.","Infrastructure possession approvals and rolling-stock maintenance SLA summaries.","Timetable change proposals with deterministic conflict evaluation and independent approval."],
+  foodshield: ["Tenant-scoped supplier, facility, product, and batch/lot registries.","Guarded supplier/facility lifecycle transitions and append-only audit events.","Recall case lifecycle with upstream/downstream lot impact snapshots and approval gates.","Sanitation verification records with evidence references and immutable history.","Human-reviewed quality disposition and release controls; no sensor feeds or laboratory analysis implied."],
+  ipvault: ["Tenant-scoped IP portfolio for patents, trademarks, copyrights, designs, and trade secrets.","Counterparty and licence agreement records linked to same-tenant IP assets.","Infringement, opposition, ownership-dispute, and contract-breach matter workflows.","Legal task assignment, due dates, and append-only decision history.","Portfolio intelligence across renewals, jurisdictions, licensing, and legal exposure."],
+  autorecall: ["Tenant-aware vehicle catalogue, masked VIN registry, and service-partner directory.","Campaign approval and controlled activation, pause, completion, and cancellation.","Warranty claim intake with bounded adjudication and repair/payment lifecycle records.","Campaign impact analysis across VINs, claims, repair orders, and communications queues.","Corrective-action cases with source-lot provenance and auditable lifecycle transitions."],
+  fieldforce: ["Tenant-scoped technician and service-territory registries with skill metadata.","Technician-to-territory assignment, search, pagination, and lifecycle status.","Parts catalogue, stock balances, reasoned adjustments, and immutable movement history.","Escalation events, duplicate-active-escalation prevention, and audit records.","Warranty-claim governance with evidence pointers and independent decisions; no live GPS or dispatch engine."],
+  wildlifeos: ["Tenant-scoped protected-area, species, and habitat registries.","Field observations, ranger patrol planning, and environmental incident workflows.","Wildlife rescue cases with intake, assessment, care entries, and controlled lifecycle.","Independent release authorization with readiness checks and reviewer rationale.","Post-release monitoring, follow-up oversight, and append-only case/audit history."],
+  wastewise: ["Tenant-scoped facility, site, and material registries with collection scheduling.","Transfer lifecycle, evidence metadata references, and disposition outcome records.","Material-flow analytics with quantities grouped by unit and monthly operational reporting.","Waste manifest issue, carrier acknowledgment, and receiver closeout.","Weighbridge evidence references and chain-of-custody audit trail; no independently verified diversion claims."],
+  rightshub: ["Rights-management command center and tenant-aware workspaces.","Rights and asset registry with lifecycle and ownership metadata.","Clearance request workflows with review and decision history.","Licensing audit and reporting surfaces.","Role-aware API operations and documented security boundaries."]
 };
 
 const deriveProjectHighlights = project => {
