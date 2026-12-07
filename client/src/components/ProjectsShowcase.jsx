@@ -350,6 +350,79 @@ const verifiedTechnologyStacks = {
   spaceiq: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"],
   pricingos: ["React", "TypeScript", "Vite", "Node.js", "Express", "MongoDB", "Mongoose"]
 };
+const verifiedProjectFeatures = {
+  trustsphere: [
+    "Tenant-scoped vendor directory with role-protected vendor lifecycle management.",
+    "Versioned vendor security assessments with validated responses and explainable risk scoring.",
+    "Findings, remediation ownership, due dates, and reviewer decisions.",
+    "Compliance evidence references, incident response workflows, and audit history.",
+    "Executive reporting with organization-scoped risk distributions and attention queues."
+  ],
+  procuraos: [
+    "Connected requisition, sequential approval, sourcing, RFQ, and quotation-award workflows.",
+    "Supplier onboarding and organization-scoped supplier relationship management.",
+    "Purchase orders, goods receipts, and invoice three-way matching.",
+    "Payment scheduling, allocation safeguards, and manual bank-statement reconciliation.",
+    "Role-governed procurement decisions, tenant isolation, and auditable workflow history."
+  ],
+  voltwise: [
+    "Tenant-scoped facility and distributed-energy asset registry.",
+    "Device identity, provisioning, and validated telemetry ingestion.",
+    "Energy consumption analytics across facilities and equipment.",
+    "Demand-response flexibility scenario simulation.",
+    "Tariff-aware battery scheduling with human-reviewed operational recommendations."
+  ],
+  urbangrid: [
+    "Organization-scoped infrastructure asset registry with configurable asset metadata.",
+    "Human-readable asset identifiers, lifecycle status, criticality, and ownership assignment.",
+    "Geospatial asset location and searchable, filterable asset inventory.",
+    "Maintenance work-order references and asset history.",
+    "Tenant-aware authorization and audit-oriented API workflows."
+  ],
+  wardpilot: [
+    "Tenant-scoped hospital facility, department, building, floor, ward, and bed registry.",
+    "Bed availability states with validated occupancy and maintenance transitions.",
+    "Organization membership and role-based access to operational resources.",
+    "Patient-flow and workforce/inventory operations modules.",
+    "Operational intelligence and audit-oriented workflows."
+  ],
+  agrinexus: [
+    "Tenant-scoped farm and plot registry.",
+    "Crop seasons, crop stages, and field activity records.",
+    "Field tasks, observations, and rule-based operational workflows.",
+    "Organization membership and permission-controlled farm operations.",
+    "React operations dashboard backed by MongoDB tenant records."
+  ],
+  claimsphere: [
+    "Enterprise identity, organization membership, and tenant-scoped access.",
+    "Bcrypt password hashing and short-lived JWT access sessions.",
+    "HttpOnly refresh-cookie rotation with token-family reuse revocation.",
+    "Role-aware API authorization and authenticated organization management.",
+    "MongoDB-backed authentication integration tests and CI validation."
+  ],
+  origingrid: [
+    "Modular-monolith API with explicit domain boundaries.",
+    "Identity, workforce, supplier, and product-catalog domain foundations.",
+    "Tenant and role middleware for organization-scoped operations.",
+    "Validated service-layer operations and versioned API routes.",
+    "React web foundation for enterprise operations."
+  ],
+  forgeos: [
+    "Tenant-scoped plant, production-line, work-cell, and machine registry.",
+    "Production orders, routing, shift assignment, and output capture.",
+    "Maintenance work orders, technician capacity, and downtime history.",
+    "Quality inspections, non-conformance, and corrective-action workflows.",
+    "Material lots, inventory movements, scheduling reservations, and audit integrity."
+  ],
+  lumentreasury: [
+    "Organization-scoped legal entities, bank registry, and bank-account master data.",
+    "CSV bank-statement ingestion with validation and duplicate handling.",
+    "Imported transaction review, categorization, and reconciliation status.",
+    "Manual cash-position snapshots with currency-aware financial records.",
+    "Tenant membership, role-based access, and append-only audit events."
+  ]
+};
+
 const deriveProjectHighlights = project => {
   if (Array.isArray(project.features) && project.features.length) return project.features;
   const parts = project.summary
@@ -368,7 +441,9 @@ projects.forEach(project => {
   }
   // Give every repository a project-specific capability list. Explicit features win;
   // otherwise derive concise highlights from that project's own overview.
-  if (!project.features?.length) project.features = deriveProjectHighlights(project);
+  if (!project.features?.length) {
+    project.features = verifiedProjectFeatures[project.slug] || deriveProjectHighlights(project);
+  }
 
   // BuildSphere keeps its 12 project-owned screen captures. Every other project
   // receives a project-specific cover (when supplied) or a generated dashboard
