@@ -19,7 +19,7 @@
 - [Portfolio at a Glance](#portfolio-at-a-glance)
 - [Featured Project Snapshot](#featured-project-snapshot)
 - [Interview-ready project order](#interview-ready-project-order)
-- [Complete List — All 100 Projects](#all-70-projects)
+- [Complete List — All 100 Projects](#all-100-projects)
 - [Complete Project Visual Gallery](#complete-project-visual-gallery)
 - [Technology Stack](#technology-stack)
 - [Education](#education)
@@ -36,7 +36,7 @@ Capture the actual deployed portfolio after the latest production deployment. Th
 
 I'm **Matiur Rahaman**, a full-stack developer based in West Bengal, India. I enjoy designing and building web applications that bring together clean interfaces, reliable APIs, data-driven workflows, and practical integrations.
 
-This repository contains my personal portfolio website and a curated overview of **70 GitHub project repositories** across recruitment, AI tools, fintech, logistics, healthcare, e-commerce, collaboration, and business operations.
+This repository contains my personal portfolio website and a curated overview of **100 GitHub project repositories** across recruitment, AI tools, fintech, logistics, healthcare, e-commerce, collaboration, and business operations.
 
 - **Portfolio source:** [Portfolio](https://github.com/matiur25580/Portfolio)
 - **GitHub:** [github.com/matiur25580](https://github.com/matiur25580)
@@ -47,7 +47,7 @@ This repository contains my personal portfolio website and a curated overview of
 
 | | |
 |---|---|
-| **Projects showcased** | 70 public repositories (excluding this portfolio) |
+| **Projects showcased** | 100 public repositories (excluding this portfolio) |
 | **Core focus** | Full-stack web development |
 | **Frontend** | React, TypeScript, JavaScript, Preact, Vite |
 | **Backend** | Node.js, Express.js, REST APIs, PHP |
@@ -56,7 +56,7 @@ This repository contains my personal portfolio website and a curated overview of
 
 ## Interview-ready project order
 
-The portfolio website is the front door to this collection and is featured first in the visual showcase. The **70-project count covers the 70 project repositories**; this portfolio repository is the presentation site itself and is not double-counted.
+The portfolio website is the front door to this collection and is featured first in the visual showcase. The **100-project count covers the 100 project repositories**; this portfolio repository is the presentation site itself and is not double-counted.
 
 | Priority | Project | Why it is useful in an interview | Repository |
 |---:|---|---|---|
@@ -71,7 +71,7 @@ For interviews, lead with the first three and be ready to explain one complete u
 
 ## Featured Project Snapshot
 
-A quick look at selected projects across the portfolio. The complete, unified directory of all 70 project repositories follows below; the visual gallery highlights selected projects.
+A quick look at selected projects across the portfolio. The complete, unified directory of all 100 project repositories follows below; the visual gallery highlights selected projects.
 
 | Project | Area | Technology / focus |
 |---|---|---|
@@ -89,7 +89,7 @@ A quick look at selected projects across the portfolio. The complete, unified di
 
 ## All 100 Projects
 
-All **100 public project repositories** are presented together in one continuous directory. The numbering runs from **01 to 100**—there are no separate “original” and “latest” project lists. This portfolio website is the showcase for the collection and is not counted among the 70 repositories.
+All **100 public project repositories** are presented together in one continuous directory. The numbering runs from **01 to 100**—there are no separate “original” and “latest” project lists. This portfolio website is the showcase for the collection and is not counted among the 100 repositories.
 
 | # | Project | Overview | Repository |
 |---:|---|---|---|
@@ -313,11 +313,11 @@ All **100 public project repositories** are presented together in one continuous
 
 ---
 
-<h3>10 · Online Food Ordering System</h3>
+<h3>10 · FoodFusion — Online Food Ordering System</h3>
 
-<a href="https://github.com/matiur25580/Online-Food-Ordering-System-main"><strong>View repository</strong></a>
+<a href="https://github.com/matiur25580/FoodFusion"><strong>View repository</strong></a>
 
-<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/p13-food-ordering.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/p13-food-ordering.svg" alt="Online Food Ordering System — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-foodfusion.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-foodfusion.svg" alt="FoodFusion — Online Food Ordering System — project-specific dashboard preview" width="900"></a>
 
 <p>This academic team project explores the core food-ordering journey, connecting restaurant and menu discovery with order placement. My documented contribution was frontend UI work, focused on presenting the ordering flow in a clear, usable interface.</p>
 
@@ -433,11 +433,11 @@ All **100 public project repositories** are presented together in one continuous
 
 ---
 
-<h3>20 · ForgeOps — Asset Lifecycle & Maintenance</h3>
+<h3>20 · InfraVanta — Asset Lifecycle & Maintenance</h3>
 
-<a href="https://github.com/matiur25580/ForgeOps"><strong>View repository</strong></a>
+<a href="https://github.com/matiur25580/InfraVanta"><strong>View repository</strong></a>
 
-<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-infravanta.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/gallery-forgeops.svg" alt="ForgeOps — Asset Lifecycle & Maintenance — project-specific dashboard preview" width="900"></a>
+<a href="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-infravanta.svg"><img src="https://raw.githubusercontent.com/matiur25580/Portfolio/main/client/public/projects/preview-infravanta.svg" alt="InfraVanta — Asset Lifecycle & Maintenance — project-specific dashboard preview" width="900"></a>
 
 <p>Industrial · Operations · Asset lifecycle management, maintenance planning and procurement workflows. This is project cover artwork, not a dashboard screenshot.</p>
 
