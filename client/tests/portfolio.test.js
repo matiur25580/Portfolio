@@ -237,3 +237,40 @@ test("large project previews use responsive AVIF/WebP variants with original fal
   assert.ok(showcase.includes("<ResponsiveProjectImage"));
   assert.ok(showcase.includes("onError={() => setImageFailed(true)}"), "Preserve the existing gallery fallback behavior");
 });
+
+
+test("every project opens the same reusable detail layout and section order", async () => {
+  const source = await read("../src/components/ProjectsShowcase.jsx");
+  const detailStart = source.indexOf("function ProjectDetailsModal(");
+  const detailEnd = source.indexOf("export default function ProjectsShowcase()", detailStart);
+  assert.ok(detailStart >= 0 && detailEnd > detailStart, "A single shared project details component must exist");
+  const detail = source.slice(detailStart, detailEnd);
+  const headings = [
+    "PROJECT OVERVIEW",
+    "KEY CAPABILITIES &amp; WORKFLOWS",
+    "TECHNOLOGY STACK",
+    "Explore source repository ↗",
+    "Read project README ↗",
+    "Close details",
+  ];
+  let previous = -1;
+  for (const heading of headings) {
+    const index = detail.indexOf(heading);
+    assert.ok(index > previous, "Every project detail must use the same ordered section: " + heading);
+    previous = index;
+  }
+  assert.match(source, /selected && <ProjectDetailsModal project=\{selected\}/, "All project cards must use the shared detail component");
+  assert.match(detail, /project\.summary/);
+  assert.match(detail, /getVisibleProjectHighlights\(project\)/);
+  assert.match(detail, /project\.stack\.map/);
+  assert.match(detail, /project\.repo/);
+  assert.doesNotMatch(detail, /project\.slug\s*===|project\.isPortfolio\s*\?|switch\s*\(/, "Detail layout must not branch by project identity");
+});
+
+test("all project records receive overview, capability highlights and technology stacks", async () => {
+  const source = await read("../src/components/ProjectsShowcase.jsx");
+  assert.match(source, /if \(!project\.features\?\.length\)\s*\{\s*project\.features\s*=\s*verifiedProjectFeatures\[project\.slug\]\s*\|\|\s*deriveProjectHighlights\(project\);/);
+  assert.match(source, /if \(!project\.stack\?\.length/);
+  assert.match(source, /project\.summary/);
+  assert.match(source, /project\.features\.length\) return project\.features/);
+});
