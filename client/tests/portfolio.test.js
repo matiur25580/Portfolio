@@ -6,7 +6,11 @@ const read = (path) => readFile(new URL(path, import.meta.url), "utf8");
 
 test("portfolio keeps all 100 project repositories plus its own featured entry", async () => {
   const source = await read("../src/components/ProjectsShowcase.jsx");
-  const projects = [...source.matchAll(/\{\s*"?slug"?:"([^"]+)",\s*"?title"?:"([^"]+)"[\s\S]*?"?repo"?:"([^"]+)"/g)]
+  const projectsStart = source.indexOf("const projects = [");
+  const projectsEnd = source.indexOf("\n];", projectsStart);
+  assert.ok(projectsStart >= 0 && projectsEnd > projectsStart, "Project catalogue array must be present");
+  const projectArray = source.slice(projectsStart, projectsEnd);
+  const projects = [...projectArray.matchAll(/\{\s*"?slug"?:"([^"]+)",\s*"?title"?:"([^"]+)"[^}]*?"?repo"?:"([^"]+)"[^}]*\}/g)]
     .map(([, slug, title, repo]) => ({ slug, title, repo }));
 
   assert.equal(projects.length, 101, "Keep the portfolio entry and all 100 project repositories visible");
@@ -18,9 +22,19 @@ test("portfolio keeps all 100 project repositories plus its own featured entry",
   assert.equal(portfolioEntries.length, 1, "Keep the portfolio itself featured exactly once");
   assert.equal(repositoryProjects.length, 100, "Keep all 100 external project repositories");
   for (const project of projects) {
-    assert.ok(project.title.trim(), `Missing title for ${project.slug}`);
-    assert.ok(project.repo.trim(), `Missing repository for ${project.slug}`);
+    assert.ok(project.title.trim(), \`Missing title for \${project.slug}\`);
+    assert.ok(project.repo.trim(), \`Missing repository for \${project.slug}\`);
   }
+
+  const readme = await read("../../README.md");
+  const allProjectsStart = readme.indexOf("## All 100 Projects");
+  assert.ok(allProjectsStart >= 0, "README must contain the unified 100-project directory");
+  const readmeRepos = [...readme.slice(allProjectsStart).matchAll(/^\|\s*\d{2,3}\s*\|\s*\*\*.*?\*\*\s*\|.*?\|\s*\[Source\]\(https:\/\/github\.com\/matiur25580\/([^/)\s]+)\)\s*\|$/gm)]
+    .map(([, repository]) => repository.toLowerCase());
+  const cardRepos = repositoryProjects.map((project) => project.repo.toLowerCase());
+  assert.equal(readmeRepos.length, 100, "README must list exactly 100 external project repositories");
+  assert.equal(new Set(readmeRepos).size, 100, "README repository links must be unique");
+  assert.deepEqual(new Set(cardRepos), new Set(readmeRepos), "Website cards must match README repositories one-to-one");
 
   const profile = await read("../src/data/profile.js");
   assert.match(profile, /projectsCount:\s*100/, "Keep the profile project count in sync");
